@@ -23,8 +23,8 @@ export const siteConfig = {
     phone: '+905512330392',
     phoneDisplay: '0551 233 03 92',
     email: 'iletisim@zmkagency.com',
-    whatsapp: 'https://wa.me/905360491376',
-    whatsappDisplay: '0536 049 13 76',
+    whatsapp: 'https://wa.me/905512330392',
+    whatsappDisplay: '0551 233 03 92',
   },
 
   address: {

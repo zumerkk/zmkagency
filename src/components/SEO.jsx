@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import { pageUrl } from '../lib/paths';
+import { siteConfig } from '../config/siteConfig';
 
 const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType, breadcrumbs, noindex }) => {
     const location = useLocation();
@@ -29,7 +30,7 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
         "image": `${baseUrl}/logo.png`,
         "@id": `${baseUrl}/#organization`,
         "url": baseUrl,
-        "telephone": "+905413812114",
+        "telephone": siteConfig.contact.phone,
         "email": "iletisim@zmkagency.com",
         "address": {
             "@type": "PostalAddress",
@@ -79,7 +80,7 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
         "logo": `${baseUrl}/logo.png`,
         "contactPoint": {
             "@type": "ContactPoint",
-            "telephone": "+905413812114",
+            "telephone": siteConfig.contact.phone,
             "contactType": "customer service",
             "availableLanguage": ["Turkish", "English"]
         },

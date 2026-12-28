@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, ArrowRight, CheckCircle, AlertCircle, Phone, Mail } from 'lucide-react';
 import { serverTimestamp } from 'firebase/firestore';
 import { recordLead } from '../lib/recordLead';
+import { siteConfig } from '../config/siteConfig';
 import '../styles/ContactModal.css';
 
 const ContactModal = ({ t, onClose }) => {
@@ -101,7 +102,7 @@ const ContactModal = ({ t, onClose }) => {
 
                             {/* Quick Contact Info */}
                             <div className="cm-quick-info">
-                                <a href="tel:+905413812114"><Phone size={14} /> +90 541 381 21 14</a>
+                                <a href={`tel:${siteConfig.contact.phone}`}><Phone size={14} /> {siteConfig.contact.phoneDisplay}</a>
                                 <a href="mailto:info@zmkagency.com"><Mail size={14} /> info@zmkagency.com</a>
                             </div>
 

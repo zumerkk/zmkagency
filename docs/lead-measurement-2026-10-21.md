@@ -1,7 +1,7 @@
 # İletişim ve form ölçümü düzeltmesi
 
 - WhatsApp Business: `https://wa.me/905360491376`.
-- Normal arama: `tel:+905413812114`.
+- Normal arama: `tel:+905512330392` (28 Aralık 2026'ya kadar `tel:+905413812114`).
 - Ortak iletişim kaynağı: `src/config/siteConfig.js`.
 - Formlar aynı Firestore `leads` koleksiyonuna mevcut alanlarıyla yazmaya devam eder.
 

@@ -20,8 +20,8 @@ export const siteConfig = {
   url: 'https://zmkagency.com',
 
   contact: {
-    phone: '+905413812114',
-    phoneDisplay: '0541 381 21 14',
+    phone: '+905512330392',
+    phoneDisplay: '0551 233 03 92',
     email: 'iletisim@zmkagency.com',
     whatsapp: 'https://wa.me/905360491376',
     whatsappDisplay: '0536 049 13 76',

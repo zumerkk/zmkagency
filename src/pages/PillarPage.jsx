@@ -1,20 +1,20 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import PageHero from '../components/ui/PageHero';
-import { Button } from '../components/ui';
+import { Button, Link } from '../components/ui';
 import Contact from '../components/Contact';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/PillarPage.css';
 
 /* ─── FAQ DATA ─── */
 const pillarFaq = [
-    { q: 'Kırıkkale\'de yazılım yaptırmak ne kadara mal olur?', a: 'Basit kurumsal web sitesi 20.000₺ - 25.000₺, e-ticaret projeleri 60.000₺\'den, basit panel / CRM çözümleri ise 40.000₺\'den başlar. ZMK Agency olarak şeffaf ve kapsamı net fiyat politikası uyguluyoruz.' },
+    { q: 'Kırıkkale\'de yazılım yaptırmak ne kadara mal olur?', a: 'Fiyatı kapsam belirler. Web sitesinde sayfa sayısı ile metin ve fotoğrafın kimden geleceği; yazılımda ekran sayısı, kullanıcı rolleri ve bağlanılacak sistemler. Kapsamı birlikte netleştirip süreyi ve tutarı yazılı teklifle veriyoruz.' },
     { q: 'Kırıkkale\'de en iyi reklam ajansı hangisi?', a: 'Bu soruya objektif bir cevap yok; doğru soru "hangi ajans benim işime uygun" olmalı. ZMK Agency; web tasarım, sosyal medya, Google Ads, SEO, prodüksiyon ve kurumsal kimlik hizmetlerini tek çatı altında sunar. Yani markanızı, yazılımınızı ve reklamınızı ayrı ayrı tedarikçilere anlatmak zorunda kalmazsınız.' },
-    { q: 'Reklam bütçem düşük, yine de çalışabilir miyiz?', a: 'Kesinlikle. Temel sosyal medya paketi 8.000₺ - 10.000₺/ay, Meta reklam yönetimi 7.000₺ - 9.000₺/ay bandındadır. Reklam bütçesi ayrıca planlanır ve her bütçeye uygun ölçeklenebilir kurgu çıkarırız.' },
+    { q: 'Reklam bütçem düşük, yine de çalışabilir miyiz?', a: 'Evet. Tek kanalda küçük bir kampanyayla başlayıp sonuca göre büyütebiliriz. Meta ve Google\'a ödenen reklam bütçesi hizmet bedelinden ayrıdır ve birlikte planlanır.' },
     { q: 'SEO ne kadar sürede sonuç verir?', a: 'Lokal SEO (Google Haritalar) genellikle 4-8 haftada görünür sonuçlar verir. Organik arama sıralamaları için 3-6 aylık bir süreç gereklidir. Kırıkkale gibi yerel pazarlarda rekabet düşük olduğu için sonuçlar genellikle daha hızlı gelir.' },
     { q: 'Kırıkkale dışından hizmet alabilir miyim?', a: 'Evet, ZMK Agency Kırıkkale merkezli olsa da Türkiye geneli ve uluslararası müşterilere hizmet vermektedir. Uzaktan proje yönetimi altyapımız ile lokasyondan bağımsız çalışıyoruz.' },
     { q: 'Hangi teknolojileri kullanıyorsunuz?', a: 'React, Next.js, Node.js, Python ve Flutter gibi modern teknolojiler kullanıyoruz. Altyapılarımız Vercel ve AWS üzerinde barındırılmaktadır. AI destekli araçlarımızla veri odaklı çözümler sunuyoruz.' }
@@ -22,15 +22,15 @@ const pillarFaq = [
 
 /* ─── SERVICE LINKS FOR INTERNAL LINKING ─── */
 const serviceLinks = [
-    { title: 'Kurumsal Web Sitesi', slug: '/services/kurumsal-web-sitesi', desc: 'SEO uyumlu, mobil öncelikli modern web siteleri', price: '20.000₺+' },
-    { title: 'E-Ticaret Çözümleri', slug: '/services/e-ticaret-cozumleri', desc: 'Stok yönetimi ve pazaryeri entegrasyonlu mağazalar', price: '60.000₺+' },
-    { title: 'Özel Yazılım / App', slug: '/services/ozel-yazilim-app', desc: 'iOS, Android ve web uygulamaları', price: '40.000₺+' },
-    { title: 'Google Ads Yönetimi', slug: '/services/reklam-yonetimi-google', desc: 'Dönüşüm odaklı arama reklamları', price: '8.000₺/ay' },
-    { title: 'Sosyal Medya Reklamları', slug: '/services/reklam-yonetimi-sosyal', desc: 'Facebook, Instagram, TikTok kampanyaları', price: '7.000₺/ay' },
-    { title: 'Lokal SEO', slug: '/services/lokal-seo', desc: 'Google Haritalar\'da ilk sıraya çıkın', price: '8.000₺/ay' },
-    { title: 'Ulusal SEO', slug: '/services/ulusal-global-seo', desc: 'Organik trafiğinizi katlayın', price: '20.000₺/ay+' },
-    { title: 'Tanıtım Filmi', slug: '/services/tanitim-filmi', desc: '4K çekim ve drone görüntüleri', price: '20.000₺+' },
-    { title: 'Kurumsal Kimlik', slug: '/services/marka-kurumsal', desc: 'Logo, kartvizit ve marka kiti', price: '18.000₺+' }
+    { title: 'Kurumsal Web Sitesi', slug: '/services/kurumsal-web-sitesi', desc: 'SEO uyumlu, mobil öncelikli modern web siteleri' },
+    { title: 'E-Ticaret Çözümleri', slug: '/services/e-ticaret-cozumleri', desc: 'Stok yönetimi ve pazaryeri entegrasyonlu mağazalar' },
+    { title: 'Özel Yazılım / App', slug: '/services/ozel-yazilim-app', desc: 'iOS, Android ve web uygulamaları' },
+    { title: 'Google Ads Yönetimi', slug: '/services/reklam-yonetimi-google', desc: 'Dönüşüm odaklı arama reklamları' },
+    { title: 'Sosyal Medya Reklamları', slug: '/services/reklam-yonetimi-sosyal', desc: 'Facebook, Instagram, TikTok kampanyaları' },
+    { title: 'Lokal SEO', slug: '/services/lokal-seo', desc: 'Google Haritalar\'da görünür olun' },
+    { title: 'Ulusal SEO', slug: '/services/ulusal-global-seo', desc: 'Organik trafiğinizi katlayın' },
+    { title: 'Tanıtım Filmi', slug: '/services/tanitim-filmi', desc: '4K çekim ve drone görüntüleri' },
+    { title: 'Kurumsal Kimlik', slug: '/services/marka-kurumsal', desc: 'Logo, kartvizit ve marka kiti' }
 ];
 
 /* ─── LOCAL LANDING LINKS ─── */
@@ -82,8 +82,8 @@ const PillarPage = ({ t }) => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://zmkagency.com" },
-            { "@type": "ListItem", "position": 2, "name": "Kırıkkale Dijital Çözümler", "item": "https://zmkagency.com/kirikkale-dijital-cozumler" }
+            { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": pageUrl('/') },
+            { "@type": "ListItem", "position": 2, "name": "Kırıkkale Dijital Çözümler", "item": pageUrl('/kirikkale-dijital-cozumler') }
         ]
     };
 
@@ -105,7 +105,7 @@ const PillarPage = ({ t }) => {
                 label="Kırıkkale Rehberi"
                 crumbs={[{ label: 'Ana Sayfa', to: '/' }, { label: 'Kırıkkale Dijital Çözümler' }]}
                 lines={['Kırıkkale dijital çözümler:', <span className="zmk-gold" key="2">yazılım & reklam.</span>]}
-                lead="Kırıkkale'de işletmenizi dijitalde görünür kılacak tüm hizmetler, fiyatlar ve stratejiler — tek bir rehberde."
+                lead="Kırıkkale'de işletmenizi dijitalde görünür kılacak tüm hizmetler ve stratejiler — tek bir rehberde."
                 actions={
                     <>
                         <Button to="/iletisim">Projeni Konuşalım</Button>
@@ -126,7 +126,7 @@ const PillarPage = ({ t }) => {
                         Günümüzde müşterileriniz bir hizmete ihtiyaç duyduğunda ilk yaptıkları şey <strong>Google'da aramak</strong>. "Kırıkkale yazılım", "Kırıkkale reklam ajansı" veya "Kırıkkale web sitesi" gibi aramalarda işletmeniz çıkmıyorsa, potansiyel müşterilerinizi <em>rakiplerinize</em> kaptırıyorsunuz demektir.
                     </p>
                     <p>
-                        ZMK Agency olarak, Kırıkkale merkezli 360° dijital ajans kimliğimizle — <strong>yazılımdan reklama, SEO'dan prodüksiyona</strong> — işletmenizin dijital kaderini değiştiriyoruz. Bu kapsamlı rehberde, Kırıkkale'de sunduğumuz tüm dijital çözümleri, fiyatları ve stratejileri bulacaksınız.
+                        ZMK Agency olarak, Kırıkkale merkezli 360° dijital ajans kimliğimizle — <strong>yazılımdan reklama, SEO'dan prodüksiyona</strong> — işletmenizin dijital kaderini değiştiriyoruz. Bu kapsamlı rehberde, Kırıkkale'de sunduğumuz tüm dijital çözümleri ve stratejileri bulacaksınız.
                     </p>
                 </section>
 
@@ -139,7 +139,6 @@ const PillarPage = ({ t }) => {
                             <Link to={svc.slug} key={index} className="pillar-service-card">
                                 <h3>{svc.title}</h3>
                                 <p>{svc.desc}</p>
-                                <div className="pillar-card-price">{svc.price}</div>
                                 <span className="pillar-card-arrow">Detaylı bilgi →</span>
                             </Link>
                         ))}
@@ -207,12 +206,12 @@ const PillarPage = ({ t }) => {
                         <div className="pillar-col-card">
                             <h4>🗺️ Lokal SEO</h4>
                             <p>Google My Business optimizasyonu, yerel backlink çalışması, yorum yönetimi. Kırıkkale'deki müşteriler sizi haritada ilk görür.</p>
-                            <Link to="/services/lokal-seo" className="pillar-guide__link">8.000₺/ay →</Link>
+                            <Link to="/services/lokal-seo" className="pillar-guide__link">Lokal SEO hizmeti →</Link>
                         </div>
                         <div className="pillar-col-card">
                             <h4>🌍 Ulusal SEO</h4>
                             <p>Teknik audit, içerik stratejisi, otoriter backlink inşası. Türkiye genelinde organik trafiğinizi katlayın.</p>
-                            <Link to="/services/ulusal-global-seo" className="pillar-guide__link">20.000₺/ay+ →</Link>
+                            <Link to="/services/ulusal-global-seo" className="pillar-guide__link">Ulusal SEO hizmeti →</Link>
                         </div>
                     </div>
                     <p>
@@ -227,7 +226,7 @@ const PillarPage = ({ t }) => {
                         4K tanıtım filmleri, drone çekimleri, ürün fotoğrafçılığı ve komple kurumsal kimlik tasarımı. Kırıkkale'deki işletmenizin profesyonel imajını inşa ediyoruz.
                     </p>
                     <p>
-                        <Link to="/services/tanitim-filmi" className="pillar-guide__link">Tanıtım Filmi (20.000₺+)</Link> | <Link to="/services/marka-kurumsal" className="pillar-guide__link">Kurumsal Kimlik (18.000₺+)</Link> | <Link to="/kirikkale-drone-cekim-tanitim-filmi" className="pillar-guide__link">Drone Çekimi</Link>
+                        <Link to="/services/tanitim-filmi" className="pillar-guide__link">Tanıtım Filmi</Link> | <Link to="/services/marka-kurumsal" className="pillar-guide__link">Kurumsal Kimlik</Link> | <Link to="/kirikkale-drone-cekim-tanitim-filmi" className="pillar-guide__link">Drone Çekimi</Link>
                     </p>
                 </section>
 
@@ -304,7 +303,7 @@ const PillarPage = ({ t }) => {
                         <a href={siteConfig.contact.whatsapp} target="_blank" rel="noopener noreferrer" className="pillar-btn pillar-btn-secondary">
                             💬 WhatsApp'tan Yaz
                         </a>
-                        <Link to="/fiyatlar" className="pillar-btn pillar-btn-outline">Fiyatları Görüntüle</Link>
+                        <Link to="/fiyatlar" className="pillar-btn pillar-btn-outline">Fiyatı Ne Belirler?</Link>
                     </div>
                 </section>
             </div>

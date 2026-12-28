@@ -1,6 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { DisplayHeading, TextCTA, ArrowRight } from '../ui';
+import { DisplayHeading, TextCTA, ArrowRight, Link } from '../ui';
 import Reveal from '../ui/Reveal';
 import { featuredWorks, disciplineLabels } from '../../data/workData';
 

@@ -77,8 +77,10 @@ function App() {
                   Canonical Turkish routes. These are the URLs the site links
                   to and the ones in the sitemap. The English-language routes
                   below are kept only so previously indexed links and any
-                  printed material keep working — they redirect here, and
-                  vercel.json issues real 301s for the same pairs.
+                  printed material keep working — they redirect here. The same
+                  pairs are in scripts/routes.mjs, which publishes a redirect
+                  page for each of them. A route added here needs a line there
+                  too; tests/routes.test.js fails if it is missing.
                   --------------------------------------------------------- */}
               <Route path="/hakkimizda" element={<Vision t={t} />} />
               <Route path="/fiyatlar" element={<Pricing wizardT={t.wizard} />} />
@@ -94,11 +96,11 @@ function App() {
               <Route path="/zmk-360" element={<Zmk360Page />} />
 
               {/* Legacy English routes → canonical Turkish equivalents */}
-              <Route path="/vision" element={<Navigate to="/hakkimizda" replace />} />
-              <Route path="/pricing" element={<Navigate to="/fiyatlar" replace />} />
-              <Route path="/contact" element={<Navigate to="/iletisim" replace />} />
-              <Route path="/portfolio" element={<Navigate to="/calismalar" replace />} />
-              <Route path="/services" element={<Navigate to="/hizmetler" replace />} />
+              <Route path="/vision" element={<Navigate to="/hakkimizda/" replace />} />
+              <Route path="/pricing" element={<Navigate to="/fiyatlar/" replace />} />
+              <Route path="/contact" element={<Navigate to="/iletisim/" replace />} />
+              <Route path="/portfolio" element={<Navigate to="/calismalar/" replace />} />
+              <Route path="/services" element={<Navigate to="/hizmetler/" replace />} />
 
               {/* Service Detail Pages (slug-based) */}
               <Route path="/services/:slug" element={
@@ -131,7 +133,7 @@ function App() {
 
               {/* Admin Routes — no Navbar/Footer shown */}
               <Route path="/admin/login" element={<Login />} />
-              <Route path="/login" element={<Navigate to="/admin/login" replace />} />
+              <Route path="/login" element={<Navigate to="/admin/login/" replace />} />
               <Route path="/admin" element={<Dashboard />} />
 
               <Route path="/thank-you" element={<ThankYou />} />

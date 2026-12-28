@@ -1,34 +1,21 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, TextCTA, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, TextCTA, ArrowRight, Link } from '../components/ui';
 import WizardForm from '../components/WizardForm';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import { pillars } from '../data/capabilities';
 import '../styles/home.css';
 import '../styles/page.css';
 
 /**
- * Local SEO landing template — renders all 84 /kirikkale-* routes.
+ * Local SEO landing template — renders every /kirikkale-* entry of
+ * src/data/localSeoData.js.
  *
- * Migrated to the V2 design system. Two things changed beyond presentation,
- * both deliberate:
- *
- * 1. The `proof` block is no longer rendered. It carried invented statistics
- *    ("%300+ Ortalama ROI", "50+ Referans") and named testimonials from people
- *    who cannot be verified ("Ahmet Y. - Yüksel İnşaat"), duplicated across 25
- *    data entries. Publishing fabricated endorsements is a trust and
- *    advertising-compliance problem, so the slot is now filled by the real
- *    capability content instead. The data is still in localSeoData.js — wire
- *    it back in once the testimonials are real and the client has consented.
- *
- * 2. The generic <Testimonials> block was removed for the same reason.
- *
- * Everything else — title, description, keywords, canonical, ogImage, both
- * schemas, heroTitle/Subtitle, workflow, longContent, relatedLinks, faq — is
- * preserved exactly as it comes from src/data/localSeoData.js.
+ * There is no statistics or testimonial slot on purpose: add one only with a
+ * real customer who has agreed to it.
  */
 const LocalLanding = ({ data, t }) => {
   const [showWizard, setShowWizard] = useState(false);
@@ -38,7 +25,7 @@ const LocalLanding = ({ data, t }) => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: data.title, item: `${siteConfig.url}/${data.slug}` },
+      { '@type': 'ListItem', position: 2, name: data.title, item: pageUrl(`/${data.slug}`) },
     ],
   };
 
@@ -72,8 +59,7 @@ const LocalLanding = ({ data, t }) => {
         keywords={data.keywords || `kırıkkale ${data.serviceName}, kırıkkale reklam, zmk agency`}
         schema={[faqSchema, serviceSchema]}
         breadcrumbs={breadcrumbSchema}
-        canonical={`${siteConfig.url}/${data.slug}`}
-        ogImage={data.ogImage}
+        canonical={pageUrl(`/${data.slug}`)}
       />
 
       <PageHero

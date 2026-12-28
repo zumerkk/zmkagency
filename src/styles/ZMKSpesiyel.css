@@ -83,34 +83,6 @@
     line-height: 1.6;
 }
 
-.zsp-price-hero {
-    display: flex;
-    justify-content: center;
-    align-items: baseline;
-    margin-bottom: 36px;
-}
-
-.zsp-currency {
-    font-size: 1.8rem;
-    color: var(--fg);
-    font-weight: 600;
-    margin-right: 4px;
-}
-
-.zsp-price {
-    font-size: 5rem;
-    font-weight: 800;
-    color: var(--fg);
-    line-height: 1;
-    letter-spacing: -3px;
-}
-
-.zsp-period {
-    font-size: 1.2rem;
-    color: var(--fg-muted);
-    margin-left: 8px;
-}
-
 .zsp-cta-btn {
     display: inline-flex;
     align-items: center;
@@ -220,7 +192,7 @@
     max-width: 1120px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 2px;
     border-radius: 20px;
     overflow: hidden;
@@ -301,11 +273,9 @@
 /* Responsive */
 @media (max-width: 1024px) {
     .zsp-service-grid { grid-template-columns: repeat(2, 1fr); }
-    .zsp-why-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 768px) {
     .zsp-service-grid { grid-template-columns: 1fr; }
     .zsp-why-grid { grid-template-columns: 1fr; }
-    .zsp-price { font-size: 3.5rem; }
 }

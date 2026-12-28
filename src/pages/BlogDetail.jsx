@@ -1,11 +1,13 @@
 import React from 'react';
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
+import NotFound from './NotFound';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, ArrowRight, Link } from '../components/ui';
 import { blogData } from '../data/blogData';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/pages/blog.css';
@@ -22,7 +24,7 @@ const BlogDetail = () => {
   const { slug } = useParams();
   const post = blogData.find((p) => p.slug === slug);
 
-  if (!post) return <Navigate to="/blog" replace />;
+  if (!post) return <NotFound />;
 
   const index = blogData.findIndex((p) => p.slug === slug);
   const next = blogData[(index + 1) % blogData.length];
@@ -40,7 +42,7 @@ const BlogDetail = () => {
     keywords: post.keywords,
     author: { '@type': 'Organization', name: post.author },
     publisher: { '@type': 'Organization', '@id': `${siteConfig.url}/#organization` },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': `${siteConfig.url}/blog/${post.slug}` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl(`/blog/${post.slug}`) },
   };
 
   const breadcrumbs = {
@@ -48,8 +50,8 @@ const BlogDetail = () => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Magazine', item: `${siteConfig.url}/blog` },
-      { '@type': 'ListItem', position: 3, name: post.title, item: `${siteConfig.url}/blog/${post.slug}` },
+      { '@type': 'ListItem', position: 2, name: 'Magazine', item: pageUrl('/blog') },
+      { '@type': 'ListItem', position: 3, name: post.title, item: pageUrl(`/blog/${post.slug}`) },
     ],
   };
 

@@ -5,11 +5,13 @@ import { ChevronRight, ChevronLeft, Check, Sparkles, X, Loader2 } from 'lucide-r
 import '../styles/WizardForm.css';
 import { serverTimestamp } from 'firebase/firestore';
 import { recordLead } from '../lib/recordLead';
+import siteConfig from '../config/siteConfig';
 
 const WizardForm = ({ t, onClose, initialData = {}, source = 'Quick Quote Wizard' }) => {
     const [step, setStep] = useState(initialData.budget ? 3 : 1); // Skip to details if budget (plan) is pre-selected
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [isSuccess, setIsSuccess] = useState(false);
+    const [hasError, setHasError] = useState(false);
     const submitting = useRef(false);
     const [formData, setFormData] = useState({
         type: initialData.type || [],
@@ -44,6 +46,7 @@ const WizardForm = ({ t, onClose, initialData = {}, source = 'Quick Quote Wizard
         if (submitting.current) return;
         submitting.current = true;
         setIsSubmitting(true);
+        setHasError(false);
         try {
             await recordLead({
                 name: formData.name,
@@ -61,12 +64,12 @@ const WizardForm = ({ t, onClose, initialData = {}, source = 'Quick Quote Wizard
                 // Redirect to Thank You page if available (assuming passed via props or context, but here we can't easily access navigate without hook)
                 // Since this is a modal, reliable redirection might need parent handling or window.location
                 // But let's check if we can add useNavigate hook at top.
-                window.location.href = '/thank-you';
+                window.location.href = '/thank-you/';
             }, 2000);
         } catch (error) {
             submitting.current = false;
             console.error("Error submitting wizard: ", error);
-            // Handle error state if needed, for now just log
+            setHasError(true);
         } finally {
             setIsSubmitting(false);
         }
@@ -221,6 +224,13 @@ const WizardForm = ({ t, onClose, initialData = {}, source = 'Quick Quote Wizard
                                 </button>
                             )}
                         </div>
+
+                        {hasError && (
+                            <p className="wizard-error" role="alert">
+                                {t.error}{' '}
+                                <a href={siteConfig.contact.whatsapp} target="_blank" rel="noopener noreferrer">{siteConfig.contact.whatsappDisplay}</a>
+                            </p>
+                        )}
                     </>
                 )}
             </motion.div>

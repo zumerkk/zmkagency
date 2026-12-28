@@ -1,18 +1,29 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Ghost, EyeOff, Smartphone, TrendingDown, CheckCircle, ArrowRight, AlertTriangle } from 'lucide-react';
+import { Ghost, EyeOff, Smartphone, TrendingDown, CheckCircle, ArrowRight } from 'lucide-react';
 import '../styles/EsnafLanding.css';
 import SEO from '../components/SEO';
 import WizardForm from '../components/WizardForm';
+import { Link } from '../components/ui';
+import siteConfig from '../config/siteConfig';
+import { works } from '../data/workData';
+import { pageUrl } from '../lib/paths';
+import { content as translations } from '../translations';
+
+// Small-business work from the same list /calismalar shows. Real projects are
+// the only proof on this page: no counts, percentages or remaining-slot timers.
+const LOCAL_WORKS = ['kahvalti-konagi', '71ev', 'gizli-home'];
+const localWorks = works.filter((work) => LOCAL_WORKS.includes(work.id));
 
 const EsnafLanding = ({ t }) => {
-    const content = t.esnafLanding;
+    // The page has no English version yet, so the EN toggle keeps the Turkish text.
+    const content = t.esnafLanding || translations.tr.esnafLanding;
     const [showWizard, setShowWizard] = React.useState(false);
 
     // Initial wizard data for this package
     const wizardInitialData = {
         type: ['Local Business', 'Web Design'],
-        budget: content.solution.price,
+        budget: 'Belirtilmedi', // the wizard opens on the contact step when this is set
         details: 'Esnaf Paketi Başvurusu'
     };
 
@@ -26,29 +37,12 @@ const EsnafLanding = ({ t }) => {
     // Structured data for esnaf package
     const esnafSchema = {
         "@context": "https://schema.org",
-        "@type": "Product",
+        "@type": "Service",
         "name": content.solution.title,
         "description": content.solution.description,
-        "brand": {
-            "@type": "Brand",
-            "name": "ZMK Agency"
-        },
-        "offers": {
-            "@type": "Offer",
-            "price": content.solution.price.replace(/[^\d]/g, ''),
-            "priceCurrency": "TRY",
-            "priceValidUntil": "2026-12-31",
-            "availability": "https://schema.org/LimitedAvailability",
-            "seller": {
-                "@type": "ProfessionalService",
-                "name": "ZMK Agency"
-            }
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5",
-            "reviewCount": content.socialProof.stat1.value.replace('+', '')
-        }
+        "url": pageUrl('/esnaf-paket'),
+        "provider": { "@type": "Organization", "@id": `${siteConfig.url}/#organization` },
+        "areaServed": { "@type": "City", "name": siteConfig.address.locality }
     };
 
     const faqSchema = {
@@ -61,14 +55,6 @@ const EsnafLanding = ({ t }) => {
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": content.solution.description + " Paket içeriği: " + content.solution.features.join(", ")
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Esnaf Paketi fiyatı nedir?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": `${content.solution.price} ${content.solution.period}. Orijinal fiyat: ${content.solution.originalPrice}`
                 }
             }
         ]
@@ -139,6 +125,7 @@ const EsnafLanding = ({ t }) => {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             transition={{ duration: 0.5 }}
+                            viewport={{ once: true }}
                         >
                             <div className="glow-effect"></div>
                             <span className="esnaf-badge" style={{ background: '#4ade80', color: '#000' }}>
@@ -147,20 +134,7 @@ const EsnafLanding = ({ t }) => {
                             <h2 style={{ fontSize: '3rem', margin: '20px 0' }}>{content.solution.title}</h2>
                             <p style={{ color: '#9ca3af', fontSize: '1.2rem' }}>{content.solution.description}</p>
 
-                            <div className="package-price">
-                                {content.solution.originalPrice && (
-                                    <span style={{
-                                        textDecoration: 'line-through',
-                                        color: '#ef4444',
-                                        fontSize: '0.5em',
-                                        marginRight: '15px',
-                                        opacity: 0.8
-                                    }}>
-                                        {content.solution.originalPrice}
-                                    </span>
-                                )}
-                                {content.solution.price} <span>{content.solution.period}</span>
-                            </div>
+                            <p className="package-quote">{content.solution.quote}</p>
 
                             <div className="features-list-checklist">
                                 {content.solution.features.map((feature, i) => (
@@ -178,32 +152,29 @@ const EsnafLanding = ({ t }) => {
                     </div>
                 </section>
 
-                {/* Social Proof */}
+                {/* Work */}
                 <section className="esnaf-proof section-padding">
                     <div className="esnaf-container">
-                        <h2>{content.socialProof.title}</h2>
-                        <div className="stat-grid">
-                            <div className="stat-item">
-                                <h3>{content.socialProof.stat1.value}</h3>
-                                <p>{content.socialProof.stat1.label}</p>
-                            </div>
-                            <div className="stat-item">
-                                <h3>{content.socialProof.stat2.value}</h3>
-                                <p>{content.socialProof.stat2.label}</p>
-                            </div>
+                        <h2>{content.works.title}</h2>
+                        <div className="esnaf-works">
+                            {localWorks.map((work) => (
+                                <article className="esnaf-work" key={work.id}>
+                                    <img src={work.image} alt={work.title} width="640" height="400" loading="lazy" decoding="async" />
+                                    <h3>{work.title}</h3>
+                                    <p className="esnaf-work__sector">{work.sector}</p>
+                                    <p>{work.summary}</p>
+                                </article>
+                            ))}
                         </div>
+                        <Link to="/calismalar" className="esnaf-works__all">
+                            {content.works.cta} <ArrowRight size={18} />
+                        </Link>
                     </div>
                 </section>
 
-                {/* Urgency & Final CTA */}
-                <section className="esnaf-urgency section-padding">
+                {/* Final CTA */}
+                <section className="esnaf-final section-padding">
                     <div className="esnaf-container">
-                        <div className="urgency-box">
-                            <AlertTriangle size={20} style={{ verticalAlign: 'middle', marginRight: '10px' }} />
-                            {content.urgency.text} <br />
-                            <span style={{ fontSize: '0.9rem', opacity: 0.8 }}>{content.urgency.subtext}</span>
-                        </div>
-
                         <h2 style={{ fontSize: '3rem', marginBottom: '40px' }}>{content.ctaFinal.title}</h2>
                         <button className="btn-esnaf-primary" onClick={() => setShowWizard(true)} style={{ fontSize: '1.5rem', padding: '20px 60px' }}>
                             {content.ctaFinal.btn}

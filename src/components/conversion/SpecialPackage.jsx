@@ -1,6 +1,6 @@
 import React from 'react';
+import { Link } from '../ui';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import siteConfig from '../../config/siteConfig';
 import '../../styles/SpecialPackage.css';
 

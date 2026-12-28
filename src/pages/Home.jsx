@@ -48,9 +48,9 @@ const Home = ({ t }) => {
   return (
     <>
       <SEO
-        title="Markanızın Büyüme Departmanı"
-        description="ZMK AGENCY; marka, yazılım, dijital pazarlama ve prodüksiyonu tek merkezde birleştirir. Kırıkkale merkezli, Türkiye çapında çalışan büyüme ve teknoloji ortağınız."
-        keywords="kırıkkale reklam ajansı, kırıkkale yazılım firması, kırıkkale web tasarım, marka stratejisi, dijital pazarlama ajansı, kurumsal kimlik"
+        title="ZMK Ajans – Kırıkkale Reklam, Web ve Yazılım Ajansı"
+        description="ZMK Ajans (ZMK Agency); marka, yazılım, dijital pazarlama ve prodüksiyonu tek merkezde birleştirir. Kırıkkale merkezli, Türkiye çapında çalışan büyüme ve teknoloji ortağınız."
+        keywords="zmk ajans, kırıkkale reklam ajansı, kırıkkale yazılım firması, kırıkkale web tasarım, marka stratejisi, dijital pazarlama ajansı, kurumsal kimlik"
         schema={faqSchema ? [faqSchema] : null}
       />
 

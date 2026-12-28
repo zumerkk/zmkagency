@@ -1,8 +1,7 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
-import { DisplayHeading, Button, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, ArrowRight, Link } from '../components/ui';
 import { pillars, processSteps, industries } from '../data/capabilities';
 import siteConfig from '../config/siteConfig';
 import '../styles/home.css';
@@ -26,8 +25,7 @@ const commitments = [
  *
  * Deliberately no price: the scope of a 360 engagement differs enough between
  * a single-location business and a manufacturer that a published number would
- * be misleading. /fiyatlar carries the packages that can honestly be priced
- * up front.
+ * be misleading. /fiyatlar explains what moves the price.
  */
 const Zmk360Page = () => {
   const schema = {
@@ -76,7 +74,7 @@ const Zmk360Page = () => {
 
             <div className="pillar-hero__actions">
               <Button to="/iletisim">Projeni Konuşalım</Button>
-              <Button to="/fiyatlar" variant="ghost">Paketleri İncele</Button>
+              <Button to="/fiyatlar" variant="ghost">Fiyatı Ne Belirler?</Button>
             </div>
           </div>
         </header>

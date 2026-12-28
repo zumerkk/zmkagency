@@ -1,6 +1,6 @@
 import React, { useRef, useCallback } from 'react';
+import { Link } from './ui';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import siteConfig from '../config/siteConfig';
 import '../styles/CampaignProducts.css';
 
@@ -115,7 +115,7 @@ const CampaignProducts = () => {
                                     Profesyonel Mekân Çekimi
                                 </li>
                             </ul>
-                            <Link to="/esnaf-paketi" className="camp-cta camp-cta-blue">
+                            <Link to="/esnaf-paket" className="camp-cta camp-cta-blue">
                                 Paketi İncele
                                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                             </Link>

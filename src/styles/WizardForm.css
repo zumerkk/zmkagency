@@ -181,6 +181,19 @@
     margin-top: 30px;
 }
 
+.wizard-error {
+    margin: 16px 0 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #fca5a5;
+}
+
+.wizard-error a {
+    color: #fff;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
 .wizard-btn {
     padding: 14px 28px;
     border-radius: 50px;

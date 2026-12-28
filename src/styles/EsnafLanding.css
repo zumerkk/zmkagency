@@ -204,22 +204,11 @@
     100% { opacity: 1; }
 }
 
-.package-price {
-    font-size: 4.5rem;
-    font-weight: 800;
-    color: var(--fg);
-    margin: 24px 0 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    letter-spacing: -2px;
-}
-
-.package-price span {
-    font-size: 1.2rem;
-    color: var(--fg-muted);
-    font-weight: 500;
+.package-quote {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin: 24px 0 0;
 }
 
 .features-list-checklist {
@@ -246,7 +235,7 @@
     flex-shrink: 0;
 }
 
-/* Social Proof */
+/* Work */
 .esnaf-proof {
     text-align: center;
 }
@@ -262,56 +251,59 @@
     -webkit-text-fill-color: transparent;
 }
 
-.stat-grid {
-    display: flex;
-    justify-content: center;
-    gap: 80px;
+.esnaf-works {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
     margin-top: 48px;
-    flex-wrap: wrap;
+    text-align: left;
 }
 
-.stat-item {
-    text-align: center;
+.esnaf-work img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: var(--r-md);
+    margin-bottom: 20px;
 }
 
-.stat-item h3 {
-    font-size: 3.5rem;
-    font-weight: 800;
-    margin-bottom: 10px;
-    background: linear-gradient(135deg, var(--gold-light), var(--gold));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    letter-spacing: -2px;
+.esnaf-work h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--fg);
+    margin: 0 0 4px;
 }
 
-.stat-item p {
+.esnaf-work p {
+    font-size: 0.95rem;
+    line-height: 1.6;
     color: var(--fg-muted);
-    font-size: 0.88rem;
-    text-transform: uppercase;
-    letter-spacing: 2px;
+    margin: 0;
+}
+
+.esnaf-work .esnaf-work__sector {
+    color: var(--gold-light);
+    margin-bottom: 10px;
+}
+
+.esnaf-works__all {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+    color: var(--gold-light);
     font-weight: 600;
 }
 
-/* Urgency & Final CTA */
-.esnaf-urgency {
+/* Final CTA */
+.esnaf-final {
     background: rgba(255, 255, 255, 0.01);
     text-align: center;
 }
 
-.urgency-box {
-    background: rgba(239, 68, 68, 0.06);
-    border: 1px solid rgba(239, 68, 68, 0.2);
-    color: #fca5a5;
-    display: inline-block;
-    padding: 16px 32px;
-    border-radius: 16px;
-    margin-bottom: 36px;
-    font-weight: 600;
-    font-size: 0.95rem;
-}
-
-.esnaf-urgency h2 {
+.esnaf-final h2 {
     background: linear-gradient(135deg, var(--fg) 0%, var(--fg-muted) 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -328,11 +320,8 @@
         padding: 32px 20px;
     }
 
-    .package-price {
-        font-size: 3rem;
-    }
-
-    .stat-grid {
+    .esnaf-works {
+        grid-template-columns: 1fr;
         gap: 40px;
     }
 }

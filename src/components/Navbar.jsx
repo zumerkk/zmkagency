@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight } from './ui';
+import { useLocation } from 'react-router-dom';
+import { ArrowRight, Link } from './ui';
 import siteConfig from '../config/siteConfig';
+import { withSlash } from '../lib/paths';
 import '../styles/Navbar.css';
 // Gold variant. The blue lockup in the repo predates the current gold identity;
 // this file is generated from it as a stopgap until the official gold asset
@@ -105,7 +106,7 @@ const Navbar = ({ lang, toggleLang }) => {
           <ul className="nav__links">
             {NAV_LINKS.map((link) => (
               <li key={link.to}>
-                <Link to={link.to} aria-current={location.pathname === link.to ? 'page' : undefined}>
+                <Link to={link.to} aria-current={withSlash(location.pathname) === withSlash(link.to) ? 'page' : undefined}>
                   <span>{link.label}</span>
                 </Link>
               </li>

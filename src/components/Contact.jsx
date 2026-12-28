@@ -6,6 +6,9 @@ import { recordLead } from '../lib/recordLead';
 import siteConfig from '../config/siteConfig';
 import { MapPin, Mail, Phone, ArrowRight, CheckCircle, AlertCircle } from 'lucide-react';
 
+const { street, postalCode, locality } = siteConfig.address;
+const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${street}, ${postalCode} ${locality}`)}`;
+
 const Contact = ({ t }) => {
     const [formData, setFormData] = useState({
         name: '',
@@ -74,7 +77,7 @@ const Contact = ({ t }) => {
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.2 }}
                     >
-                        <a href="https://maps.app.goo.gl/YourMapLinkHere" target="_blank" rel="noopener noreferrer" className="info-card">
+                        <a href={MAP_LINK} target="_blank" rel="noopener noreferrer" className="info-card">
                             <div className="info-icon">
                                 <MapPin size={24} />
                             </div>
@@ -84,13 +87,13 @@ const Contact = ({ t }) => {
                             </div>
                         </a>
 
-                        <a href="mailto:info@zmkagency.com" className="info-card">
+                        <a href={`mailto:${siteConfig.contact.email}`} className="info-card">
                             <div className="info-icon">
                                 <Mail size={24} />
                             </div>
                             <div className="info-text">
                                 <h4>E-Posta</h4>
-                                <p>info@zmkagency.com</p>
+                                <p>{siteConfig.contact.email}</p>
                             </div>
                         </a>
 

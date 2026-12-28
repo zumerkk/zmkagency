@@ -1,20 +1,15 @@
 import React, { useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import SEO from '../../components/SEO';
 import Reveal from '../../components/ui/Reveal';
 import PageHero from '../../components/ui/PageHero';
-import { DisplayHeading, Button, TextCTA } from '../../components/ui';
+import { DisplayHeading, Button, TextCTA, Link } from '../../components/ui';
 import { serviceDetails, slugAliases } from '../../data/serviceDetailData';
 import siteConfig from '../../config/siteConfig';
+import { pageUrl } from '../../lib/paths';
 import '../../styles/home.css';
 import '../../styles/page.css';
 import '../../styles/pages/service-detail.css';
-
-/** Extracts the first number from a price string, for Offer schema. */
-const firstPriceValue = (price = '') => {
-  const match = price.match(/[\d.]+/);
-  return match ? match[0].replace(/\./g, '') : undefined;
-};
 
 /**
  * Service detail template — 12 routes plus 7 alias slugs.
@@ -35,7 +30,7 @@ const NewServiceDetail = () => {
   if (!service) {
     return (
       <>
-        <SEO title="Hizmet Bulunamadı" description="Aradığınız hizmet sayfası bulunamadı." />
+        <SEO title="Hizmet Bulunamadı" description="Aradığınız hizmet sayfası bulunamadı." noindex />
         <PageHero
           label="404"
           crumbs={[{ label: 'Ana Sayfa', to: '/' }, { label: 'Hizmetler', to: '/hizmetler' }, { label: 'Bulunamadı' }]}
@@ -47,8 +42,6 @@ const NewServiceDetail = () => {
     );
   }
 
-  const priceValue = firstPriceValue(service.price);
-
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -56,14 +49,7 @@ const NewServiceDetail = () => {
     description: service.value,
     provider: { '@type': 'Organization', '@id': `${siteConfig.url}/#organization` },
     areaServed: { '@type': 'Country', name: 'Türkiye' },
-    ...(priceValue && {
-      offers: {
-        '@type': 'Offer',
-        price: priceValue,
-        priceCurrency: 'TRY',
-        url: `${siteConfig.url}/services/${slug}`,
-      },
-    }),
+    url: pageUrl(`/services/${slug}`),
   };
 
   const faqSchema = service.faq?.length
@@ -83,8 +69,8 @@ const NewServiceDetail = () => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${siteConfig.url}/hizmetler` },
-      { '@type': 'ListItem', position: 3, name: service.title, item: `${siteConfig.url}/services/${slug}` },
+      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: pageUrl('/hizmetler') },
+      { '@type': 'ListItem', position: 3, name: service.title, item: pageUrl(`/services/${slug}`) },
     ],
   };
 
@@ -96,7 +82,7 @@ const NewServiceDetail = () => {
       <SEO
         title={service.title}
         description={service.value}
-        canonical={`${siteConfig.url}/services/${slug}`}
+        canonical={pageUrl(`/services/${slug}`)}
         schema={schemas}
       />
 
@@ -117,7 +103,7 @@ const NewServiceDetail = () => {
         }
       />
 
-      {/* Scope + commercials */}
+      {/* Scope + facts */}
       <section className="zmk-chapter zmk-chapter--carbon">
         <div className="zmk-container">
           <div className="sd-grid">
@@ -133,25 +119,15 @@ const NewServiceDetail = () => {
             </Reveal>
 
             <Reveal className="sd-side r-up" delay={120}>
-              {service.price && (
-                <div className="sd-fact">
-                  <p className="zmk-micro sd-fact__label">Başlangıç bütçesi</p>
-                  <p className="sd-fact__value sd-fact__value--price">{service.price}</p>
-                </div>
-              )}
+              <div className="sd-fact">
+                <p className="zmk-micro sd-fact__label">Fiyat</p>
+                <p className="sd-fact__value">Kapsama göre yazılı teklif</p>
+              </div>
 
               {service.delivery && (
                 <div className="sd-fact">
                   <p className="zmk-micro sd-fact__label">Teslim süresi</p>
                   <p className="sd-fact__value">{service.delivery}</p>
-                </div>
-              )}
-
-              {service.bundlePrice && (
-                <div className="sd-fact">
-                  <p className="zmk-micro sd-fact__label">Paket fiyatı</p>
-                  <p className="sd-fact__value sd-fact__value--price">{service.bundlePrice}</p>
-                  {service.bundleNote && <p className="sd-fact__note">{service.bundleNote}</p>}
                 </div>
               )}
 

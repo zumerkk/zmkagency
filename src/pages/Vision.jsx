@@ -2,9 +2,10 @@ import React from 'react';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, MediaFrame } from '../components/ui';
+import { DisplayHeading, Button, MediaFrame, Link } from '../components/ui';
 import { pillars } from '../data/capabilities';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 
@@ -49,7 +50,7 @@ const Vision = ({ t }) => {
   const aboutSchema = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    url: `${siteConfig.url}/hakkimizda`,
+    url: pageUrl('/hakkimizda'),
     mainEntity: {
       '@type': 'Organization',
       '@id': `${siteConfig.url}/#organization`,
@@ -142,11 +143,11 @@ const Vision = ({ t }) => {
 
           <Reveal className="tile-grid">
             {pillars.map((pillar, i) => (
-              <a className="tile r-up" href={`/${pillar.slug}`} key={pillar.id} style={{ transitionDelay: `${i * 70}ms` }}>
+              <Link className="tile r-up" to={`/${pillar.slug}`} key={pillar.id} style={{ transitionDelay: `${i * 70}ms` }}>
                 <span className="zmk-micro tile__n">{pillar.number}</span>
                 <h3 className="tile__title">{pillar.title}</h3>
                 <p className="tile__text">{pillar.headline}</p>
-              </a>
+              </Link>
             ))}
           </Reveal>
         </div>

@@ -1,11 +1,11 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
-import { DisplayHeading, Button, TextCTA, ArrowRight, MediaFrame } from '../components/ui';
+import { DisplayHeading, Button, TextCTA, ArrowRight, MediaFrame, Link } from '../components/ui';
 import { pillars, processSteps } from '../data/capabilities';
 import { works, disciplineLabels } from '../data/workData';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/pillar.css';
 
@@ -55,8 +55,8 @@ const PillarDetail = ({ pillarId }) => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${siteConfig.url}/hizmetler` },
-      { '@type': 'ListItem', position: 3, name: pillar.title, item: `${siteConfig.url}/${pillar.slug}` },
+      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: pageUrl('/hizmetler') },
+      { '@type': 'ListItem', position: 3, name: pillar.title, item: pageUrl(`/${pillar.slug}`) },
     ],
   };
 

@@ -2,8 +2,9 @@
  * Individual service pages (/services/:slug).
  *
  * Extracted from NewServiceDetail.jsx so the page component holds layout only.
- * Content is unchanged — every title, value proposition, audience, includes
- * list, delivery estimate, FAQ and price is exactly as it was.
+ * Each entry holds a title, value proposition, audience, includes list,
+ * delivery estimate and FAQ. There is no price field: prices are quoted per
+ * scope, see the note at the top of pricingData.js.
  *
  * `slugAliases` maps historical and alternative slugs onto the canonical one.
  * These drive the SEO canonical tag, so a slug must never be renamed here
@@ -22,8 +23,7 @@ export const serviceDetails = {
             { q: 'Hangi teknolojileri kullanıyorsunuz?', a: 'React, Next.js ve Vercel altyapısıyla en hızlı ve güvenli çözümleri sunuyoruz.' },
             { q: 'İçeriklerimi kendim güncelleyebilir miyim?', a: 'Evet, kullanımı kolay CMS paneli ile içeriklerinizi kolayca güncelleyebilirsiniz.' },
             { q: 'Bakım ve destek dahil mi?', a: 'İlk 3 ay teknik destek ve güncelleme dahildir. Sonrası için uygun bakım paketlerimiz mevcuttur.' }
-        ],
-        price: '20.000₺ – 25.000₺'
+        ]
     },
     'e-ticaret-cozumleri': {
         title: 'E-Ticaret Çözümleri',
@@ -34,8 +34,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Hangi e-ticaret altyapılarını kullanıyorsunuz?', a: 'Shopify, İkas ve custom headless çözümler sunuyoruz. İhtiyacınıza göre en uygununu belirleriz.' },
             { q: 'Pazaryeri entegrasyonu dahil mi?', a: 'Evet, Trendyol, N11 ve diğer pazaryeri entegrasyonları proje kapsamına dahildir.' }
-        ],
-        price: '60.000₺ – 120.000₺'
+        ]
     },
     'ozel-yazilim-app': {
         title: 'Özel Yazılım / App',
@@ -46,20 +45,18 @@ export const serviceDetails = {
         faq: [
             { q: 'Hem iOS hem Android\'e çıkabilir mi?', a: 'Evet, React Native ile tek kod tabanından her iki platformda da yayınlanır.' },
             { q: 'Kaynak kodları bize mi ait?', a: 'Evet, proje tamamlandığında tüm kaynak kodları size teslim edilir.' }
-        ],
-        price: '40.000₺+'
+        ]
     },
     'lokal-seo': {
         title: 'Lokal SEO Paketi',
-        value: 'Google Haritalar\'da ve yerel aramalarda ilk sırada çıkın. Bölgenizdeki potansiyel müşteriler sizi bulsun.',
+        value: 'Google Haritalar\'da ve yerel aramalarda görünün. Bölgenizdeki potansiyel müşteriler sizi bulsun.',
         audience: ['Belirli bir bölgede hizmet veren işletmeler', 'Restoran, klinik, berber gibi yerel dükkanlar', 'Kırıkkale ve çevre illerde görünürlük isteyen firmalar'],
         includes: ['Google My Business Optimizasyonu', 'Yerel Backlink Çalışması', 'Yorum & İtibar Yönetimi', 'Haftalık GMB Postları', 'Yerel anahtar kelime analizi', 'Rakip izleme raporu'],
         delivery: 'Aylık sürekli hizmet (ilk sonuçlar 1-3 ay)',
         faq: [
             { q: 'Ne kadar sürede sonuç alırım?', a: 'Google Haritalar\'da 4-8 hafta içinde görünür iyileşme beklenir. SEO organik sonuçlar için 2-4 ay.' },
             { q: 'Sadece Kırıkkale için mi?', a: 'Hayır, Türkiye\'nin her ili ve ilçesi için lokal SEO çalışması yapıyoruz.' }
-        ],
-        price: '8.000₺ – 16.000₺/ay'
+        ]
     },
     'ulusal-global-seo': {
         title: 'Ulusal / Global SEO',
@@ -70,8 +67,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Garanti veriyor musunuz?', a: 'SEO\'da Google algoritması değişkendir, kesin sıra garantisi veremeyiz. Ancak veriye dayalı stratejilerle en yüksek etkiyi sağlıyoruz.' },
             { q: 'İçerik üretimi dahil mi?', a: 'Evet, aylık SEO odaklı blog yazıları ve sayfa optimizasyonları paket kapsamındadır.' }
-        ],
-        price: '20.000₺/ay+'
+        ]
     },
     'tanitim-filmi': {
         title: 'Tanıtım Filmi',
@@ -82,8 +78,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Drone çekimi dahil mi?', a: 'Evet, paketin içinde drone çekimi ve hava görüntüleri dahildir.' },
             { q: 'Kaç revizyon hakkımız var?', a: '2 revizyon turunu ücretsiz sunuyoruz. Ek revizyonlar için ayrı fiyatlandırma yapılır.' }
-        ],
-        price: '20.000₺ – 60.000₺'
+        ]
     },
     'urun-fotografciligi': {
         title: 'Ürün Fotoğrafçılığı',
@@ -94,8 +89,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Kaç ürün çekimi dahil?', a: 'Paket detayı görüşmede belirlenir. Ürün bazlı ve paket fiyatlandırma seçenekleri mevcuttur.' },
             { q: 'Stüdyoda mı yoksa dış mekanda mı çekiyorsunuz?', a: 'Her iki seçenek de mümkündür. İhtiyacınıza göre mekan belirleriz.' }
-        ],
-        price: '5.000₺ – 15.000₺'
+        ]
     },
     'reklam-yonetimi-google': {
         title: 'Google Ads (SEM) Yönetimi',
@@ -104,10 +98,9 @@ export const serviceDetails = {
         includes: ['Anahtar Kelime Analizi', 'Rakip Analizi', 'Dönüşüm Kurulumu', 'Negatif Kelime Optimizasyonu', 'A/B Testleri', 'Aylık Performans Raporu'],
         delivery: 'Aylık sürekli yönetim',
         faq: [
-            { q: 'Reklam bütçesi dahil mi?', a: 'Hayır, 8.000₺ - 11.000₺ yönetim ücretine ek olarak Google\'a ödenecek reklam bütçesi ayrıdır.' },
+            { q: 'Reklam bütçesi dahil mi?', a: 'Hayır. Google\'a ödenecek reklam bütçesi, yönetim ücretinden ayrıdır.' },
             { q: 'Minimum reklam bütçesi ne kadar olmalı?', a: 'Sektöre göre değişir, ancak etkili sonuçlar için aylık minimum 5.000-10.000₺ arası öneriyoruz.' }
-        ],
-        price: '8.000₺ – 11.000₺/ay'
+        ]
     },
     'reklam-yonetimi-sosyal': {
         title: 'Sosyal Medya Reklamları',
@@ -118,8 +111,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Kreatif görselleri siz mi hazırlıyorsunuz?', a: 'Evet, reklam tasarımları ve video kreatifler paket kapsamındadır.' },
             { q: 'Hangi platformlarda yönetim yapıyorsunuz?', a: 'Meta (Facebook/Instagram), TikTok, LinkedIn ve Pinterest reklam yönetimi yapıyoruz.' }
-        ],
-        price: '7.000₺ – 9.000₺/ay'
+        ]
     },
     '360-retainer-startup-growth': {
         title: '360° Startup Growth',
@@ -130,8 +122,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Minimum kaç ay anlaşma gerekli?', a: 'Dijital pazarlamada sonuçlar zamana yayıldığından minimum 3 aylık anlaşma öneriyoruz.' },
             { q: 'Hangi sosyal medya platformlarını yönetiyorsunuz?', a: 'Instagram ve Facebook varsayılan olarak dahildir. Ek platform talepleri ayrıca değerlendirilir.' }
-        ],
-        price: '15.000₺ – 20.000₺/ay'
+        ]
     },
     '360-retainer-market-domination': {
         title: '360° Market Domination',
@@ -142,8 +133,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Dedike bir ekip atanıyor mu?', a: 'Evet, markanıza özel account manager, stratejist ve içerik ekibi atanır.' },
             { q: 'Kriz yönetimi ne demek?', a: 'Olumsuz bir durum anında hızlı aksiyon alarak markanızın itibarını koruyoruz. 7/24 müdahale kapasitesi mevcuttur.' }
-        ],
-        price: '35.000₺ – 45.000₺/ay'
+        ]
     },
     'marka-kurumsal': {
         title: 'Marka & Kurumsal Kimlik',
@@ -154,10 +144,7 @@ export const serviceDetails = {
         faq: [
             { q: 'Kaç logo alternatifi sunuyorsunuz?', a: '3 farklı konsept sunuyoruz. Seçilen konsept üzerinde 3 revizyon hakkınız vardır.' },
             { q: 'Brand Book nedir?', a: 'Logonuzun, renklerinizin ve tipografinizin nasıl kullanılacağını anlatan kurumsal kimlik kılavuzudur.' }
-        ],
-        price: '18.000₺ – 40.000₺',
-        bundlePrice: '12.000₺',
-        bundleNote: '360° paket veya yazılım projesiyle birlikte alındığında başlangıç marka seti'
+        ]
     }
 };
 

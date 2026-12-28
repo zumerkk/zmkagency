@@ -1,9 +1,8 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import PageHero from '../components/ui/PageHero';
 import Reveal from '../components/ui/Reveal';
-import { Button, ArrowRight } from '../components/ui';
+import { Button, ArrowRight, Link } from '../components/ui';
 import { pillars } from '../data/capabilities';
 import siteConfig from '../config/siteConfig';
 import '../styles/home.css';
@@ -11,7 +10,7 @@ import '../styles/page.css';
 
 const DESTINATIONS = [
   { to: '/calismalar', label: 'Çalışmalar', text: 'Marka, yazılım ve büyüme alanındaki işlerimiz.' },
-  { to: '/hizmetler', label: 'Hizmetler', text: 'Dört disiplin altındaki tüm hizmetler ve fiyatlar.' },
+  { to: '/hizmetler', label: 'Hizmetler', text: 'Dört disiplin altındaki tüm hizmetler.' },
   { to: '/zmk-360', label: 'ZMK 360', text: 'Aylık yürüyen bütünleşik çalışma modeli.' },
   { to: '/iletisim', label: 'İletişim', text: 'Projenizi konuşmak için bize ulaşın.' },
 ];

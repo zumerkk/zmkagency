@@ -1,6 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { DisplayHeading, ArrowRight } from '../ui';
+import { DisplayHeading, ArrowRight, Link } from '../ui';
 import Reveal from '../ui/Reveal';
 import { industries, pillars } from '../../data/capabilities';
 import siteConfig from '../../config/siteConfig';

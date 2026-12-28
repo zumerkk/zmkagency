@@ -1,6 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { DisplayHeading, Button } from './index';
+import { DisplayHeading, Button, Link } from './index';
 
 /**
  * Shared page hero.

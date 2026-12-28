@@ -23,7 +23,7 @@
   <!-- Pre-paint fallback title only. ALL SEO meta (description, canonical, hreflang,
        OG, Twitter) is owned per-page by react-helmet-async via the <SEO> component and
        baked into each route by the prerender step — kept here would duplicate every tag. -->
-  <title>Kırıkkale Reklam Ajansı | Web Tasarım & Dijital Pazarlama | ZMK Agency</title>
+  <title>ZMK Ajans – Kırıkkale Reklam, Web ve Yazılım Ajansı | ZMK AGENCY</title>
 
   <!-- Google Tag Manager -->
   <script>(function (w, d, s, l, i) {
@@ -44,8 +44,8 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "ZMK Agency",
-    "alternateName": "ZMK Digital Agency",
-    "description": "Kırıkkale'nin lider 360° Dijital Reklam ve Yazılım Ajansı. Web tasarım, sosyal medya yönetimi, dijital dönüşüm ve kurumsal kimlik hizmetleri.",
+    "alternateName": ["ZMK Ajans", "ZMK Digital Agency"],
+    "description": "Marka, yazılım, dijital pazarlama ve prodüksiyonu tek ekipte birleştiren Kırıkkale merkezli ajans.",
     "image": "https://zmkagency.com/logo.png",
     "@id": "https://zmkagency.com/#organization",
     "url": "https://zmkagency.com",
@@ -83,10 +83,10 @@
       "name": "ZMK Agency Dijital Hizmetler",
       "itemListElement": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Yazılım & Kodlama", "description": "Özel yazılım çözümleri, mobil uygulamalar ve CRM sistemleri."}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web Tasarım & SEO", "description": "Google'da ilk sırada çıkmanızı sağlayan, yüksek performanslı web siteleri."}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sosyal Medya Yönetimi", "description": "Markanızı fenomene dönüştürecek viral içerik stratejileri."}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prodüksiyon & Tanıtım Filmi", "description": "Sinema kalitesinde reklamlar, drone çekimleri ve görsel hikaye anlatımı."}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marka Stratejisi & Kimlik", "description": "Markanızın ruhunu, duruşunu ve kurumsal sesini sıfırdan inşa ediyoruz."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web Tasarım & SEO", "description": "Google'ın okuyabildiği, telefonda hızlı açılan web siteleri."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sosyal Medya Yönetimi", "description": "İçerik planı, çekim, paylaşım ve aylık rapor."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prodüksiyon & Tanıtım Filmi", "description": "Tanıtım filmi, reklam videosu, fotoğraf ve drone çekimi."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marka Stratejisi & Kimlik", "description": "Marka stratejisi, logo ve kurumsal kimlik."}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dijital Dönüşüm Danışmanlığı", "description": "İşletmenizi A'dan Z'ye dijitalleştirin."}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "E-Ticaret & Pazaryeri", "description": "Shopify, İkas ve Pazaryeri kurulum ve yönetimi."}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Drone & Havadan Görüntüleme", "description": "4K/6K çözünürlükte sinematik hava çekimleri."}}
@@ -95,26 +95,18 @@
   }
   </script>
 
-  <!-- Structured Data: WebSite (for Sitelinks Search Box) -->
+  <!-- Structured Data: WebSite -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "ZMK Agency",
-    "alternateName": "ZMK Digital Agency",
+    "alternateName": ["ZMK Ajans", "ZMK Digital Agency"],
     "url": "https://zmkagency.com",
     "inLanguage": "tr",
     "publisher": {
       "@type": "Organization",
       "@id": "https://zmkagency.com/#organization"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://zmkagency.com/blog?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
     }
   }
   </script>
@@ -127,195 +119,37 @@
   <!-- End Google Tag Manager (noscript) -->
 
   <div id="root">
-    <!-- Noscript: Static fallback content for crawlers that don't execute JavaScript -->
+    <!-- Shown only where a page has no HTML of its own and JavaScript is off:
+         prerendering replaces it with the real page. Keep it short, true and
+         free of prices, because nobody will remember to update it. -->
     <noscript>
       <header>
-        <h1>ZMK Agency — Kırıkkale'nin 360° Dijital Reklam ve Yazılım Ajansı</h1>
+        <h1>ZMK Ajans — Kırıkkale'de marka, reklam, yazılım ve prodüksiyon</h1>
         <nav>
           <a href="/">Ana Sayfa</a> |
-          <a href="/services">Hizmetler</a> |
-          <a href="/pricing">Fiyatlar</a> |
-          <a href="/vision">Vizyon</a> |
-          <a href="/portfolio">Referanslar</a> |
-          <a href="/contact">İletişim</a> |
-          <a href="/esnaf-paket">Esnaf Paketi</a> |
-          <a href="/blog">Blog</a>
+          <a href="/hizmetler/">Hizmetler</a> |
+          <a href="/calismalar/">Çalışmalar</a> |
+          <a href="/fiyatlar/">Fiyat Teklifi</a> |
+          <a href="/hakkimizda/">Hakkımızda</a> |
+          <a href="/blog/">Blog</a> |
+          <a href="/iletisim/">İletişim</a>
         </nav>
       </header>
       <main>
-        <section>
-          <h2>Kırıkkale'nin Dijital Hakimiyeti</h2>
-          <p>Kırıkkale'nin en büyük 360° Reklam ve Yazılım Ajansı. Web tasarım, sosyal medya, prodüksiyon ve dijital
-            dönüşümle markanızı zirveye taşıyoruz.</p>
-        </section>
-
-        <section>
-          <h2>Hizmetlerimiz</h2>
-          <ul>
-            <li><strong>Yazılım & Kodlama</strong> — Özel yazılım çözümleri, mobil uygulamalar ve CRM sistemleri.</li>
-            <li><strong>Web Tasarım & SEO</strong> — Google'da ilk sırada çıkmanızı sağlayan, yüksek performanslı web
-              siteleri.</li>
-            <li><strong>Sosyal Medya Yönetimi</strong> — Markanızı fenomene dönüştürecek viral içerik stratejileri.</li>
-            <li><strong>Prodüksiyon & Tanıtım Filmi</strong> — Sinema kalitesinde reklamlar, drone çekimleri ve görsel
-              hikaye anlatımı.</li>
-            <li><strong>Marka Stratejisi & Kimlik</strong> — Markanızın ruhunu, duruşunu ve kurumsal sesini sıfırdan
-              inşa.</li>
-            <li><strong>Dijital Dönüşüm Danışmanlığı</strong> — İşletmenizi A'dan Z'ye dijitalleştirin.</li>
-            <li><strong>E-Ticaret & Pazaryeri</strong> — Shopify, İkas ve Pazaryeri kurulum ve yönetimi.</li>
-            <li><strong>Drone & Havadan Görüntüleme</strong> — 4K/6K çözünürlükte sinematik hava çekimleri.</li>
-            <li><strong>3D Tasarım & Animasyon</strong> — 3D modelleme, karakter tasarımı ve motion graphics.</li>
-            <li><strong>Kurumsal Baskı & Tasarım</strong> — Tişört, araç giydirme, promosyon ve matbaa çözümleri.</li>
-            <li><strong>PR & Influencer Marketing</strong> — Fenomen işbirlikleri ve basın bülteni yönetimi.</li>
-            <li><strong>Veri Analitiği & Growth</strong> — Verilere dayalı agresif büyüme stratejileri.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>Esnaf Dijitalleşme Paketi — 20.000₺</h2>
-          <p>Kırıkkale esnafına özel dijital dükkan kurulumu. Google Harita, web sitesi, sosyal medya ve profesyonel
-            çekim dahil.</p>
-          <ul>
-            <li>ZMK Business Web Sitesi (Tek Sayfa)</li>
-            <li>Google Harita (Business) Optimizasyonu</li>
-            <li>Mekan & Ürün Çekimi (Profesyonel Ekip)</li>
-            <li>Sosyal Medya Kurulumu & İlk İçerikler</li>
-            <li>QR Menü veya Dijital Kartvizit</li>
-          </ul>
-          <a href="/esnaf-paket">Esnaf Paketini İncele</a>
-        </section>
-
-        <section>
-          <h2>Hizmetler & Fiyatlandırma (2026)</h2>
-          <h3>Öne Çıkan Paketler</h3>
-          <ul>
-            <li>Dijital Başlangıç Paketi — 29.500₺ (Tek Seferlik)</li>
-            <li>Web + Google Görünürlük Paketi — 49.500₺</li>
-            <li>Sosyal Medya Aktif Paket — 19.500₺/ay (En Popüler)</li>
-            <li>Reklamlı Büyüme Paketi — 29.500₺/ay (reklam bütçesi hariç)</li>
-            <li>360° Yerel Marka Yönetimi — 45.000₺ – 55.000₺/ay (Prestij Paket)</li>
-            <li>Kurumsal Dijital Dönüşüm Paketi — 120.000₺ – 250.000₺+</li>
-          </ul>
-          <h3>Web Site Hizmetleri</h3>
-          <ul>
-            <li>Tek Sayfa Landing Page — 15.000₺ – 22.500₺</li>
-            <li>Başlangıç Kurumsal Web Site — 22.500₺ – 29.500₺</li>
-            <li>Profesyonel Kurumsal Web Site — 39.500₺ – 55.000₺</li>
-            <li>Premium Kurumsal Web Site — 65.000₺ – 85.000₺</li>
-            <li>E-Ticaret Sitesi — 75.000₺ – 150.000₺</li>
-            <li>Web Site Yenileme / Modernizasyon — 20.000₺ – 45.000₺</li>
-            <li>Web Site Bakım Paketi — 2.500₺ – 7.500₺/ay</li>
-          </ul>
-          <h3>Sosyal Medya Yönetimi</h3>
-          <ul>
-            <li>Başlangıç Sosyal Medya — 9.500₺ – 12.500₺/ay</li>
-            <li>Profesyonel Sosyal Medya — 17.500₺ – 25.000₺/ay</li>
-            <li>Sosyal Medya + Reels Aktif Paket — 27.500₺ – 35.000₺/ay</li>
-            <li>360° Sosyal Medya + Çekim — 40.000₺ – 55.000₺/ay</li>
-          </ul>
-          <h3>Reklam Yönetimi (reklam bütçesi hariç)</h3>
-          <ul>
-            <li>Meta Reklam Yönetimi — 7.500₺ – 10.000₺/ay</li>
-            <li>Google Reklam Yönetimi — 8.500₺ – 12.500₺/ay</li>
-            <li>Meta + Google Reklam Yönetimi — 17.500₺ – 22.500₺/ay</li>
-          </ul>
-          <h3>Google Görünürlüğü & SEO</h3>
-          <ul>
-            <li>Google Business Kurulum — 5.000₺ – 7.500₺</li>
-            <li>Google Haritalar SEO — 10.000₺ – 20.000₺/ay</li>
-            <li>Aylık SEO Yönetimi — 10.000₺ – 25.000₺/ay</li>
-          </ul>
-          <h3>Fotoğraf / Video Çekim</h3>
-          <ul>
-            <li>Profesyonel Çekim Günü — 10.000₺ – 15.000₺</li>
-            <li>Tanıtım Filmi — 25.000₺ – 75.000₺</li>
-            <li>Drone Çekimi — 7.500₺ – 20.000₺</li>
-          </ul>
-          <h3>Kurumsal Kimlik & Tasarım</h3>
-          <ul>
-            <li>Logo Tasarımı — 7.500₺ – 30.000₺</li>
-            <li>Kurumsal Kimlik Paketi — 20.000₺ – 45.000₺</li>
-          </ul>
-          <h3>Özel Yazılım</h3>
-          <ul>
-            <li>CRM / Müşteri Takip Sistemi — 75.000₺ – 150.000₺</li>
-            <li>Apart / Yurt Yönetim Sistemi — 120.000₺ – 250.000₺</li>
-            <li>Özel Yazılım Geliştirme — 150.000₺+</li>
-          </ul>
-          <h3>Mobil Uygulama</h3>
-          <ul>
-            <li>iOS + Android Uygulama — 180.000₺ – 350.000₺</li>
-            <li>Mobil Uygulama + Admin Panel — 250.000₺ – 500.000₺</li>
-          </ul>
-          <a href="/pricing">Tüm Hizmetleri ve Fiyatları Gör</a>
-        </section>
-
-        <section>
-          <h2>Neden ZMK?</h2>
-          <table>
-            <tr>
-              <th>Özellik</th>
-              <th>Diğer Ajanslar</th>
-              <th>ZMK Agency</th>
-            </tr>
-            <tr>
-              <td>Teknoloji</td>
-              <td>Yavaş Wordpress / Hazır Şablon</td>
-              <td>Özel Kodlama / React / Next.js</td>
-            </tr>
-            <tr>
-              <td>Raporlama</td>
-              <td>Ay Sonu PDF Raporu</td>
-              <td>Canlı Müşteri Paneli (Dashboard)</td>
-            </tr>
-            <tr>
-              <td>Hız</td>
-              <td>Ortalama (3-5 sn)</td>
-              <td>Işık Hızında (&lt;1 sn)</td>
-            </tr>
-            <tr>
-              <td>SEO</td>
-              <td>Temel Ayarlar</td>
-              <td>Kırıkkale & Global Dominasyon</td>
-            </tr>
-          </table>
-        </section>
-
-        <section>
-          <h2>Sıkça Sorulan Sorular</h2>
-          <dl>
-            <dt>Kırıkkale dışına hizmet veriyor musunuz?</dt>
-            <dd>Kesinlikle. ZMK AGENCY, Kırıkkale merkezli olsa da, dijitalin sınırları yoktur.</dd>
-            <dt>Süreç nasıl işliyor?</dt>
-            <dd>Önce analiz, sonra strateji, ardından kusursuz uygulama. Her adımda şeffaf iletişim ve raporlama.</dd>
-            <dt>Neden diğerleri değil de siz?</dt>
-            <dd>Biz sadece 'iş yapmıyoruz', marka inşa ediyoruz.</dd>
-          </dl>
-        </section>
-
-        <section>
-          <h2>Müşteri Yorumları</h2>
-          <blockquote>
-            <p>"ZMK ile çalışmak şirketimizin dijital kaderini değiştirdi. Satışlarımız ilk çeyrekte %300 arttı."</p>
-            <cite>Ahmet Y., CEO, Yüksel İnşaat</cite>
-          </blockquote>
-          <blockquote>
-            <p>"Sadece bir web sitesi değil, yaşayan bir marka inşa ettiler."</p>
-            <cite>Selin K., Kurucu, Moda Butik</cite>
-          </blockquote>
-        </section>
-
-        <footer>
-          <h2>İletişim</h2>
-          <p><strong>ZMK Agency</strong></p>
-          <p>Adres: Delice İş Hanı, Yenidoğan, Hürriyet Cd. No: 6/50 Kat:5, 71200 Kırıkkale Merkez/Kırıkkale</p>
-          <p>E-posta: iletisim@zmkagency.com</p>
-          <p>Telefon: +90 541 381 2114</p>
-          <p>© 2026 ZMK AGENCY. Tüm hakları saklıdır.</p>
-          <nav>
-            <a href="/legal/privacy">Gizlilik Politikası</a> |
-            <a href="/legal/terms">Kullanım Koşulları</a>
-          </nav>
-        </footer>
+        <p>ZMK Ajans (ZMK Agency); marka, yazılım, dijital pazarlama ve prodüksiyonu tek ekipte birleştiren,
+          Kırıkkale merkezli bir ajanstır.</p>
+        <ul>
+          <li><a href="/marka/">Marka</a> — strateji, kurumsal kimlik, logo ve basılı işler.</li>
+          <li><a href="/dijital/">Dijital Büyüme</a> — sosyal medya, Google ve Meta reklamları, SEO.</li>
+          <li><a href="/yazilim/">Yazılım</a> — web sitesi, e-ticaret, mobil uygulama ve özel yazılım.</li>
+          <li><a href="/studio/">Prodüksiyon</a> — fotoğraf, video, tanıtım filmi ve drone çekimi.</li>
+        </ul>
+        <h2>İletişim</h2>
+        <p>Delice İş Hanı, Yenidoğan, Hürriyet Cd. No: 6/50 Kat: 5, 71200 Kırıkkale</p>
+        <p><a href="tel:+905413812114">0541 381 21 14</a> |
+          <a href="mailto:iletisim@zmkagency.com">iletisim@zmkagency.com</a></p>
+        <p><a href="/legal/privacy/">Gizlilik Politikası</a> |
+          <a href="/legal/terms/">Kullanım Koşulları</a></p>
       </main>
     </noscript>
   </div>

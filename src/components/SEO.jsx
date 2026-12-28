@@ -1,19 +1,20 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
+import { pageUrl } from '../lib/paths';
 
 const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType, breadcrumbs, noindex }) => {
     const location = useLocation();
     const siteTitle = "ZMK AGENCY";
-    const finalTitle = title ? `${title} | ${siteTitle}` : "Kırıkkale Reklam Ajansı | Web Tasarım & Dijital Pazarlama | ZMK Agency";
+    const finalTitle = title ? `${title} | ${siteTitle}` : "ZMK Ajans – Kırıkkale Reklam, Web ve Yazılım Ajansı | ZMK AGENCY";
     // No "lider"/"en iyi" self-claims: they are unverifiable and this string is
     // the fallback description for every page that does not set its own.
     const defaultDesc = "ZMK AGENCY; marka, yazılım, dijital pazarlama ve prodüksiyonu tek merkezde birleştirir. Kırıkkale merkezli, Türkiye çapında çalışan büyüme ve teknoloji ortağınız.";
 
-    // URL Construction
+    // URL Construction. pageUrl keeps the trailing slash, so the canonical is
+    // the address the host really serves — see lib/paths.
     const baseUrl = 'https://zmkagency.com';
-    const path = location.pathname;
-    const currentUrl = canonical || `${baseUrl}${path}`;
+    const currentUrl = canonical || pageUrl(location.pathname);
     const defaultImage = `${baseUrl}/og-image.jpg`;
     const finalImage = ogImage ? (ogImage.startsWith('http') ? ogImage : `${baseUrl}${ogImage}`) : defaultImage;
 
@@ -22,7 +23,8 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "ZMK Agency",
-        "alternateName": "ZMK Digital Agency",
+        // "ZMK Ajans" is how people in Kırıkkale search for and say the name.
+        "alternateName": ["ZMK Ajans", "ZMK Digital Agency"],
         "description": defaultDesc,
         "image": `${baseUrl}/logo.png`,
         "@id": `${baseUrl}/#organization`,
@@ -58,21 +60,13 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
         }
     };
 
-    // WebSite + SearchAction Schema (for Google sitelinks search box)
+    // No SearchAction: the site has no search results page for it to point at.
     const webSiteSchema = {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "ZMK Agency",
-        "alternateName": "ZMK AGENCY",
-        "url": baseUrl,
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": `${baseUrl}/services?q={search_term_string}`
-            },
-            "query-input": "required name=search_term_string"
-        }
+        "alternateName": ["ZMK Ajans", "ZMK AGENCY"],
+        "url": baseUrl
     };
 
     // Organization Schema
@@ -80,6 +74,7 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "ZMK Agency",
+        "alternateName": "ZMK Ajans",
         "url": baseUrl,
         "logo": `${baseUrl}/logo.png`,
         "contactPoint": {
@@ -121,8 +116,8 @@ const SEO = ({ title, description, keywords, schema, canonical, ogImage, ogType,
             {noindex && <meta name="robots" content="noindex, follow" />}
 
             <link rel="canonical" href={currentUrl} />
-            <link rel="alternate" hrefLang="tr" href={baseUrl + path} />
-            <link rel="alternate" hrefLang="x-default" href={baseUrl + path} />
+            <link rel="alternate" hrefLang="tr" href={currentUrl} />
+            <link rel="alternate" hrefLang="x-default" href={currentUrl} />
 
             {/* Open Graph / Social Media */}
             <meta property="og:title" content={finalTitle} />

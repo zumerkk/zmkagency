@@ -39,7 +39,7 @@
   background: var(--gold);
 }
 
-/* ---- Commercial facts ---------------------------------------------------- */
+/* ---- Facts --------------------------------------------------------------- */
 .sd-side {
   padding: var(--s6);
   border: 1px solid var(--line);
@@ -62,8 +62,6 @@
   line-height: 1.35;
 }
 
-.sd-fact__value--price { font-size: var(--fs-h3); color: var(--gold); }
-.sd-fact__note { font-size: var(--fs-xs); color: var(--fg-faint); margin: var(--s2) 0 0; line-height: 1.55; }
 .sd-cta .zmk-btn { width: 100%; }
 
 /* ---- Audience ------------------------------------------------------------ */

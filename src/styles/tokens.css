@@ -431,12 +431,19 @@
 .reveal.is-in .r-up,
 .reveal.is-in.r-up { opacity: 1; transform: none; }
 
-/* Line-by-line mask reveal for display type. */
-.reveal .r-line { overflow: hidden; display: block; }
+/* Line-by-line mask reveal for display type.
+   The line box is shorter than the letters, so the mask reaches past it: with
+   `overflow: hidden` the dots of Ö and İ and the tails of ç, ş and j were cut. */
+.r-line {
+  --line-mask: inset(-0.12em -0.1em -0.24em);
+  --line-hidden: translateY(calc(100% + 0.36em));
+}
+
+.reveal .r-line { clip-path: var(--line-mask); display: block; }
 
 .reveal .r-line > span {
   display: block;
-  transform: translateY(100%);
+  transform: var(--line-hidden);
   transition: transform var(--dur-section) var(--ease-out) var(--reveal-delay);
 }
 

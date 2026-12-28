@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight } from './ui';
+import { ArrowRight, Link } from './ui';
 import siteConfig from '../config/siteConfig';
 import { pillars } from '../data/capabilities';
 import '../styles/Footer.css';
@@ -9,7 +8,7 @@ const NAVIGATION = [
   { to: '/calismalar', label: 'Çalışmalar' },
   { to: '/hizmetler', label: 'Hizmetler' },
   { to: '/zmk-360', label: 'ZMK 360' },
-  { to: '/fiyatlar', label: 'Fiyatlar' },
+  { to: '/fiyatlar', label: 'Fiyat Teklifi' },
   { to: '/hakkimizda', label: 'Hakkımızda' },
   { to: '/blog', label: 'Magazine' },
   { to: '/iletisim', label: 'İletişim' },
@@ -126,7 +125,7 @@ const Footer = () => {
         </div>
 
         <div className="footer__bottom">
-          <p className="footer__copy">© {year} {siteConfig.legalName}. Tüm hakları saklıdır.</p>
+          <p className="footer__copy">© {year} {siteConfig.legalName} ({siteConfig.localName}). Tüm hakları saklıdır.</p>
           <ul className="footer__legal">
             <li><Link to="/legal/privacy">Gizlilik Politikası</Link></li>
             <li><Link to="/legal/terms">Kullanım Koşulları</Link></li>

@@ -4,50 +4,31 @@ import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
 import { DisplayHeading, Button, TextCTA } from '../components/ui';
 import WizardForm from '../components/WizardForm';
-import {
-  packages, webTiers, serviceCategories, extras, assurances, PERIOD_LABEL,
-} from '../data/pricingData';
+import { quoteSteps, serviceCategories, extras, assurances } from '../data/pricingData';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/pages/pricing.css';
 
-/** Parse "20.000₺ – 25.000₺" → "20000" for Offer schema. */
-const lowPrice = (price = '') => {
-  const match = price.match(/[\d.]+/);
-  return match ? match[0].replace(/\./g, '') : undefined;
-};
-
 /**
- * /fiyatlar — pricing.
+ * /fiyatlar — how a price is set, and the quote request.
  *
- * Every figure on this page comes from src/data/pricingData.js and is rendered
- * verbatim. No price is computed, rounded, formatted or hardcoded here; that
- * file stays the single source of truth so a price can never drift between the
- * page, the schema and the proposal.
- *
- * Presentation was rebuilt: the previous version used SaaS-style comparison
- * cards with per-tier accent colours. It now reads as an editorial rate card —
- * price rows with the strikethrough previous price kept where the data has one.
+ * No amounts are published: the page explains what each service covers and
+ * what moves its price, then hands over to the quote wizard. Content lives in
+ * src/data/pricingData.js, which must stay free of amounts and internal notes.
  */
 const Pricing = ({ wizardT }) => {
   const [showWizard, setShowWizard] = useState(false);
 
-  const offerSchema = {
+  const catalogSchema = {
     '@context': 'https://schema.org',
     '@type': 'OfferCatalog',
-    name: 'ZMK Agency Hizmet ve Fiyat Listesi',
+    name: 'ZMK Agency Hizmetleri',
+    url: pageUrl('/fiyatlar'),
     itemListElement: serviceCategories.flatMap((cat) =>
       cat.items.map((item) => ({
         '@type': 'Offer',
-        name: item.name,
-        ...(lowPrice(item.price) && {
-          priceSpecification: {
-            '@type': 'PriceSpecification',
-            price: lowPrice(item.price),
-            priceCurrency: 'TRY',
-          },
-        }),
         itemOffered: { '@type': 'Service', name: item.name, description: item.note },
       }))
     ),
@@ -58,100 +39,54 @@ const Pricing = ({ wizardT }) => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Fiyatlar', item: `${siteConfig.url}/fiyatlar` },
+      { '@type': 'ListItem', position: 2, name: 'Fiyat Teklifi', item: pageUrl('/fiyatlar') },
     ],
   };
 
   return (
     <>
       <SEO
-        title="Hizmetler & Fiyatlandırma 2026 | Web, Sosyal Medya, Reklam, Yazılım"
-        description="ZMK Agency 2026 Kırıkkale fiyat listesi: kurumsal web sitesi 20.000₺'den, sosyal medya yönetimi 8.000₺/ay'dan, reklam yönetimi, SEO, çekim, kurumsal kimlik, özel yazılım ve mobil uygulama."
-        keywords="kırıkkale web tasarım fiyatları, sosyal medya yönetimi fiyat, reklam ajansı fiyat listesi, kurumsal kimlik fiyat"
-        schema={offerSchema}
+        title="Kırıkkale Web Sitesi ve Reklam Fiyat Teklifi"
+        description="Web sitesi, sosyal medya, reklam, SEO, çekim ve yazılım için fiyatı ne belirler? Kapsamı konuşalım; süreyi ve tutarı yazılı teklifle verelim."
+        keywords="kırıkkale web tasarım fiyatları, sosyal medya yönetimi fiyat, reklam ajansı fiyat teklifi, kurumsal kimlik fiyat"
+        schema={catalogSchema}
         breadcrumbs={breadcrumbs}
       />
 
       <PageHero
-        label="Fiyatlar"
-        crumbs={[{ label: 'Ana Sayfa', to: '/' }, { label: 'Fiyatlar' }]}
-        lines={['Net kapsam,', <span className="zmk-gold" key="2">net fiyat.</span>]}
-        lead="Neyin dahil olduğu baştan bellidir. Aşağıdaki aralıklar başlangıç fiyatlarıdır; kesin teklif kapsam netleştikten sonra verilir."
+        label="Fiyat Teklifi"
+        crumbs={[{ label: 'Ana Sayfa', to: '/' }, { label: 'Fiyat Teklifi' }]}
+        lines={['Önce kapsam,', <span className="zmk-gold" key="2">sonra yazılı fiyat.</span>]}
+        lead="Aynı isimli iki işin kapsamı aynı olmuyor. Önce ihtiyacınızı dinliyor, sonra neyin dahil olduğunu, süreyi ve tutarı tek bir yazılı teklifte veriyoruz."
         actions={
           <>
             <Button onClick={() => setShowWizard(true)}>Teklif Al</Button>
-            <Button to="/zmk-360" variant="ghost">ZMK 360'ı İncele</Button>
+            <Button href={siteConfig.contact.whatsapp} variant="ghost">WhatsApp'tan Ulaş</Button>
           </>
         }
       />
 
-      {/* Featured packages */}
-      <section className="zmk-chapter zmk-chapter--carbon">
+      {/* How a quote is made */}
+      <section className="zmk-chapter zmk-chapter--obsidian">
         <div className="zmk-container">
           <Reveal className="page-head">
-            <p className="zmk-micro">Paketler</p>
-            <h2 className="zmk-h2 r-up">Öne çıkan paketler</h2>
+            <p className="zmk-micro">Süreç</p>
+            <h2 className="zmk-h2 r-up">Teklif nasıl çıkıyor?</h2>
           </Reveal>
 
-          <Reveal className="price-packages">
-            {packages.map((pkg, i) => (
-              <article className="price-pkg r-up" key={pkg.id} style={{ transitionDelay: `${i * 80}ms` }}>
-                <p className="zmk-micro price-pkg__n">{pkg.no}</p>
-                <h3 className="price-pkg__name">{pkg.name}</h3>
-                <p className="price-pkg__audience">{pkg.audience}</p>
-
-                <p className="price-pkg__price">
-                  {pkg.previousPrice && <s className="price-pkg__was">{pkg.previousPrice}</s>}
-                  <span className="price-pkg__now">{pkg.price}</span>
-                  {pkg.period && <span className="price-pkg__period">{PERIOD_LABEL[pkg.period]}</span>}
-                </p>
-
-                {pkg.description && <p className="price-pkg__desc">{pkg.description}</p>}
-
-                {pkg.features?.length > 0 && (
-                  <ul className="price-pkg__features">
-                    {pkg.features.map((f) => <li key={f}>{f}</li>)}
-                  </ul>
-                )}
-
-                <Button onClick={() => setShowWizard(true)} variant="ghost" className="price-pkg__cta">
-                  Teklif Al
-                </Button>
-              </article>
+          <Reveal className="local-points">
+            {quoteSteps.map((step, i) => (
+              <div className="local-point r-up" key={step.no} style={{ transitionDelay: `${i * 80}ms` }}>
+                <p className="zmk-micro local-point__n">{step.no}</p>
+                <h3 className="local-point__title">{step.title}</h3>
+                <p className="local-point__text">{step.text}</p>
+              </div>
             ))}
           </Reveal>
         </div>
       </section>
 
-      {/* Web tiers */}
-      {webTiers?.length > 0 && (
-        <section className="zmk-chapter zmk-chapter--obsidian">
-          <div className="zmk-container">
-            <Reveal className="page-head">
-              <p className="zmk-micro">Web</p>
-              <h2 className="zmk-h2 r-up">Web sitesi seviyeleri</h2>
-            </Reveal>
-
-            <Reveal className="price-tiers">
-              {webTiers.map((tier, i) => (
-                <article className="price-tier r-up" key={tier.name} style={{ transitionDelay: `${i * 80}ms` }}>
-                  <h3 className="price-tier__name">{tier.name}</h3>
-                  <p className="price-tier__price">
-                    {tier.previousPrice && <s className="price-pkg__was">{tier.previousPrice}</s>}
-                    <span className="price-pkg__now">{tier.price}</span>
-                  </p>
-                  <p className="price-tier__tagline">{tier.tagline}</p>
-                  <ul className="price-tier__features">
-                    {tier.features.map((f) => <li key={f}>{f}</li>)}
-                  </ul>
-                </article>
-              ))}
-            </Reveal>
-          </div>
-        </section>
-      )}
-
-      {/* Full rate card, by category */}
+      {/* Services, by category, each with what moves its price */}
       {serviceCategories.map((cat, index) => (
         <section
           className={`zmk-chapter ${index % 2 === 0 ? 'zmk-chapter--carbon' : 'zmk-chapter--obsidian'}`}
@@ -161,89 +96,68 @@ const Pricing = ({ wizardT }) => {
         >
           <div className="zmk-container">
             <Reveal className="page-head">
-              <p className="zmk-micro">{String(index + 1).padStart(2, '0')} — Fiyat listesi</p>
+              <p className="zmk-micro">{String(index + 1).padStart(2, '0')} — Hizmet</p>
               <h2 className="zmk-h2 r-up" id={`cat-${cat.id}`}>{cat.title}</h2>
-              {cat.tagline && <p className="zmk-lead r-up">{cat.tagline}</p>}
+              <p className="zmk-lead r-up">{cat.tagline}</p>
             </Reveal>
 
             <Reveal className="price-table">
               {cat.items.map((item, i) => (
-                <div className={`price-row r-up ${item.popular ? 'is-popular' : ''}`} key={item.name} style={{ transitionDelay: `${i * 40}ms` }}>
-                  <div className="price-row__id">
-                    <h3 className="price-row__name">
-                      {item.name}
-                      {item.popular && <span className="price-row__badge">Çok tercih edilen</span>}
-                    </h3>
-                    {item.note && <p className="price-row__note">{item.note}</p>}
-                  </div>
-
-                  <div className="price-row__price">
-                    {item.previousPrice && <s className="price-pkg__was">{item.previousPrice}</s>}
-                    <span className="price-pkg__now">{item.price}</span>
-                    {item.period && <span className="price-pkg__period">{PERIOD_LABEL[item.period]}</span>}
-                  </div>
+                <div className="price-row r-up" key={item.name} style={{ transitionDelay: `${i * 40}ms` }}>
+                  <h3 className="price-row__name">{item.name}</h3>
+                  <p className="price-row__note">{item.note}</p>
                 </div>
               ))}
             </Reveal>
 
-            {cat.quote && (
-              <Reveal className="price-quote r-up">
-                <p>{cat.quote}</p>
-              </Reveal>
-            )}
+            <Reveal className="price-factors r-up">
+              <h3 className="zmk-micro price-factors__label">Fiyatı ne belirler</h3>
+              <p>{cat.factors}</p>
+            </Reveal>
           </div>
         </section>
       ))}
 
       {/* Extras */}
-      {extras?.length > 0 && (
-        <section className="zmk-chapter zmk-chapter--graphite">
-          <div className="zmk-container">
-            <Reveal className="page-head">
-              <p className="zmk-micro">Ek işler</p>
-              <h2 className="zmk-h2 r-up">Tek seferlik ek hizmetler</h2>
-            </Reveal>
+      <section className="zmk-chapter zmk-chapter--graphite">
+        <div className="zmk-container">
+          <Reveal className="page-head">
+            <p className="zmk-micro">Ek işler</p>
+            <h2 className="zmk-h2 r-up">Tek seferlik ek hizmetler</h2>
+          </Reveal>
 
-            <Reveal className="price-table">
+          <Reveal>
+            <ul className="price-extras">
               {extras.map((extra, i) => (
-                <div className="price-row r-up" key={extra.name} style={{ transitionDelay: `${i * 35}ms` }}>
-                  <div className="price-row__id">
-                    <h3 className="price-row__name">{extra.name}</h3>
-                  </div>
-                  <div className="price-row__price">
-                    <span className="price-pkg__now">{extra.price}</span>
-                  </div>
-                </div>
+                <li className="r-up" key={extra} style={{ transitionDelay: `${i * 35}ms` }}>{extra}</li>
               ))}
-            </Reveal>
-          </div>
-        </section>
-      )}
+            </ul>
+          </Reveal>
+        </div>
+      </section>
 
       {/* Assurances */}
-      {assurances?.length > 0 && (
-        <section className="zmk-chapter zmk-chapter--obsidian">
-          <div className="zmk-container">
-            <Reveal className="page-head">
-              <p className="zmk-micro">Çalışma şeklimiz</p>
-              <h2 className="zmk-h2 r-up">Sürpriz maliyet yok</h2>
-            </Reveal>
+      <section className="zmk-chapter zmk-chapter--obsidian">
+        <div className="zmk-container">
+          <Reveal className="page-head">
+            <p className="zmk-micro">Çalışma şeklimiz</p>
+            <h2 className="zmk-h2 r-up">Sürpriz maliyet yok</h2>
+          </Reveal>
 
-            <Reveal className="price-assurances">
-              {assurances.map((a, i) => (
-                <div className="price-assurance r-up" key={a.title} style={{ transitionDelay: `${i * 70}ms` }}>
-                  <h3 className="price-assurance__title">{a.title}</h3>
-                  <p className="price-assurance__text">{a.text}</p>
-                </div>
-              ))}
-            </Reveal>
+          <Reveal className="price-assurances">
+            {assurances.map((a, i) => (
+              <div className="price-assurance r-up" key={a.title} style={{ transitionDelay: `${i * 70}ms` }}>
+                <h3 className="price-assurance__title">{a.title}</h3>
+                <p className="price-assurance__text">{a.text}</p>
+              </div>
+            ))}
+          </Reveal>
 
-            <Reveal className="r-up" style={{ marginTop: 'var(--s8)' }}>
-              <TextCTA to="/zmk-360">Aylık bütünleşik model: ZMK 360</TextCTA>
-            </Reveal>
-          </div>
-        </section>
-      )}
+          <Reveal className="r-up" style={{ marginTop: 'var(--s8)' }}>
+            <TextCTA to="/zmk-360">Aylık bütünleşik model: ZMK 360</TextCTA>
+          </Reveal>
+        </div>
+      </section>
 
       {/* Closing */}
       <section className="zmk-chapter zmk-chapter--ivory chapter-closing">

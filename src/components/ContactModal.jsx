@@ -55,10 +55,10 @@ const ContactModal = ({ t, onClose }) => {
     ];
 
     const budgetOptions = [
-        '8.000₺ - 15.000₺',
-        '15.000₺ - 30.000₺',
-        '30.000₺ - 60.000₺',
-        '60.000₺ - 120.000₺+',
+        '20.000 TL’ye kadar',
+        '20.000 – 40.000 TL',
+        '40.000 – 100.000 TL',
+        '100.000 TL üzeri',
         'Sadece Proje (Tek Seferlik)'
     ];
 

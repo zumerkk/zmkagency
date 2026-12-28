@@ -1,11 +1,11 @@
 import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, ArrowRight, Link } from '../components/ui';
 import { blogData } from '../data/blogData';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/pages/blog.css';
@@ -48,7 +48,7 @@ const Blog = () => {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: 'ZMK Magazine',
-    url: `${siteConfig.url}/blog`,
+    url: pageUrl('/blog'),
     publisher: { '@type': 'Organization', '@id': `${siteConfig.url}/#organization` },
     blogPost: blogData.slice(0, 10).map((post) => ({
       '@type': 'BlogPosting',
@@ -56,7 +56,7 @@ const Blog = () => {
       description: post.excerpt,
       datePublished: post.date,
       author: { '@type': 'Organization', name: post.author },
-      url: `${siteConfig.url}/blog/${post.slug}`,
+      url: pageUrl(`/blog/${post.slug}`),
     })),
   };
 

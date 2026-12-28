@@ -1,11 +1,16 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+// eslint-disable-next-line no-restricted-imports -- the one place that wraps it
+import { Link as RouterLink } from 'react-router-dom';
+import { withSlash } from '../../lib/paths';
 
 /* ==========================================================================
    Shared UI primitives.
    Small, unopinionated, and the only place these shapes are defined — so a
    button or an arrow looks identical on every route.
    ========================================================================== */
+
+/** Internal link. Always points at the address form the host can open — see lib/paths. */
+export const Link = ({ to, ...rest }) => <RouterLink to={withSlash(to)} {...rest} />;
 
 export const ArrowRight = ({ size = 15 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"

@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, ArrowRight, Link } from '../components/ui';
 import { works, disciplineLabels } from '../data/workData';
 import { pillars } from '../data/capabilities';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 
@@ -48,7 +48,7 @@ const PortfolioPage = () => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Çalışmalar', item: `${siteConfig.url}/calismalar` },
+      { '@type': 'ListItem', position: 2, name: 'Çalışmalar', item: pageUrl('/calismalar') },
     ],
   };
 

@@ -1,12 +1,12 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/ui/Reveal';
 import PageHero from '../components/ui/PageHero';
-import { DisplayHeading, Button, TextCTA, ArrowRight } from '../components/ui';
+import { DisplayHeading, Button, TextCTA, ArrowRight, Link } from '../components/ui';
 import { services } from '../data/servicesData';
 import { pillars, processSteps } from '../data/capabilities';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/pages/services.css';
@@ -70,7 +70,7 @@ const ServicesPage = () => {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: `${siteConfig.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${siteConfig.url}/hizmetler` },
+      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: pageUrl('/hizmetler') },
     ],
   };
 
@@ -91,7 +91,7 @@ const ServicesPage = () => {
         actions={
           <>
             <Button to="/iletisim">Projeni Konuşalım</Button>
-            <Button to="/fiyatlar" variant="ghost">Fiyatları İncele</Button>
+            <Button to="/fiyatlar" variant="ghost">Fiyatı Ne Belirler?</Button>
           </>
         }
       />

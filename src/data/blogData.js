@@ -397,10 +397,10 @@ export const blogData = [
             <p>Ajansın daha önce hangi firmalarla çalıştığını, hangi sektörlerde deneyimi olduğunu mutlaka araştırın. Kırıkkale'de yerel referanslar özellikle önemlidir — aynı pazarı tanıyan bir ajans, stratejileri daha isabetli oluşturur.</p>
 
             <h3>2. 360° Hizmet Sunuyor mu?</h3>
-            <p>Web tasarımı bir yere, sosyal medyayı başka bir yere, SEO'yu ayrı bir freelancer'a yaptırmak markanızın tutarlılığını bozar. İdeal ajans, tüm dijital kanalları tek çatı altında yönetmelidir. <a href="/services">ZMK Agency olarak 12+ dijital hizmeti entegre şekilde sunuyoruz.</a></p>
+            <p>Web tasarımı bir yere, sosyal medyayı başka bir yere, SEO'yu ayrı bir freelancer'a yaptırmak markanızın tutarlılığını bozar. İdeal ajans, tüm dijital kanalları tek çatı altında yönetmelidir. <a href="/hizmetler/">ZMK Agency olarak 12+ dijital hizmeti entegre şekilde sunuyoruz.</a></p>
 
-            <h3>3. Şeffaf Fiyatlandırma Politikası</h3>
-            <p>Gizli maliyetler, belirsiz fiyatlar ve "sonradan konuşuruz" yaklaşımı kırmızı bayraktır. İyi bir ajans, <a href="/pricing">fiyatlarını açıkça paylaşır</a> ve her kalemin ne anlama geldiğini anlatır.</p>
+            <h3>3. Yazılı Kapsam ve Fiyat</h3>
+            <p>Gizli maliyetler, belirsiz fiyatlar ve "sonradan konuşuruz" yaklaşımı kırmızı bayraktır. İyi bir ajans <a href="/fiyatlar/">fiyatı neyin belirlediğini</a> anlatır, kapsamı ve tutarı yazılı teklifle verir.</p>
 
             <h3>4. Ölçülebilir Sonuçlar Vaat Ediyor mu?</h3>
             <p>"Çok güzel postlar atarız" yeterli değildir. Ajansınız size aylık raporlarla kaç kişiye ulaştığınızı, kaç müşteri kazandığınızı ve ROI'nizi gösterebilmelidir.</p>
@@ -415,7 +415,7 @@ export const blogData = [
             <p>Ajansınıza ulaşamıyorsanız, çalışmanın bir anlamı yoktur. Hızlı dönüş, düzenli toplantı ve proaktif yaklaşım olmazsa olmazdır.</p>
 
             <h2>Sonuç: Kırıkkale'de Doğru Ajansı Bulun</h2>
-            <p>Bu 7 kriteri göz önünde bulundurarak Kırıkkale'deki reklam ajanslarını değerlendirin. <strong>ZMK Agency olarak tüm bu kriterleri fazlasıyla karşılıyoruz</strong> — şeffaf fiyatlandırma, 360° hizmet, yerel referanslar ve ölçülebilir sonuçlar. <a href="/contact">Ücretsiz strateji görüşmesi için bize ulaşın.</a></p>
+            <p>Bu 7 kriteri göz önünde bulundurarak Kırıkkale'deki reklam ajanslarını değerlendirin. <strong>ZMK Agency olarak biz de bu kriterlere göre çalışıyoruz</strong> — yazılı teklif, 360° hizmet, <a href="/calismalar/">yayındaki işler</a> ve aylık rapor. <a href="/iletisim/">Ücretsiz strateji görüşmesi için bize ulaşın.</a></p>
         `,
         category: "Reklam",
         date: "04 Mart 2026",
@@ -432,36 +432,36 @@ export const blogData = [
             <p>Kırıkkale'de yazılım sektörü hızla büyüyor. Artık sadece büyükşehirlerdeki firmalar değil, Anadolu'daki yazılım şirketleri de uluslararası kalitede hizmet sunuyor. Peki Kırıkkale'de yazılım yaptırmak istediğinizde nelere dikkat etmelisiniz?</p>
 
             <h2>Kırıkkale'de Yazılım Ne Kadara Mal Olur?</h2>
-            <p>Yazılım fiyatları, projenin kapsamına göre büyük farklılıklar gösterir. İşte 2026 yılı itibariyle Kırıkkale'deki güncel fiyat aralıkları:</p>
+            <p>Yazılım fiyatları, projenin kapsamına göre büyük farklılıklar gösterir; aynı isimli iki işin fiyatı bu yüzden birbirini tutmaz. Teklif istemeden önce şu başlıkları netleştirin:</p>
 
             <table style="width:100%; border-collapse:collapse; margin:20px 0;">
                 <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
                     <th style="text-align:left; padding:12px;">Hizmet</th>
-                    <th style="text-align:right; padding:12px;">Fiyat Aralığı</th>
+                    <th style="text-align:left; padding:12px;">Fiyatı ne belirler</th>
                 </tr>
                 <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
                     <td style="padding:12px;">Kurumsal Web Sitesi</td>
-                    <td style="text-align:right; padding:12px;">20.000₺ – 45.000₺</td>
+                    <td style="padding:12px;">Sayfa ve dil sayısı, metin ve fotoğrafın kimden geleceği</td>
                 </tr>
                 <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
                     <td style="padding:12px;">E-Ticaret Sitesi</td>
-                    <td style="text-align:right; padding:12px;">60.000₺ – 120.000₺</td>
+                    <td style="padding:12px;">Ürün sayısı, ödeme, kargo ve pazaryeri bağlantıları</td>
                 </tr>
                 <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
                     <td style="padding:12px;">Mobil Uygulama</td>
-                    <td style="text-align:right; padding:12px;">90.000₺ – 320.000₺+</td>
+                    <td style="padding:12px;">Ekran sayısı, üyelik, bildirim, yönetim paneli</td>
                 </tr>
                 <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
                     <td style="padding:12px;">Özel Yazılım / SaaS</td>
-                    <td style="text-align:right; padding:12px;">40.000₺ – 120.000₺+</td>
+                    <td style="padding:12px;">Kullanıcı rolleri, bağlanılacak sistemler, taşınacak veri</td>
                 </tr>
             </table>
 
             <h3>Ucuz mu Kaliteli mi?</h3>
-            <p>5.000₺'ye web sitesi yaptıranlar, genellikle 6 ay sonra siteyi yeniden yaptırmak zorunda kalır. Ucuz çözümler genellikle hazır şablon, yavaş hosting ve SEO uyumsuz altyapı anlamına gelir.</p>
+            <p>Çok düşük fiyat genellikle hazır şablon, yavaş hosting ve SEO uyumsuz altyapı anlamına gelir. Teklifte neyin dahil olmadığını da sorun; sonradan eklenen işler ucuz siteyi pahalıya getirebilir.</p>
 
             <h3>Modern Teknolojiler Fark Yaratır</h3>
-            <p><a href="/services/kurumsal-web-sitesi">ZMK Agency olarak React ve Next.js</a> kullanıyoruz. Bu teknolojiler WordPress'e göre 10 kat daha hızlı yüklenir, daha güvenlidir ve SEO uyumludur.</p>
+            <p><a href="/services/kurumsal-web-sitesi/">ZMK Agency olarak React ve Next.js</a> kullanıyoruz. Bu teknolojiler WordPress'e göre 10 kat daha hızlı yüklenir, daha güvenlidir ve SEO uyumludur.</p>
 
             <h3>Teklif Karşılaştırma İpuçları</h3>
             <p>En az 3 firmadan teklif alın ve şu soruları sorun:</p>
@@ -474,7 +474,7 @@ export const blogData = [
             </ul>
 
             <h2>Neden ZMK Agency?</h2>
-            <p>Kırıkkale merkezli olmanın avantajıyla yüz yüze toplantı imkanı sunuyoruz. Modern teknolojiler, <a href="/pricing">şeffaf fiyatlandırma</a> ve 50+ referans ile güvenle çalışabilirsiniz. <a href="/contact">Hemen teklif alın.</a></p>
+            <p>Kırıkkale merkezli olmanın avantajıyla yüz yüze toplantı imkanı sunuyoruz. Kapsamı ve tutarı <a href="/fiyatlar/">yazılı teklifle</a> veriyoruz; <a href="/calismalar/">yaptığımız işleri</a> sitemizde görebilirsiniz. <a href="/iletisim/">Hemen teklif alın.</a></p>
         `,
         category: "Web & Yazılım",
         date: "04 Mart 2026",
@@ -502,7 +502,7 @@ export const blogData = [
 
             <h2>Adım 2: Web Sitenizi SEO Uyumlu Hale Getirin</h2>
             <p>Web sitenizin teknik altyapısı, Google'ın sizi anlaması için kritiktir. Schema markup, hızlı yükleme (<1sn), mobil uyumluluk ve doğru başlık hiyerarşisi (H1-H2-H3) olmazsa olmazdır.</p>
-            <p><a href="/services/lokal-seo">ZMK Agency Lokal SEO hizmetimiz</a> ile tüm teknik optimizasyonları sizin için yapıyoruz.</p>
+            <p><a href="/services/lokal-seo/">ZMK Agency Lokal SEO hizmetimiz</a> ile tüm teknik optimizasyonları sizin için yapıyoruz.</p>
 
             <h2>Adım 3: Hedef Kelimelerinize Odaklanın</h2>
             <p>"Kırıkkale + hizmetiniz" formatındaki aramalara odaklanın. Örnek hedef kelimeler:</p>
@@ -513,7 +513,7 @@ export const blogData = [
                 <li>Kırıkkale dijital pazarlama</li>
                 <li>Kırıkkale sosyal medya yönetimi</li>
             </ul>
-            <p>Her hedef kelime için benzersiz, kapsamlı içerik oluşturun. <a href="/kirikkale-dijital-cozumler">Kırıkkale dijital çözümler sayfamız</a> buna mükemmel bir örnektir.</p>
+            <p>Her hedef kelime için benzersiz, kapsamlı içerik oluşturun. <a href="/kirikkale-dijital-cozumler/">Kırıkkale dijital çözümler sayfamız</a> buna mükemmel bir örnektir.</p>
 
             <h2>Adım 4: Kaliteli İçerik Üretin</h2>
             <p>Blog yazıları, rehberler ve vaka analizleri hem Google'a hem ziyaretçilerinize değer katar. Haftada en az 1-2 blog yazısı yayınlayın — SEO odaklı, özgün ve derinlikli içerikler.</p>
@@ -524,7 +524,7 @@ export const blogData = [
             <h2>Ne Kadar Sürede Sonuç Alınır?</h2>
             <p>Lokal SEO genellikle 4-8 haftada ilk sonuçları verir. Organik sıralama için 3-6 ay sabırlı olmalısınız. Ancak doğru stratejiyle Kırıkkale gibi yerel pazarlarda rekabet düşük olduğu için sonuçlar İstanbul'a göre çok daha hızlı gelir.</p>
 
-            <p><strong><a href="/contact">ZMK Agency olarak Kırıkkale'de Google 1. sıraya çıkmanızda size rehberlik ediyoruz. Ücretsiz SEO analizi için iletişime geçin.</a></strong></p>
+            <p><strong><a href="/iletisim/">ZMK Agency olarak Kırıkkale'de Google 1. sıraya çıkmanızda size rehberlik ediyoruz. Ücretsiz SEO analizi için iletişime geçin.</a></strong></p>
         `,
         category: "SEO",
         date: "04 Mart 2026",
@@ -565,10 +565,10 @@ export const blogData = [
             </ul>
 
             <h3>Ölçüm ve Optimizasyon</h3>
-            <p>Her kampanyanın CPC (tıklama başına maliyet), CPL (lead başına maliyet) ve ROAS (reklam harcama getirisi) metriklerini takip edin. <a href="/services/reklam-yonetimi-sosyal">ZMK Agency olarak</a> aylık detaylı raporlarla şeffaf sonuçlar sunuyoruz.</p>
+            <p>Her kampanyanın CPC (tıklama başına maliyet), CPL (lead başına maliyet) ve ROAS (reklam harcama getirisi) metriklerini takip edin. <a href="/services/reklam-yonetimi-sosyal/">ZMK Agency olarak</a> aylık detaylı raporlarla şeffaf sonuçlar sunuyoruz.</p>
 
             <h2>Sonuç</h2>
-            <p>Instagram reklamları doğru yapıldığında Kırıkkale'deki işletmenizi kısa sürede büyütür. Yanlış yapıldığında ise bütçeniz boşa gider. Profesyonel yönetim için <a href="/contact">bize ulaşın</a>.</p>
+            <p>Instagram reklamları doğru yapıldığında Kırıkkale'deki işletmenizi kısa sürede büyütür. Yanlış yapıldığında ise bütçeniz boşa gider. Profesyonel yönetim için <a href="/iletisim/">bize ulaşın</a>.</p>
         `,
         category: "Sosyal Medya",
         date: "04 Mart 2026",
@@ -579,24 +579,24 @@ export const blogData = [
     {
         id: 27,
         slug: "kirikkale-web-sitesi-fiyatlari-2026",
-        title: "Kırıkkale Web Sitesi Fiyatları 2026: Detaylı Karşılaştırma",
-        excerpt: "Kurumsal siteden e-ticaret'e, özel yazılımdan landing page'e — 2026 güncel fiyatları ve nelere dikkat etmeniz gerektiğini öğrenin.",
+        title: "Kırıkkale Web Sitesi Fiyatları: Teklifi Ne Belirler?",
+        excerpt: "Kurumsal siteden e-ticaret'e, mobil uygulamadan landing page'e — fiyatı neyin belirlediğini ve teklif alırken nelere dikkat etmeniz gerektiğini öğrenin.",
         content: `
-            <p>Kırıkkale'de web sitesi yaptırmak isteyenlerin ilk sorusu "Ne kadara mal olur?" oluyor. Bu rehberde 2026 güncel fiyatlarını, nelerin fiyata dahil olduğunu ve doğru seçimi nasıl yapacağınızı detaylıca anlatıyoruz.</p>
+            <p>Kırıkkale'de web sitesi yaptırmak isteyenlerin ilk sorusu "Ne kadara mal olur?" oluyor. Tek bir rakam yanıltıcı olur, çünkü aynı isimli iki sitenin kapsamı birbirini tutmaz. Bu rehberde fiyatı neyin belirlediğini ve teklifleri nasıl karşılaştıracağınızı anlatıyoruz.</p>
 
-            <h2>2026 Kırıkkale Web Sitesi Fiyat Tablosu</h2>
+            <h2>Site Türüne Göre Fiyatı Ne Belirler?</h2>
 
-            <h3>🌐 Kurumsal Web Sitesi: 20.000₺'den başlayan</h3>
-            <p>5-10 sayfalık, markanızı tanıtan ve iletişim formu içeren profesyonel web sitesi. <strong>Dahil olanlar:</strong> Özel tasarım, mobil uyumluluk, SEO altyapısı, SSL, hosting (1 yıl), CMS paneli.</p>
+            <h3>🌐 Kurumsal Web Sitesi</h3>
+            <p>5-10 sayfalık, markanızı tanıtan ve iletişim formu içeren profesyonel web sitesi. <strong>Fiyatı belirleyenler:</strong> sayfa ve dil sayısı, metin ve fotoğrafın kimden geleceği, yönetim paneli, yayın sonrası destek süresi.</p>
 
-            <h3>🛒 E-Ticaret Sitesi: 60.000₺'den başlayan</h3>
-            <p>Ürün yönetimi, ödeme entegrasyonu (iyzico, PayTR), kargo takibi ve pazaryeri bağlantısı dahil. Trendyol, N11 entegrasyonları ekstra talep edilebilir.</p>
+            <h3>🛒 E-Ticaret Sitesi</h3>
+            <p>Ürün yönetimi, ödeme entegrasyonu (iyzico, PayTR) ve kargo takibi olan mağaza. <strong>Fiyatı belirleyenler:</strong> ürün sayısı ve ürünleri kimin gireceği, kargo bağlantıları, Trendyol ya da N11 entegrasyonu.</p>
 
-            <h3>📱 Mobil Uygulama: 90.000₺'den başlayan</h3>
-            <p>iOS ve Android'e tek kod tabanından uygulama. React Native ile hızlı geliştirme ve düşük maliyet.</p>
+            <h3>📱 Mobil Uygulama</h3>
+            <p>iOS ve Android'e tek kod tabanından uygulama. <strong>Fiyatı belirleyenler:</strong> ekran sayısı, üyelik, bildirim ve ödeme ihtiyacı, yönetim paneli.</p>
 
-            <h3>🎯 Landing Page / Tek Sayfa: 12.000₺'den başlayan</h3>
-            <p>Kampanya, etkinlik veya ürün lansmanı için tek sayfalık, dönüşüm odaklı mini site.</p>
+            <h3>🎯 Landing Page / Tek Sayfa</h3>
+            <p>Kampanya, etkinlik veya ürün lansmanı için tek sayfalık, dönüşüm odaklı mini site. <strong>Fiyatı belirleyenler:</strong> metin ve görsellerin hazır olup olmadığı, form ve reklam ölçümü kurulumu.</p>
 
             <h2>WordPress vs Modern Teknolojiler</h2>
             <p>Kırıkkale'deki birçok ajans hâlâ WordPress kullanıyor. İşte WordPress ile modern teknolojiler arasındaki farklar:</p>
@@ -636,15 +636,16 @@ export const blogData = [
                 <li>🔒 SSL sertifikası dahil mi kontrol edin</li>
                 <li>📊 Google Analytics ve Search Console entegrasyonu isteyin</li>
                 <li>💻 Kaynak kodlarının size ait olacağını sözleşmeye yazdırın</li>
+                <li>🧾 Fiyatın KDV dahil mi, hariç mi olduğunu yazılı isteyin</li>
             </ul>
 
             <h2>ZMK Agency Fark Yaratan Çözümler</h2>
-            <p>Modern teknoloji, <a href="/pricing">şeffaf fiyatlandırma</a> ve Kırıkkale'de yüz yüze hizmet avantajı. <a href="/services/kurumsal-web-sitesi">Kurumsal web sitesi hizmetimiz</a> hakkında detaylı bilgi alın.</p>
+            <p>Modern teknoloji, <a href="/fiyatlar/">yazılı teklif</a> ve Kırıkkale'de yüz yüze hizmet avantajı. <a href="/services/kurumsal-web-sitesi/">Kurumsal web sitesi hizmetimiz</a> hakkında detaylı bilgi alın.</p>
         `,
         category: "Web & Yazılım",
         date: "04 Mart 2026",
         author: "Web Master",
-        image: "/images/blog-web-fiyat.png",
-        keywords: "kırıkkale web sitesi fiyatları, kırıkkale web tasarım fiyat, web sitesi yaptırmak kırıkkale, web yazılım fiyatları 2026"
+        image: "/images/blog-web-teklif.png",
+        keywords: "kırıkkale web sitesi fiyatları, kırıkkale web tasarım fiyat, web sitesi yaptırmak kırıkkale, web sitesi fiyat teklifi"
     }
 ];

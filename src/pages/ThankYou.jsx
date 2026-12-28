@@ -1,10 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import Confetti from 'react-confetti';
 import SEO from '../components/SEO';
 import PageHero from '../components/ui/PageHero';
 import Reveal from '../components/ui/Reveal';
-import { Button, ArrowRight } from '../components/ui';
+import { Button, ArrowRight, Link } from '../components/ui';
 import siteConfig from '../config/siteConfig';
 import '../styles/home.css';
 import '../styles/page.css';

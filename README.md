@@ -1,16 +1,21 @@
-# React + Vite
+# zmkagency.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ZMK Agency (ZMK Ajans) web sitesi: React 19, Vite, Firebase.
 
-Currently, two official plugins are available:
+| Komut | Ne yapar |
+| --- | --- |
+| `npm run dev` | Geliştirme sunucusu |
+| `npm test` | Testler |
+| `npm run lint` | Kod denetimi |
+| `npm run build` | Siteyi derler, her adres için ayrı HTML dosyası ve `sitemap.xml` üretir |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Adresler
 
-## React Compiler
+- Bütün adresler `/` ile biter. Site içi bağlantılarda `components/ui` içindeki `Link` kullanılır; bunu kod denetimi de zorunlu tutar.
+- Yayınlanan adreslerin listesi `scripts/routes.mjs` dosyasındadır. Blog yazısı, hizmet ve Kırıkkale sayfaları veri dosyalarından kendiliğinden eklenir. `App.jsx` içine elle eklenen sayfa bu listeye de yazılır; yazılmazsa `npm test` hata verir.
+- Yayın sunucusunda (Render) yeniden yazma kuralı `/*` → `/*/index.html` (Rewrite) olacak şekilde hazırlanmıştır. Hedef `/index.html` ise sonunda `/` olmayan her adres ana sayfayı açar, uydurma adresler de 404 yerine var görünür.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## İçerik
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Bu depo herkese açıktır: fiyat listesi, indirim ve iç not buraya yazılmaz. `/fiyatlar/` sayfası fiyatı neyin belirlediğini anlatır (`src/data/pricingData.js`).
+- Rakam, yorum ve referans yalnız gerçekse ve müşteri onay verdiyse eklenir.

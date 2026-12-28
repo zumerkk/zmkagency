@@ -2,18 +2,10 @@ export const localSeoData = [
     {
         slug: "kirikkale-reklam-ajansi",
         title: "Kırıkkale Reklam Ajansı | Dijital & Kreatif Ajans | ZMK Agency",
-        description: "Kırıkkale'nin 1 numaralı 360° reklam ajansı ✓ Web tasarım ✓ Sosyal medya ✓ Google Ads ✓ Prodüksiyon ✓ SEO — 50+ referans, ölçülebilir ROI. Ücretsiz strateji görüşmesi için hemen arayın.",
+        description: "Kırıkkale'de reklam ajansı: web tasarım, sosyal medya, Google Ads, çekim ve SEO tek ekipte. İhtiyacınızı konuşalım, kapsamı ve fiyatı yazılı verelim.",
         heroTitle: "Kırıkkale'de Markanızla\nEfsaneleşin.",
         heroSubtitle: "Sıradan bir reklam ajansı değiliz. Kırıkkale'deki işletmenizin dijital kaderini değiştirecek stratejik ortağınızız.",
         serviceName: "Kırıkkale Reklam ve Pazarlama Hizmetleri",
-        proof: {
-            stat1: "%300+",
-            label1: "Ortalama ROI",
-            stat2: "50+",
-            label2: "Referans",
-            quote: "ZMK ile çalışmak Kırıkkale'deki en iyi yatırımımız oldu.",
-            author: "Ahmet Y. - Yüksel İnşaat"
-        },
         workflow: [
             { step: "01", title: "Keşif", desc: "Markanızın DNA'sını ve Kırıkkale pazarındaki konumunu analiz ediyoruz." },
             { step: "02", title: "Strateji", desc: "Rakiplerinizi geride bırakacak size özel 'Growth' planını hazırlıyoruz." },
@@ -25,17 +17,16 @@ export const localSeoData = [
             { h3: "Dijital Pazarlama ile Kırıkkale'de Fark Yaratın", text: "Geleneksel tabela ve broşür reklamcılığı artık tek başına yeterli değil. Kırıkkale'deki potansiyel müşterileriniz bir hizmete ihtiyaç duyduklarında ilk yaptıkları şey Google'da aramak. ZMK Agency olarak, Google Ads kampanyalarından sosyal medya yönetimine, SEO'dan profesyonel prodüksiyona kadar 360 derece dijital çözümler sunuyoruz." },
             { h2: "ZMK Agency Kırıkkale'de Ne Gibi Hizmetler Sunar?", list: ["Marka Stratejisi & Kurumsal Kimlik Tasarımı — Logo, kartvizit, kurumsal dil ve görsel kimlik seti", "Web Tasarım & Geliştirme — React ve Next.js tabanlı, mobil uyumlu, SEO dostu web siteleri", "Sosyal Medya Yönetimi — Instagram, TikTok, LinkedIn içerik üretimi ve hesap yönetimi", "Google Ads & Meta Ads — Dönüşüm odaklı reklam kampanyaları ve bütçe optimizasyonu", "SEO (Arama Motoru Optimizasyonu) — Yerel ve ulusal SEO stratejileri", "Prodüksiyon & Drone Çekimi — 4K tanıtım filmleri, mekan çekimleri, ürün fotoğrafçılığı", "E-Ticaret Kurulumu — Shopify, İkas, Trendyol ve Hepsiburada entegrasyonları", "Dijital Dönüşüm Danışmanlığı — İş süreçlerinin dijitalleştirilmesi ve otomasyon"] },
             { h2: "Kırıkkale'nin İlçelerinde de Yanınızdayız", text: "Kırıkkale Merkez dışında Yahşihan, Keskin, Delice, Bahşılı, Balışeyh, Çelebi, Sulakyurt ve Karakeçili ilçelerindeki işletmelere de hizmet veriyoruz. Yerel pazarın dinamiklerini bilen, yüz yüze görüşebileceğiniz bir ekip olarak Kırıkkale'nin her köşesindeki girişimcilerin dijital büyüme ortağıyız." },
-            { h2: "Neden ZMK Agency'yi Tercih Etmelisiniz?", list: ["Kırıkkale merkezli, yüz yüze iletişim imkânı", "50+ başarılı proje referansı", "Veri odaklı strateji — her kampanyada ölçülebilir ROI", "Global standartlarda tasarım ve yazılım kalitesi", "Şeffaf raporlama — canlı dashboard erişimi", "Tek muhatap — 360° hizmet, dağınık ajans yok"] }
+            { h2: "Neden ZMK Agency'yi Tercih Etmelisiniz?", list: ["Kırıkkale merkezli, yüz yüze iletişim imkânı", "Sanayi, eğitim, gayrimenkul ve gastronomiden örnek işler — Çalışmalar sayfasında", "Veri odaklı strateji — her kampanyada ölçülebilir ROI", "Global standartlarda tasarım ve yazılım kalitesi", "Şeffaf raporlama — canlı dashboard erişimi", "Tek muhatap — 360° hizmet, dağınık ajans yok"] }
         ],
         faq: [
-            { q: "Kırıkkale'deki diğer ajanslardan farkınız nedir?", a: "Biz sadece 'iş yapmıyoruz', marka inşa ediyoruz. Global standartlardaki tasarım dilimiz, veri odaklı stratejimiz ve sonuç garantili çalışma modelimizle Kırıkkale'de benzersiz bir hizmet sunuyoruz. Ayrıca tüm projelerimizde canlı müşteri paneli (dashboard) ile şeffaf raporlama sunuyoruz." },
+            { q: "Kırıkkale'deki diğer ajanslardan farkınız nedir?", a: "Marka, reklam, yazılım ve çekimi aynı ekip yürütüyor; işinizi ayrı ayrı firmalara anlatmanız gerekmiyor. Ayrıca tüm projelerimizde canlı müşteri paneli (dashboard) ile şeffaf raporlama sunuyoruz." },
             { q: "Hangi sektörlerle çalışıyorsunuz?", a: "İnşaat, sağlık, yeme-içme, e-ticaret, üretim, eğitim, hukuk, emlak ve otomotiv başta olmak üzere Kırıkkale ve çevresindeki vizyoner tüm işletmelerle çalışıyoruz." },
             { q: "Süreç nasıl başlıyor?", a: "Önce ücretsiz bir strateji görüşmesi yapıyoruz. Hedeflerinizi dinleyip, sektörünüzü ve rakiplerinizi analiz edip size en uygun yol haritasını çiziyoruz. Ardından teklif onaylandığında hemen uygulamaya geçiyoruz." },
             { q: "Kırıkkale dışından da hizmet alabilir miyim?", a: "Kesinlikle. ZMK Agency Kırıkkale merkezli olsa da Ankara, İstanbul ve Türkiye genelindeki işletmelere de dijital hizmet sunmaktayız. Uzaktan çalışma altyapımız mevcuttur." },
-            { q: "Minimum bütçe ne kadar?", a: "Esnaf ve küçük işletmeler için 20.000₺ - 25.000₺ bandında başlayan web ve görünürlük paketlerimiz mevcuttur. Sosyal medya yönetimi 8.000₺/ay'dan başlar; ilk görüşme her zaman ücretsizdir." }
+            { q: "Minimum bütçe ne kadar?", a: "İşin kapsamına göre değişiyor. İhtiyacınızı ve ayırabileceğiniz bütçeyi konuşup o bütçeyle en çok işe yarayacak işi öneriyoruz; ilk görüşme her zaman ücretsizdir." }
         ],
         keywords: "kırıkkale reklam ajansı, kırıkkale dijital ajans, kırıkkale reklamcı telefon, zmk agency iletişim, kurumsal kimlik kırıkkale, kırıkkale reklam, kırıkkale ajans",
-        ogImage: "/og-images/reklam-ajansi.jpg",
         relatedLinks: [
             { title: "Dijital Pazarlama", slug: "kirikkale-dijital-pazarlama-ajansi" },
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
@@ -49,14 +40,6 @@ export const localSeoData = [
         heroTitle: "Kırıkkale'nin Dijital\nYüzünü Değiştiriyoruz.",
         heroSubtitle: "Yavaş, demode ve mobil uyumsuz siteleri çöpe atın. Size Kırıkkale'de Google'da kazanan, ziyaretçiyi müşteriye çeviren web siteleri kuruyoruz.",
         serviceName: "Web Tasarım & Yazılım",
-        proof: {
-            stat1: "<1sn",
-            label1: "Yükleme Hızı",
-            stat2: "Mobil",
-            label2: "Uyumlu Tasarım",
-            quote: "Web sitemiz yenilendikten sonra müşteri dönüşlerimiz 2 katına çıktı.",
-            author: "Selin K. - Moda Butik"
-        },
         workflow: [
             { step: "01", title: "UX Analizi", desc: "Kullanıcı deneyimini merkeze alan wireframe tasarımları." },
             { step: "02", title: "UI Tasarım", desc: "Modern, premium ve kurumsal kimliğinize uygun görsel tasarım." },
@@ -74,10 +57,9 @@ export const localSeoData = [
             { q: "SEO hizmeti dahil mi?", a: "Evet, tüm web projelerimizde temel teknik SEO (Hız, Meta etiketleri, Sitemap, robots.txt, Schema markup) standart olarak sunulur." },
             { q: "Yönetim paneli var mı?", a: "Evet, sitenizi kolayca güncelleyebileceğiniz, size özel ve kullanımı kolay bir yönetim paneli sunuyoruz." },
             { q: "Web sitesi ne kadar sürede teslim edilir?", a: "Tek sayfalık siteler 1-2 hafta, kurumsal siteler 3-4 hafta, e-ticaret projeleri 4-6 hafta içinde tamamlanır." },
-            { q: "Kırıkkale web tasarım fiyatları ne kadar?", a: "Tek sayfalık tanıtım siteleri 12.000₺ - 18.000₺, basit kurumsal web siteleri 20.000₺ - 25.000₺, web yenileme işleri ise 15.000₺ - 30.000₺ bandındadır. Detaylı teklif için bizi arayın." }
+            { q: "Kırıkkale web tasarım fiyatları ne kadar?", a: "Fiyatı kapsam belirler: sayfa sayısı, metin ve fotoğrafın kimden geleceği, randevu, ödeme ya da panel ihtiyacı. Bunları kısaca anlatın, süreyi ve tutarı yazılı teklifle verelim." }
         ],
         keywords: "kırıkkale web tasarım, kırıkkale web yazılım, kırıkkale internet sitesi yapanlar, kırıkkale e-ticaret paketleri, mobil uyumlu web sitesi kırıkkale, kırıkkale web sitesi fiyatları",
-        ogImage: "/og-images/web-tasarim.jpg",
         relatedLinks: [
             { title: "SEO Hizmeti", slug: "kirikkale-seo" },
             { title: "Yazılım Geliştirme", slug: "kirikkale-yazilim-gelistirme" },
@@ -91,14 +73,6 @@ export const localSeoData = [
         heroTitle: "Dijitalde Büyümenin\nFormülü Bizde.",
         heroSubtitle: "Reklam bütçenizi boşa harcamayın. Nokta atışı hedefleme ve optimize edilmiş kampanyalarla satışlarınızı artırın.",
         serviceName: "Dijital Pazarlama Danışmanlığı",
-        proof: {
-            stat1: "%45",
-            label1: "Maliyet Düşüşü",
-            stat2: "ROAS",
-            label2: "5x Getiri",
-            quote: "Reklam maliyetlerimiz düştü, satışlarımız arttı. ZMK işini biliyor.",
-            author: "Mehmet T."
-        },
         workflow: [
             { step: "01", title: "Hedef Kitle", desc: "Müşterilerinizin dijital ayak izlerini analiz ediyoruz." },
             { step: "02", title: "Medya Planı", desc: "Bütçenizi en verimli kanallara (Google, Meta, TikTok) dağıtıyoruz." },
@@ -110,7 +84,6 @@ export const localSeoData = [
             { q: "Bütçem düşük, yine de çalışabilir miyiz?", a: "Evet, her bütçeye uygun ölçeklenebilir stratejilerimiz var. Önemli olan bütçenin büyüklüğü değil, doğru kullanılmasıdır." }
         ],
         keywords: "kırıkkale dijital pazarlama, kırıkkale internet reklamcılığı, zmk agency pazarlama, kırıkkale sosyal medya reklam",
-        ogImage: "/og-images/dijital-pazarlama.jpg",
         relatedLinks: [
             { title: "Google Ads", slug: "kirikkale-google-ads-yonetimi" },
             { title: "Instagram Reklam", slug: "kirikkale-instagram-reklam-yonetimi" },
@@ -120,18 +93,10 @@ export const localSeoData = [
     {
         slug: "kirikkale-google-ads-yonetimi",
         title: "Kırıkkale Google Ads (Adwords) Yönetimi",
-        description: "Kırıkkale'de Google aramalarında ilk sırada çıkın. Sertifikalı uzmanlardan profesyonel reklam yönetimi.",
+        description: "Kırıkkale'de hizmetinizi arayan müşterinin karşısına çıkın. Google Ads kurulumu, takibi ve aylık raporu tek ekipte.",
         heroTitle: "Google'da İlk Sırada\nOlmak İster Misiniz?",
         heroSubtitle: "Müşterileriniz sizi aradığında rakiplerinizi değil, sizi bulsun.",
         serviceName: "Google Ads Yönetimi",
-        proof: {
-            stat1: "#1",
-            label1: "Sıralama Hedefi",
-            stat2: "Kalite",
-            label2: "10/10 Puan",
-            quote: "Telefonlarımız susmuyor, Google reklamları işimizi patlattı.",
-            author: "Caner V. - Tesisat Çözümleri"
-        },
         workflow: [
             { step: "01", title: "Kelime Analizi", desc: "Sektörünüzdeki en kârlı anahtar kelimeleri belirliyoruz." },
             { step: "02", title: "Hesap Kurulumu", desc: "Dönüşüm takipleri ve hesap optimizasyonunu yapıyoruz." },
@@ -143,7 +108,6 @@ export const localSeoData = [
             { q: "Rakiplerimi geçebilir miyim?", a: "Doğru strateji ve kalite puanı optimizasyonu ile daha düşük bütçelerle bile rakiplerinizi geçebilirsiniz." }
         ],
         keywords: "kırıkkale google ads, kırıkkale adwords uzmanı, kırıkkale google reklam verme, kırıkkale seo",
-        ogImage: "/og-images/google-ads.jpg",
         relatedLinks: [
             { title: "SEO Danışmanlığı", slug: "kirikkale-seo-danismanligi" },
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
@@ -157,14 +121,6 @@ export const localSeoData = [
         heroTitle: "Takipçi Değil,\nHayran Kitlesi Yaratın.",
         heroSubtitle: "Markanızın sosyal medyadaki sesi oluyoruz. Etkileşim, güven ve satış odaklı yönetim.",
         serviceName: "Sosyal Medya Yönetimi",
-        proof: {
-            stat1: "+10K",
-            label1: "Organik Erişim",
-            stat2: "Viral",
-            label2: "Reels İçerik",
-            quote: "Markamızın Instagram hesabı kurumsal bir kimliğe kavuştu.",
-            author: "Ayşe B. - Güzellik Merkezi"
-        },
         workflow: [
             { step: "01", title: "Konsept", desc: "Markanızın görsel dilini ve tonunu belirliyoruz." },
             { step: "02", title: "Takvim", desc: "Aylık içerik planını önceden hazırlayıp onayınıza sunuyoruz." },
@@ -176,7 +132,6 @@ export const localSeoData = [
             { q: "Yorumlara cevap veriyor musunuz?", a: "Evet, markanız adına gelen yorum ve mesajları kurumsal dille yanıtlıyoruz." }
         ],
         keywords: "kırıkkale sosyal medya yönetimi, kırıkkale instagram yönetimi, kırıkkale medya ajansı, kırıkkale tanıtım filmi",
-        ogImage: "/og-images/sosyal-medya.jpg",
         relatedLinks: [
             { title: "Instagram Reklam", slug: "kirikkale-instagram-reklam-yonetimi" },
             { title: "Drone Çekimi", slug: "kirikkale-drone-cekim-tanitim-filmi" },
@@ -190,14 +145,6 @@ export const localSeoData = [
         heroTitle: "İşletmenizi Yazılımla\nÖlçeklendirin.",
         heroSubtitle: "Hazır paketlere sığmayan ihtiyaçlarınız için terzi işi yazılım çözümleri.",
         serviceName: "Özel Yazılım Geliştirme",
-        proof: {
-            stat1: "Sıfır",
-            label1: "Hata Payı",
-            stat2: "Güvenli",
-            label2: "Bulut Altyapı",
-            quote: "Stok takip sistemimiz sayesinde kayıpları sıfıra indirdik.",
-            author: "Hakan K. - Toptan Gıda"
-        },
         workflow: [
             { step: "01", title: "Analiz", desc: "İş süreçlerinizi ve ihtiyaçlarınızı dinliyoruz." },
             { step: "02", title: "Mimari", desc: "Veritabanı ve yazılım mimarisini planlıyoruz." },
@@ -209,7 +156,6 @@ export const localSeoData = [
             { q: "Yazılımın güvenliği nasıl sağlanıyor?", a: "SSL, şifreli veritabanı ve güncel güvenlik protokolleri kullanıyoruz." }
         ],
         keywords: "kırıkkale yazılım şirketi, kırıkkale mobil uygulama, kırıkkale crm yazılımı, özel yazılım kırıkkale",
-        ogImage: "/og-images/yazilim-gelistirme.jpg",
         relatedLinks: [
             { title: "Mobil Uygulama", slug: "kirikkale-mobil-uygulama-gelistirme" },
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
@@ -223,14 +169,6 @@ export const localSeoData = [
         heroTitle: "7/24 Açık\nMağazanızı Kurun.",
         heroSubtitle: "Fiziksel sınırları kaldırın. E-ticaret ile ürünlerinizi tüm Türkiye'ye ve dünyaya satın.",
         serviceName: "E-Ticaret Danışmanlığı",
-        proof: {
-            stat1: "7/24",
-            label1: "Satış",
-            stat2: "Omnichannel",
-            label2: "Pazaryeri",
-            quote: "Trendyol ve sitemizden gelen siparişlere yetişemiyoruz.",
-            author: "Murat D. - Yerel Üretici"
-        },
         workflow: [
             { step: "01", title: "Altyapı", desc: "Sizin için en uygun e-ticaret altyapısını seçip kuruyoruz." },
             { step: "02", title: "Ürün", desc: "Ürünlerinizi SEO uyumlu açıklamalarla sisteme yüklüyoruz." },
@@ -242,7 +180,6 @@ export const localSeoData = [
             { q: "E-ihracat yapabilir miyim?", a: "Evet, döviz ile satış ve yurt dışı kargo altyapınızı kuruyoruz." }
         ],
         keywords: "kırıkkale e-ticaret sitesi, kırıkkale pazaryeri entegrasyonu, kırıkkale eticaret danışmanlığı, internetten satış",
-        ogImage: "/og-images/e-ticaret.jpg",
         relatedLinks: [
             { title: "Dijital Pazarlama", slug: "kirikkale-dijital-pazarlama-ajansi" },
             { title: "Google Ads", slug: "kirikkale-google-ads-yonetimi" },
@@ -256,14 +193,6 @@ export const localSeoData = [
         heroTitle: "Google'da Görünür Olun,\nSatışları Artırın.",
         heroSubtitle: "Reklam bütçesi harcamadan organik aramalardan müşteri kazanın. Kalıcı ve uzun vadeli başarı.",
         serviceName: "SEO (Arama Motoru Optimizasyonu)",
-        proof: {
-            stat1: "İlk Sayfa",
-            label1: "Hedefi",
-            stat2: "Organik",
-            label2: "Trafik Artışı",
-            quote: "Sektörümüzde 'Kırıkkale' aramalarında artık biz çıkıyoruz.",
-            author: "Diş Hekimi Aylin S."
-        },
         workflow: [
             { step: "01", title: "Audit", desc: "Sitenizin teknik ve içerik sağlığını tarıyoruz." },
             { step: "02", title: "İçerik", desc: "Anahtar kelime odaklı blog ve sayfa içerikleri hazırlıyoruz." },
@@ -272,10 +201,9 @@ export const localSeoData = [
         ],
         faq: [
             { q: "SEO ne zaman sonuç verir?", a: "SEO uzun vadeli bir yatırımdır. Genellikle 3. aydan itibaren belirgin yükselişler başlar." },
-            { q: "Garantili mi?", a: "Google algoritmaları sürekli değiştiği için %100 garanti verenlere inanmayın. Ancak biz kanıtlanmış yöntemlerle başarı oranımızı en üstte tutuyoruz." }
+            { q: "Garantili mi?", a: "Hayır. Google algoritmaları sürekli değiştiği için sıra garantisi verenlere inanmayın. Biz her ay ne yaptığımızı ve sıralamanızın nasıl değiştiğini raporluyoruz." }
         ],
         keywords: "kırıkkale seo uzmanı, kırıkkale google sıra bulucu, kırıkkale seo fiyatları, kırıkkale arama motoru optimizasyonu",
-        ogImage: "/og-images/seo.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "İçerik Pazarlama", slug: "kirikkale-dijital-pazarlama-ajansi" },
@@ -289,14 +217,6 @@ export const localSeoData = [
         heroTitle: "Geleneksel İşletmenizi\nGeleceğe Taşıyın.",
         heroSubtitle: "Kağıt kalemi bırakın, verimsiz süreçleri unutun. Teknoloji ile işinizi hızlandırın.",
         serviceName: "Dijital Dönüşüm",
-        proof: {
-            stat1: "%50",
-            label1: "Verim Artışı",
-            stat2: "Dijital",
-            label2: "Arşiv",
-            quote: "Şirket içi iletişimimiz ve iş takibimiz tamamen dijitalleşti.",
-            author: "Metin A. - Lojistik Müdürü"
-        },
         workflow: [
             { step: "01", title: "Röntgen", desc: "Mevcut iş yapış şeklinizi analiz ediyoruz." },
             { step: "02", title: "Yol Haritası", desc: "Hangi dijital araçlara ihtiyacınız olduğunu belirliyoruz." },
@@ -307,7 +227,6 @@ export const localSeoData = [
             { q: "Küçük işletmeler için uygun mu?", a: "Evet, dijital dönüşüm sadece holdingler için değil, verimlilik isteyen her işletme içindir." }
         ],
         keywords: "kırıkkale dijital dönüşüm, kırıkkale kobi danışmanlığı, kırıkkale iş süreçleri yönetimi, dijitalleşme",
-        ogImage: "/og-images/dijital-donusum.jpg",
         relatedLinks: [
             { title: "Yazılım Geliştirme", slug: "kirikkale-yazilim-gelistirme" },
             { title: "CRM Kurulumu", slug: "kirikkale-ozel-okul-kolej-reklam" }
@@ -320,14 +239,6 @@ export const localSeoData = [
         heroTitle: "Instagram'ın Gücünü\nSatışa Çevirin.",
         heroSubtitle: "Sadece beğeni değil, ciro istiyorsanız doğru yerdesiniz. Satış odaklı Instagram stratejileri.",
         serviceName: "Instagram Yönetimi",
-        proof: {
-            stat1: "Dönüşüm",
-            label1: "Odaklı",
-            stat2: "Trend",
-            label2: "Yaklaşım",
-            quote: "DM kutumuz sipariş mesajlarıyla doldu.",
-            author: "Butik Pasta Evi"
-        },
         workflow: [
             { step: "01", title: "Profil Analizi", desc: "Biyografi ve highlight düzenlemelerinizi yapıyoruz." },
             { step: "02", title: "İçerik Planı", desc: "Estetik ve dikkat çekici bir feed tasarlıyoruz." },
@@ -338,7 +249,6 @@ export const localSeoData = [
             { q: "Takipçi satın alıyor musunuz?", a: "Asla. Biz tamamen organik ve gerçek kitle büyümesine odaklanıyoruz. Bot takipçiler markanıza zarar verir." }
         ],
         keywords: "kırıkkale instagram reklam, kırıkkale sosyal medya yönetimi, kırıkkale fenomen, kırıkkale tanıtım",
-        ogImage: "/og-images/instagram.jpg",
         relatedLinks: [
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" },
             { title: "Drone Çekim", slug: "kirikkale-drone-cekim-tanitim-filmi" }
@@ -349,16 +259,8 @@ export const localSeoData = [
         title: "Kırıkkale 360° Dijital Marka Yönetim Ajansı",
         description: "Sadece reklam değil, tam kapsamlı dijital dönüşüm. Web, Sosyal Medya, Prodüksiyon ve Yazılımın tek çatı altında yönetimi.",
         heroTitle: "Markanız İçin\nTek Bir Merkez.",
-        heroSubtitle: "Dağınık hizmetlerden kurtulun. Kırıkkale'nin ilk 360 derece dijital ajansı ile tüm süreçleri profesyonelce yönetin.",
+        heroSubtitle: "Dağınık hizmetlerden kurtulun. Marka, reklam, yazılım ve çekimi 360 derece, tek ekiple yönetin.",
         serviceName: "360° Marka Yönetimi",
-        proof: {
-            stat1: "Tek",
-            label1: "Muhatap",
-            stat2: "Tam",
-            label2: "Entegrasyon",
-            quote: "Bütün işlerimizi ZMK'ya devrettik, kafamız rahatladı.",
-            author: "Hüseyin B. - Fabrika Müdürü"
-        },
         workflow: [
             { step: "01", title: "Konsolidasyon", desc: "Tüm dijital varlıklarınızı tek merkeze topluyoruz." },
             { step: "02", title: "Bütünlük", desc: "Tasarım, dil ve stratejide %100 uyum sağlıyoruz." },
@@ -366,10 +268,9 @@ export const localSeoData = [
             { step: "04", title: "Rapor", desc: "Her ay tüm kanalları içeren tek ve anlaşılır bir rapor sunuyoruz." }
         ],
         faq: [
-            { q: "Neden 360 derece çalışmalıyım?", a: "Farklı ajanslarla uğraşmak marka dilinizi bozar ve maliyeti artırır. Bütünleşik yönetim verimi %200 artırır." }
+            { q: "Neden 360 derece çalışmalıyım?", a: "Farklı ajanslarla uğraşmak marka dilinizi bozar ve maliyeti artırır. Tek ekipte tasarım, reklam ve yazılım aynı plana göre ilerler." }
         ],
         keywords: "kırıkkale reklam ajansı, kırıkkale tam hizmet ajansı, kırıkkale medya planlama, 360 derece pazarlama",
-        ogImage: "/og-images/360-ajans.jpg",
         relatedLinks: [
             { title: "Kurumsal Kimlik", slug: "kirikkale-kurumsal-kimlik-tasarimi" },
             { title: "Dijital Pazarlama", slug: "kirikkale-dijital-pazarlama-ajansi" },
@@ -383,14 +284,6 @@ export const localSeoData = [
         heroTitle: "Cebinizdeki\nMilyonluk Fikir.",
         heroSubtitle: "Sadece bir uygulama değil, kullanıcıların telefonundan silmeyeceği deneyimler tasarlıyoruz.",
         serviceName: "Mobil Uygulama Geliştirme",
-        proof: {
-            stat1: "iOS/Android",
-            label1: "Uyumlu",
-            stat2: "Hızlı",
-            label2: "Performans",
-            quote: "Uygulamamız beklediğimizden çok daha hızlı ve şık oldu.",
-            author: "Start-up Kurucusu"
-        },
         workflow: [
             { step: "01", title: "Prototip", desc: "Uygulamanın tıklanabilir demosunu hazırlıyoruz." },
             { step: "02", title: "Kodlama", desc: "React Native veya Flutter ile çift platforma kodluyoruz." },
@@ -401,7 +294,6 @@ export const localSeoData = [
             { q: "Hem iPhone hem Android için oluyor mu?", a: "Evet, geliştirdiğimiz uygulamalar her iki platformda da sorunsuz çalışır." }
         ],
         keywords: "kırıkkale mobil uygulama yapanlar, kırıkkale ios android yazılım, kırıkkale app geliştirme",
-        ogImage: "/og-images/mobil-uygulama.jpg",
         relatedLinks: [
             { title: "Yazılım Geliştirme", slug: "kirikkale-yazilim-gelistirme" },
             { title: "UI/UX Tasarım", slug: "kirikkale-web-tasarim" }
@@ -414,14 +306,6 @@ export const localSeoData = [
         heroTitle: "Markanızın\nAsaletini Gösterin.",
         heroSubtitle: "İlk izlenim için ikinci bir şansınız yoktur. Kurumsal kimliğinizle güven verin.",
         serviceName: "Kurumsal Kimlik Tasarımı",
-        proof: {
-            stat1: "Özgün",
-            label1: "Tasarım",
-            stat2: "Tam",
-            label2: "Set",
-            quote: "Logomuz artık sektördeki gücümüzü yansıtıyor.",
-            author: "Mimarlık Ofisi"
-        },
         workflow: [
             { step: "01", title: "Analiz", desc: "Marka değerlerinizi ve hedef kitlenizi anlıyoruz." },
             { step: "02", title: "Eskiz", desc: "Kağıt üzerinde onlarca farklı fikir üretiyoruz." },
@@ -432,7 +316,6 @@ export const localSeoData = [
             { q: "Kaç farklı logo seçeneği sunuyorsunuz?", a: "Genellikle 3 farklı konsept sunuyoruz ve seçilen üzerinden revize yapıyoruz." }
         ],
         keywords: "kırıkkale logo tasarımı, kırıkkale kurumsal kimlik, kırıkkale grafik tasarım, kartvizit tasarımı kırıkkale",
-        ogImage: "/og-images/kurumsal-kimlik.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "Matbaa Hizmetleri", slug: "kirikkale-grafik-tasarim-matbaa" }
@@ -445,14 +328,6 @@ export const localSeoData = [
         heroTitle: "Markanıza\nYüksekten Bakın.",
         heroSubtitle: "Sinematik drone çekimleri ve etkileyici kurgularla işletmenizin prestijini artırın.",
         serviceName: "Drone ve Prodüksiyon",
-        proof: {
-            stat1: "4K",
-            label1: "Kalite",
-            stat2: "Hava",
-            label2: "Çekimi",
-            quote: "Fabrikamızın büyüklüğünü drone çekimiyle müşterilerimize gösterdik.",
-            author: "Sanayi Tesisi Müdürü"
-        },
         workflow: [
             { step: "01", title: "Senaryo", desc: "Etkileyici bir hikaye kurguluyoruz." },
             { step: "02", title: "Çekim", desc: "Son teknoloji drone ve kameralarla çekim yapıyoruz." },
@@ -463,7 +338,6 @@ export const localSeoData = [
             { q: "Hangi çözünürlükte çekim yapıyorsunuz?", a: "Tüm çekimlerimiz 4K UHD kalitesindedir." }
         ],
         keywords: "kırıkkale drone çekimi, kırıkkale havadan çekim, kırıkkale tanıtım filmi, fabrika tanıtım filmi",
-        ogImage: "/og-images/drone-cekim.jpg",
         relatedLinks: [
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" },
             { title: "Video Prodüksiyon", slug: "kirikkale-reklam-ajansi" }
@@ -476,14 +350,6 @@ export const localSeoData = [
         heroTitle: "Seçim\nDijitalde Kazanılır.",
         heroSubtitle: "Kırıkkale seçmenine en doğru mesajı, en etkili kanallardan ulaştırın.",
         serviceName: "Siyasi Danışmanlık",
-        proof: {
-            stat1: "%100",
-            label1: "Gizlilik",
-            stat2: "Algı",
-            label2: "Yönetimi",
-            quote: "Sosyal medya kampanyamızla genç seçmene ulaştık.",
-            author: "Belediye Başkan Adayı"
-        },
         workflow: [
             { step: "01", title: "Analiz", desc: "Seçmen eğilimlerini ve bölgeyi analiz ediyoruz." },
             { step: "02", title: "Söylem", desc: "Hedef kitleye uygun slogan ve vaatleri dijitalleştiriyoruz." },
@@ -494,7 +360,6 @@ export const localSeoData = [
             { q: "Gizlilik sözleşmesi yapıyor musunuz?", a: "Evet, siyasi çalışmalarda gizlilik en önemli prensibimizdir." }
         ],
         keywords: "kırıkkale seçim kampanyası, kırıkkale siyasi danışmanlık, kırıkkale aday tanıtımı, seçim reklamları",
-        ogImage: "/og-images/siyasi-danismanlik.jpg",
         relatedLinks: [
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" },
             { title: "Reklam Yönetimi", slug: "kirikkale-dijital-pazarlama-ajansi" }
@@ -507,14 +372,6 @@ export const localSeoData = [
         heroTitle: "Menünüzü\nDijitalleştirin.",
         heroSubtitle: "Temassız, hızlı ve yönetilebilir QR menü sistemleriyle müşteri deneyimini artırın.",
         serviceName: "Restoran Çözümleri",
-        proof: {
-            stat1: "Hızlı",
-            label1: "Sipariş",
-            stat2: "Kolay",
-            label2: "Yönetim",
-            quote: "Fiyatları değiştirmek artık saniyeler sürüyor, baskı maliyeti bitti.",
-            author: "Cafe İşletmecisi"
-        },
         workflow: [
             { step: "01", title: "Tasarım", desc: "Mekan konseptine uygun arayüz tasarlıyoruz." },
             { step: "02", title: "İçerik", desc: "Yemek fotoğrafları ve açıklamaları sisteme giriyoruz." },
@@ -525,7 +382,6 @@ export const localSeoData = [
             { q: "İnternet sitesi gerekiyor mu?", a: "Hayır, size özel bir sayfa üzerinden sistem çalışır." }
         ],
         keywords: "kırıkkale qr menü, kırıkkale dijital menü, restoran sipariş sistemi, kafe menü tasarımı",
-        ogImage: "/og-images/dijital-menu.jpg",
         relatedLinks: [
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" },
             { title: "Grafik Tasarım", slug: "kirikkale-grafik-tasarim-matbaa" }
@@ -538,14 +394,6 @@ export const localSeoData = [
         heroTitle: "Gayrimenkulü\nHızlı Satın.",
         heroSubtitle: "Profesyonel fotoğraflar ve doğru hedefli reklamlarla portföyünüzü bekletmeyin.",
         serviceName: "Emlak Pazarlama",
-        proof: {
-            stat1: "2x",
-            label1: "Hızlı Satış",
-            stat2: "HD",
-            label2: "Görsel",
-            quote: "İlan fotoğrafları değişince arama sayısı 3 katına çıktı.",
-            author: "Emlak Ofisi Sahibi"
-        },
         workflow: [
             { step: "01", title: "Çekim", desc: "Geniş açı lenslerle profesyonel çekim yapıyoruz." },
             { step: "02", title: "Edit", desc: "Fotoğrafları ışık ve renk düzenlemesinden geçiriyoruz." },
@@ -556,7 +404,6 @@ export const localSeoData = [
             { q: "Video çekimi var mı?", a: "Evet, Reels formatında 'House Tour' videoları çekiyoruz." }
         ],
         keywords: "kırıkkale emlak fotoğrafçısı, kırıkkale gayrimenkul reklamı, ev çekimi kırıkkale, sanal tur",
-        ogImage: "/og-images/emlak-cekim.jpg",
         relatedLinks: [
             { title: "Drone Çekimi", slug: "kirikkale-drone-cekim-tanitim-filmi" },
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" }
@@ -569,14 +416,6 @@ export const localSeoData = [
         heroTitle: "Galerinizi\nMarkalaştırın.",
         heroSubtitle: "Stoklarınızı sahibinden'e mahkum etmeyin. Kendi sitenizden prestijli satış yapın.",
         serviceName: "Oto Galeri Çözümleri",
-        proof: {
-            stat1: "Stok",
-            label1: "Yönetimi",
-            stat2: "Oto",
-            label2: "Market",
-            quote: "Kendi sitemizden araç kredisi başvurusu almaya başladık.",
-            author: "Galeri Sahibi"
-        },
         workflow: [
             { step: "01", title: "Site", desc: "Araç filtreleme özellikli web sitesi kuruyoruz." },
             { step: "02", title: "Çekim", desc: "Araçları stüdyo kalitesinde fotoğraflandırıyoruz." },
@@ -587,7 +426,6 @@ export const localSeoData = [
             { q: "İlanları otomatik çekiyor mu?", a: "Evet, entegrasyon çözümlerimiz mevcuttur." }
         ],
         keywords: "kırıkkale oto galeri sitesi, kırıkkale araç çekimi, galeri reklamları, oto ilan sitesi",
-        ogImage: "/og-images/oto-galeri.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" }
@@ -600,14 +438,6 @@ export const localSeoData = [
         heroTitle: "Tasarımda\nFark Yaratın.",
         heroSubtitle: "Göz alıcı tasarımlarla markanızın kalitesini kağıda döküyoruz.",
         serviceName: "Grafik & Matbaa",
-        proof: {
-            stat1: "Baskı",
-            label1: "Kalitesi",
-            stat2: "Hızlı",
-            label2: "Teslim",
-            quote: "Kataloglarımız fuarın en çok ilgi çeken çalışması oldu.",
-            author: "Mobilya Üreticisi"
-        },
         workflow: [
             { step: "01", title: "Konsept", desc: "Tasarım dili oluşturuyoruz." },
             { step: "02", title: "Tasarım", desc: "Profesyonel vektörel çizimler yapıyoruz." },
@@ -618,7 +448,6 @@ export const localSeoData = [
             { q: "Logo tasarımı dahil mi?", a: "İsteğe bağlı olarak kurumsal kimlik setine dahil edilebilir." }
         ],
         keywords: "kırıkkale matbaa, kırıkkale grafik tasarım, broşür baskı kırıkkale, katalog tasarımı",
-        ogImage: "/og-images/matbaa.jpg",
         relatedLinks: [
             { title: "Kurumsal Kimlik", slug: "kirikkale-kurumsal-kimlik-tasarimi" },
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" }
@@ -631,14 +460,6 @@ export const localSeoData = [
         heroTitle: "Aramalarda\nLider Olun.",
         heroSubtitle: "Kalıcı başarı için teknik SEO, backlink ve içerik üçlüsünü birleştiriyoruz.",
         serviceName: "İleri Seviye SEO",
-        proof: {
-            stat1: "Top 3",
-            label1: "Hedef",
-            stat2: "Uzman",
-            label2: "Analiz",
-            quote: "Organik trafiğimiz 6 ayda %400 arttı.",
-            author: "E-Ticaret Müdürü"
-        },
         workflow: [
             { step: "01", title: "Audit", desc: "Geniş kapsamlı site taraması." },
             { step: "02", title: "Plan", desc: "6 aylık eylem planı hazırlığı." },
@@ -649,7 +470,6 @@ export const localSeoData = [
             { q: "Raporlama nasıl yapılıyor?", a: "Google Search Console ve Data Studio verileriyle şeffaf rapor sunuyoruz." }
         ],
         keywords: "kırıkkale seo danışmanı, organik hit artırma, google sıralama yükseltme, site analizi",
-        ogImage: "/og-images/seo-danismanligi.jpg",
         relatedLinks: [
             { title: "İçerik Editörlüğü", slug: "kirikkale-reklam-ajansi" },
             { title: "Web Yazılım", slug: "kirikkale-web-tasarim" }
@@ -662,14 +482,6 @@ export const localSeoData = [
         heroTitle: "Randevu Defteriniz\nHiç Boş Kalmasın.",
         heroSubtitle: "Sağlık sektörüne özel etik ve sonuç odaklı reklam stratejileriyle hasta sayınızı artırın.",
         serviceName: "Sağlık Danışmanlığı",
-        proof: {
-            stat1: "+%200",
-            label1: "Hasta Artışı",
-            stat2: "Etik",
-            label2: "Reklam",
-            quote: "Klinik bilinirliğimiz Kırıkkale genelinde zirveye ulaştı.",
-            author: "Özel Diş Kliniği"
-        },
         workflow: [
             { step: "01", title: "Analiz", desc: "Kliniğinizin güçlü yönlerini ve hedef kitlesini belirliyoruz." },
             { step: "02", title: "Web", desc: "Randevu odaklı, güven veren bir web sitesi tasarlıyoruz." },
@@ -680,7 +492,6 @@ export const localSeoData = [
             { q: "Sağlık bakanlığı mevzuatına uygun mu?", a: "Evet, tüm reklam çalışmalarımız sağlıkta tanıtım yönetmeliğine uygun hazırlanır." }
         ],
         keywords: "kırıkkale sağlık turizmi, hastane tanıtım filmi, doktor web sitesi, klinik reklam ajansı",
-        ogImage: "/og-images/saglik-turizmi.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" }
@@ -693,14 +504,6 @@ export const localSeoData = [
         heroTitle: "Projelerinizi\nMaketten Satın.",
         heroSubtitle: "Temel atılmadan satışları bitirin. İnşaat sektörüne özel prestijli dijital pazarlama.",
         serviceName: "İnşaat Pazarlama",
-        proof: {
-            stat1: "Lansman",
-            label1: "Özel",
-            stat2: "Hızlı",
-            label2: "Satış",
-            quote: "Projemizin %60'ını daha kaba inşaattayken dijitalden sattık.",
-            author: "Müteahhit Firma"
-        },
         workflow: [
             { step: "01", title: "Lansman", desc: "Projeniz için görkemli bir dijital lansman planlıyoruz." },
             { step: "02", title: "3D/Video", desc: "Projenizi bitmiş gibi gösteren etkileyici görseller hazırlıyoruz." },
@@ -711,9 +514,8 @@ export const localSeoData = [
             { q: "Katolog tasarımı yapıyor musunuz?", a: "Evet, hem dijital hem basılı lüks kataloglar tasarlıyoruz." }
         ],
         keywords: "kırıkkale inşaat reklamları, konut projesi lansmanı, inşaat kataloğu, emlak pazarlama",
-        ogImage: "/og-images/insaat-reklam.jpg",
         relatedLinks: [
-            { title: "3D Mimari Çizim", slug: "kirikkale-3d-motion" },
+            { title: "Emlak Çekimi ve Reklam", slug: "kirikkale-emlak-cekimi-reklam" },
             { title: "Drone Çekimi", slug: "kirikkale-drone-cekim-tanitim-filmi" }
         ]
     },
@@ -724,14 +526,6 @@ export const localSeoData = [
         heroTitle: "Üretim Gücünüzü\nDünyaya Duyurun.",
         heroSubtitle: "Sadece Kırıkkale'ye değil, global pazara üretim yapın. B2B ihracat odaklı dijital çözümler.",
         serviceName: "Sanayi & Üretim",
-        proof: {
-            stat1: "İhracat",
-            label1: "Odaklı",
-            stat2: "B2B",
-            label2: "Network",
-            quote: "Yurt dışından ilk siparişimizi web sitemiz üzerinden aldık.",
-            author: "Metal Üreticisi"
-        },
         workflow: [
             { step: "01", title: "Dil", desc: "Hedef pazarın diline (İngilizce, Arapça, Rusça) uygun içerik üretiyoruz." },
             { step: "02", title: "Site", desc: "Ürünlerinizi detaylı sergileyen uluslararası standartta site kuruyoruz." },
@@ -742,7 +536,6 @@ export const localSeoData = [
             { q: "Devlet teşviklerinden yararlanabilir miyiz?", a: "Evet, e-ihracat ve dijital dönüşüm teşvikleri konusunda danışmanlık veriyoruz." }
         ],
         keywords: "kırıkkale sanayi dijitalleşme, fabrika web sitesi, b2b pazarlama, ihracat danışmanlığı",
-        ogImage: "/og-images/sanayi-uretim.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "Katalog Tasarım", slug: "kirikkale-grafik-tasarim-matbaa" }
@@ -755,14 +548,6 @@ export const localSeoData = [
         heroTitle: "Geleceğin Liderlerini\nSiz Yetiştirin.",
         heroSubtitle: "Kayıt döneminde kontenjanlarınızı doldurun. Velilere güven veren kurumsal iletişim stratejileri.",
         serviceName: "Eğitim Pazarlama",
-        proof: {
-            stat1: "Tam",
-            label1: "Kapasite",
-            stat2: "Güven",
-            label2: "Endeksi",
-            quote: "Erken kayıt döneminde hedeflerimizi aştık.",
-            author: "Özel Kolej Müdürü"
-        },
         workflow: [
             { step: "01", title: "Hikaye", desc: "Okulunuzun eğitim felsefesini ve farklarını anlatıyoruz." },
             { step: "02", title: "Tanıtım", desc: "Okul imkanlarını gösteren profesyonel tanıtım filmi çekiyoruz." },
@@ -773,7 +558,6 @@ export const localSeoData = [
             { q: "Sosyal medya yönetimi dahil mi?", a: "Evet, okul etkinliklerini ve başarılarını düzenli paylaşıyoruz." }
         ],
         keywords: "kırıkkale kolej reklamları, özel okul tanıtımı, okul kayıt kampanyası, eğitim danışmanlığı",
-        ogImage: "/og-images/egitim-kurumlari.jpg",
         relatedLinks: [
             { title: "Tanıtım Filmi", slug: "kirikkale-drone-cekim-tanitim-filmi" },
             { title: "Sosyal Medya", slug: "kirikkale-sosyal-medya-yonetimi" }
@@ -786,14 +570,6 @@ export const localSeoData = [
         heroTitle: "Hukuki Gücünüzü\nDijitale Yansıtın.",
         heroSubtitle: "Müvekkillerinize güven veren, sade ve şık bir dijital kimlik.",
         serviceName: "Hukuk Çözümleri",
-        proof: {
-            stat1: "Prestij",
-            label1: "Odaklı",
-            stat2: "Mobil",
-            label2: "Uyumlu",
-            quote: "Kurumsal kimliğimiz müvekkillerimiz nezdinde itibarımızı artırdı.",
-            author: "Hukuk Bürosu"
-        },
         workflow: [
             { step: "01", title: "Tasarım", desc: "Ağırbaşlı ve güven veren renklerle tasarım yapıyoruz." },
             { step: "02", title: "İçerik", desc: "Uzmanlık alanlarınızı net bir dille ifade ediyoruz." },
@@ -804,7 +580,6 @@ export const localSeoData = [
             { q: "Reklam yasağına uygun mu?", a: "Evet, tasarım ve içeriklerimiz tamamen reklam yasağı mevzuatına uygundur." }
         ],
         keywords: "kırıkkale avukat web sitesi, hukuk bürosu tasarımı, avukat seo, hukuk reklam yasağı",
-        ogImage: "/og-images/avukat-web.jpg",
         relatedLinks: [
             { title: "Web Tasarım", slug: "kirikkale-web-tasarim" },
             { title: "SEO", slug: "kirikkale-seo" }

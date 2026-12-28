@@ -155,13 +155,6 @@
     flex: 1;
 }
 
-.pillar-card-price {
-    font-size: 1.1rem;
-    font-weight: 800;
-    color: var(--text-accent, #0066ff);
-    margin-bottom: 8px;
-}
-
 .pillar-card-arrow {
     font-size: 0.8rem;
     color: #666;

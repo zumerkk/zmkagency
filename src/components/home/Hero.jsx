@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight } from '../ui';
+import { ArrowRight, Link } from '../ui';
 import { pillars } from '../../data/capabilities';
 
 /**

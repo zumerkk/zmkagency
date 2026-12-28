@@ -13,6 +13,8 @@
 export const siteConfig = {
   name: 'ZMK AGENCY',
   legalName: 'ZMK Agency',
+  /** The name people in Kırıkkale say and search for. */
+  localName: 'ZMK Ajans',
   tagline: 'Markanızın büyüme departmanı.',
   disciplines: 'Brand · Software · Growth · Studio',
   url: 'https://zmkagency.com',

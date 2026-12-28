@@ -32,6 +32,14 @@ export default defineConfig([
         varsIgnorePattern: '^[A-Z_]|motion',
         argsIgnorePattern: '^[A-Z_]|^_',
       }],
+      // The router's own Link does not add the trailing slash the host needs.
+      'no-restricted-imports': ['error', {
+        paths: [{
+          name: 'react-router-dom',
+          importNames: ['Link', 'NavLink'],
+          message: "Use Link from components/ui: it keeps page addresses ending with '/'.",
+        }],
+      }],
     },
   },
   // The Express API and the build scripts run on Node, not in a browser.

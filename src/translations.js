@@ -78,7 +78,7 @@ export const content = {
                     id: "web-seo",
                     isFeatured: true,
                     title: "Web Tasarım & SEO",
-                    description: "Kırıkkale'de Google ilk sırada çıkmanızı sağlayan, yüksek performanslı web siteleri.",
+                    description: "Google'ın okuyabildiği, telefonda hızlı açılan web siteleri.",
                     icon: "globe",
                     detailTitle: "Dijital Hakimiyet",
                     detailText: "Sadece güzel görünen bir web sitesi yeterli değil. Biz, Google'ın algoritmalarını dize getiren, rakiplerinizi arama sonuçlarında ezen ve ziyaretçiyi sadık bir müşteriye dönüştüren dijital makineler üretiyoruz. Hız, estetik ve psikoloji; hepsi tek bir pakette.",
@@ -269,6 +269,7 @@ export const content = {
             detailsPlaceholder: "Projenizden kısaca bahsedin...",
             contactPlaceholder: "Telefon Numaranız",
             namePlaceholder: "Adınız Soyadınız",
+            error: "Gönderilemedi. Yeniden deneyin ya da WhatsApp'tan yazın:",
             // Localized Options
             typeOptions: ["Web & Mobil App", "Marka Kimliği", "Sosyal Medya", "Tam Kapsamlı"],
             budgetOptions: ["Girişim (Başlangıç)", "İşletme (Orta)", "Kurumsal (Yüksek)", "Limitsiz"]
@@ -278,19 +279,10 @@ export const content = {
             items: [
                 { q: "Kırıkkale dışına hizmet veriyor musunuz?", a: "Kesinlikle. ZMK AGENCY, Kırıkkale merkezli olsa da, dijitalin sınırları yoktur. Türkiye'nin ve dünyanın her yerine hizmet verebilecek altyapı ve vizyona sahibiz. Ankara, İstanbul ve diğer şehirlerden de müşterilerimiz mevcut." },
                 { q: "İş süreçleriniz nasıl işliyor?", a: "Kaos yok, sistem var. Önce detaylı analiz ve müşteri brifingi, sonra strateji sunumu, ardından kusursuz uygulama. Her adımda şeffaf iletişim ve canlı raporlama paneli sunuyoruz. Proje yönetimi Agile metodolojisiyle yürütülür." },
-                { q: "Neden diğer ajanslar değil de ZMK?", a: "Biz sadece 'iş yapmıyoruz', marka inşa ediyoruz. WordPress şablonlar yerine React/Next.js ile özel kodlama, gizli maliyetler yerine şeffaf fiyatlandırma, PDF raporlar yerine canlı müşteri paneli sunuyoruz. Başkalarının 'ekstra' dediği standartları biz 'temel' olarak sunuyoruz." },
+                { q: "Neden diğer ajanslar değil de ZMK?", a: "Biz sadece 'iş yapmıyoruz', marka inşa ediyoruz. WordPress şablonlar yerine React/Next.js ile özel kodlama, gizli maliyetler yerine yazılı teklif, PDF raporlar yerine canlı müşteri paneli sunuyoruz. Başkalarının 'ekstra' dediği standartları biz 'temel' olarak sunuyoruz." },
                 { q: "Nasıl teklif alabiliyorum?", a: "Her proje özeldir. Ücretsiz ön görüşme ile hedeflerinizi dinliyor ve size özel bir dijital büyüme planı sunuyoruz. Esnaftan kurumsala, her ölçekte şeffaf ve ölçeklenebilir çözümlerimiz mevcut. İletişim sayfamızdan veya WhatsApp üzerinden bize ulaşabilirsiniz." },
                 { q: "Teslim süresi ne kadar?", a: "Projenin kapsamına göre değişir: Tek sayfa web sitesi 3-5 iş günü, kurumsal web sitesi 10-15 iş günü, e-ticaret sitesi 15-25 iş günü, özel yazılım projesi 4-12 hafta. Her proje öncesi net bir zaman çizelgesi sunuyoruz." },
                 { q: "Kampanya sonrası destek sağlıyor musunuz?", a: "Evet, tüm projelerimiz sonrasında teknik destek ve bakım hizmeti sunuyoruz. Retainer paketlerde 7/24 destek dahildir. Tek seferlik projelerde ise 3 ay ücretsiz teknik destek sağlıyoruz. Ayrıca canlı müşteri panelimiz üzerinden kampanya performanslarınızı anlık takip edebilirsiniz." }
-            ]
-        },
-        testimonials: {
-            title: "İş Ortaklarımız.",
-            subtitle: "Vizyonumuzu paylaşan, birlikte zirveye koştuğumuz markalar.",
-            items: [
-                { text: "ZMK ile çalışmak şirketimizin dijital kaderini değiştirdi. Satışlarımız ilk çeyrekte %300 arttı. Kırıkkale'de böyle bir vizyon olması inanılmaz.", author: "Ahmet Y.", position: "CEO, Yüksel İnşaat" },
-                { text: "Sadece bir web sitesi değil, yaşayan bir marka inşa ettiler. Profesyonellikleri ve 7/24 destekleri ile kendimizi hep güvende hissettik.", author: "Selin K.", position: "Kurucu, Moda Butik" },
-                { text: "Yazılım altyapımız banka seviyesinde güvenliğe kavuştu. Ekibin teknik bilgisi global standartlarda.", author: "Mehmet T.", position: "CTO, TechStart" }
             ]
         },
         portfolio: {
@@ -316,298 +308,6 @@ export const content = {
             ],
             cta: "Esnaf Paketini İncele"
         },
-        pricing: {
-            title: "Yatırım Planları.",
-            subtitle: "Maliyet değil, şirketinize değer katan stratejik yatırımlar.",
-            discountTag: null,
-            categories: [
-                { id: 'local', label: '🔥 Saha Kurtları (Esnaf)' },
-                { id: 'retainer', label: '360° Retainer' },
-                { id: 'webSoftware', label: 'Web & Yazılım' },
-                { id: 'marketingAds', label: 'Reklam & Pazarlama' },
-                { id: 'seoData', label: 'SEO & Veri' },
-                { id: 'production', label: 'Prodüksiyon' },
-                { id: 'branding', label: 'Marka & Kurumsal' }
-            ],
-            currency: "₺",
-            cta: "Planı Seç",
-            popularTag: "En Çok Tercih Edilen",
-            items: {
-                local: [
-                    {
-                        title: "Bölgesel Hakimiyet",
-                        price: "24.500",
-                        period: " (Tek Seferlik)",
-                        isPopular: false,
-                        campaignBadge: "Kırıkkale Esnaf Fiyatı",
-                        description: "Rakiplerin önüne geçmek isteyen işletmeler için başlangıç çözümü.",
-                        techSpecs: "Site + Harita + Sosyal",
-                        features: [
-                            "Google Harita (Business) Kaydı & Optimizasyon",
-                            "One-Page (Tek Sayfa) Tanıtım Sitesi",
-                            "Instagram & Facebook Hesap Kurulumu",
-                            "Mekan Çekimi (30sn) & Fotoğraf",
-                            "QR Menü / Kartvizit Tasarımı"
-                        ]
-                    },
-                    {
-                        title: "ZMK Spesiyel (Kalkındırma)",
-                        price: "35.000 – 45.000",
-                        period: "/ay",
-                        isPopular: true,
-                        campaignBadge: "Şehre Özel Fiyat",
-                        description: "Kırıkkale esnafına özel 360° tam kapsamlı dijital dönüşüm ve reklam paketi.",
-                        techSpecs: "Sosyal + Ads + Maps + Site",
-                        features: [
-                            "Dönüşüm Odaklı Özel Web Sitesi",
-                            "Google Harita Kaydı & Aylık SEO Optimizasyonu",
-                            "Google & Meta (Instagram/FB) Reklam Yönetimi",
-                            "Tüm Sosyal Medya Platformlarının Yönetimi",
-                            "Aylık Profesyonel Mekan ve Ürün Çekimi"
-                        ]
-                    },
-                    {
-                        title: "Kırıkkale Lideri",
-                        price: "35.000 – 45.000",
-                        period: "/ay",
-                        description: "Şehrin en bilinen markası olmak için sürekli yönetim.",
-                        techSpecs: "Aylık Tam Yönetim",
-                        features: [
-                            "Tüm Sosyal Medya Yönetimi (Post + Reels)",
-                            "Haftalık Düzenli Ziyaret & Çekim",
-                            "Google Reklam Yönetimi",
-                            "Harita Yorum & İtibar Yönetimi",
-                            "Aylık Kampanya Kurgusu"
-                        ]
-                    },
-                    {
-                        title: "Dijital Fabrika (Kurumsal)",
-                        price: "120.000+",
-                        period: " (Proje Bazlı)",
-                        description: "Fabrikalar ve büyük işletmeler için özel prodüksiyon ve tanıtım.",
-                        techSpecs: "Drone + 4K Prodüksiyon",
-                        features: [
-                            "Havadan Drone Çekimi (4K)",
-                            "Kurumsal Tanıtım Filmi",
-                            "Çok Dilli Web Sitesi",
-                            "Katalog & Broşür Tasarımı",
-                            "LinkedIn Yönetimi"
-                        ]
-                    }
-                ],
-                retainer: [
-                    {
-                        title: "Startup Growth",
-                        price: "15.000 – 20.000",
-                        period: "/ay",
-                        description: "Yeni girişimler için temel dijital varlık ve büyüme paketi.",
-                        techSpecs: "Sosyal Medya + Temel SEO",
-                        features: [
-                            "Sosyal Medya Yönetimi (2 Platform)",
-                            "Haftalık 3 Post + 1 Reel",
-                            "Temel SEO Optimizasyonu",
-                            "Aylık Performans Raporu",
-                            "E-posta Desteği"
-                        ]
-                    },
-                    {
-                        title: "Scale Up",
-                        price: "24.000 – 29.500",
-                        period: "/ay",
-                        isPopular: true,
-                        description: "Hızlı büyüme hedefleyen işletmeler için agresif strateji.",
-                        techSpecs: "Full S.Media + Ads + SEO",
-                        features: [
-                            "Sosyal Medya Yönetimi (4 Platform)",
-                            "Haftalık 5 Post + 3 Reel",
-                            "İleri Düzey SEO & Blog",
-                            "Google & Meta Reklam Yönetimi",
-                            "Topluluk Yönetimi & Moderasyon",
-                            "15 Günde Bir Strateji Toplantısı"
-                        ]
-                    },
-                    {
-                        title: "Market Domination",
-                        price: "35.000 – 45.000",
-                        period: "/ay",
-                        description: "Sektör liderliği için tam kapsamlı dijital departman.",
-                        techSpecs: "7/24 Dedike Ekip",
-                        features: [
-                            "Tüm Dijital Platformlar",
-                            "Günlük İçerik & Viral Prodüksiyon",
-                            "Ulusal SEO & Pr Çalışmaları",
-                            "Growth Hacking Stratejileri",
-                            "Kriz Yönetimi & İtibar Koruma",
-                            "7/24 VIP Destek Hattı"
-                        ]
-                    }
-                ],
-                webSoftware: [
-                    {
-                        title: "Kurumsal Web Sitesi",
-                        price: "20.000 – 25.000",
-                        period: " bandında",
-                        isPopular: true,
-                        campaignBadge: "Kırıkkale Fiyatı",
-                        description: "Markanızın dijital vitrini. Hızlı, güvenli ve mobil uyumlu.",
-                        techSpecs: "Next.js / React / Vercel",
-                        features: [
-                            "Özel UX/UI Tasarım",
-                            "CMS (İçerik Yönetimi)",
-                            "SEO Uyumlu Altyapı",
-                            "Hızlı Yükleme (<1sn)",
-                            "Çoklu Dil Desteği"
-                        ]
-                    },
-                    {
-                        title: "E-Ticaret Çözümleri",
-                        price: "60.000 – 120.000",
-                        period: " bandında",
-                        campaignBadge: "Kapsama Göre",
-                        description: "Satış odaklı, yüksek dönüşüm oranlı online mağazalar.",
-                        techSpecs: "Shopify / Custom Headless",
-                        features: [
-                            "Gelişmiş Stok & Sipariş Yönetimi",
-                            "Ödeme Sistemleri Entegrasyonu",
-                            "Pazaryeri Entegrasyonları",
-                            "Kampanya Modülleri",
-                            "Kullanıcı Paneli"
-                        ]
-                    },
-                    {
-                        title: "Özel Yazılım / App",
-                        price: "40.000",
-                        period: "'den itibaren",
-                        campaignBadge: "Modüler Başlangıç",
-                        description: "İş süreçlerinize özel web ve mobil uygulamalar.",
-                        techSpecs: "React Native / Node.js / AWS",
-                        features: [
-                            "iOS & Android Uygulama",
-                            "SaaS Geliştirme",
-                            "CRM / ERP Entegrasyonları",
-                            "Mikroservis Mimarisi",
-                            "Bulut Altyapısı"
-                        ]
-                    }
-                ],
-                marketingAds: [
-                    {
-                        title: "Google Ads (SEM)",
-                        price: "8.000 – 11.000",
-                        period: "/ay + Bütçe",
-                        description: "Arama sonuçlarında en tepede yer alın.",
-                        techSpecs: "Search + Display + Shopping",
-                        features: [
-                            "Anahtar Kelime Analizi",
-                            "Rakip Analizi",
-                            "Dönüşüm Kurulumu",
-                            "Negatif Kelime Optimizasyonu",
-                            "A/B Testleri"
-                        ]
-                    },
-                    {
-                        title: "Sosyal Medya Reklamları",
-                        price: "7.000 – 9.000",
-                        period: "/ay + Bütçe",
-                        description: "Hedef kitlenize nokta atışı ulaşın.",
-                        techSpecs: "Meta (Fb/Insta) + TikTok + LinkedIn",
-                        features: [
-                            "Hedef Kitle Segmentasyonu",
-                            "Retargeting Kurguları",
-                            "Kreatif Tasarım Desteği",
-                            "Pixel & CAPI Kurulumu",
-                            "ROAS Odaklı Yönetim"
-                        ]
-                    }
-                ],
-                seoData: [
-                    {
-                        title: "Lokal SEO Paketi",
-                        price: "8.000",
-                        period: "/ay",
-                        description: "Bölgenizdeki aramalarda haritalarda ve sonuçlarda ilk sıra.",
-                        techSpecs: "GMB + Local Citations",
-                        features: [
-                            "Google My Business Optimizasyonu",
-                            "Yerel Backlink Çalışması",
-                            "Yorum & İtibar Yönetimi",
-                            "Haftalık GMB Postları"
-                        ]
-                    },
-                    {
-                        title: "Ulusal / Global SEO",
-                        price: "20.000+",
-                        period: "/ay",
-                        description: "Büyük ölçekli rekabet ve organik trafik artışı.",
-                        techSpecs: "Technical + Content + Off-page",
-                        features: [
-                            "Kapsamlı Teknik Audit",
-                            "İçerik Stratejisi & Blog",
-                            "Otoriter Backlink İnşası",
-                            "Rakip Gap Analizi",
-                            "Core Web Vitals İyileştirmesi"
-                        ]
-                    }
-                ],
-                production: [
-                    {
-                        title: "Tanıtım Filmi",
-                        price: "20.000 – 60.000",
-                        period: " bandında",
-                        description: "Markanızı sinematik bir dille anlatın.",
-                        techSpecs: "4K Cinema Line + Drone",
-                        features: [
-                            "Senaryo & Kurgu",
-                            "Profesyonel Seslendirme",
-                            "Drone Çekimleri",
-                            "Renk & Ses Miksajı",
-                            "Sosyal Medya Teaserları"
-                        ]
-                    },
-                    {
-                        title: "Ürün Fotoğrafçılığı",
-                        price: "5.000 – 15.000",
-                        period: " bandında",
-                        description: "E-ticaret ve katalog için profesyonel kareler.",
-                        techSpecs: "Stüdyo / Dış Çekim",
-                        features: [
-                            "Konsept Geliştirme",
-                            "Dekupaj & Retouch",
-                            "Model & Mekan Kullanımı",
-                            "Yüksek Çözünürlüklü Teslim"
-                        ]
-                    }
-                ],
-                branding: [
-                    {
-                        title: "Kurumsal Kimlik",
-                        price: "18.000 – 40.000",
-                        bundlePrice: "12.000",
-                        period: " bandında",
-                        description: "Markanızın yüzünü profesyonelce tasarlayın.",
-                        bundleNote: "360° Retainer veya Yazılım paketi ile birlikte alındığında",
-                        techSpecs: "Vector + Print Ready",
-                        features: [
-                            "Logo Tasarımı",
-                            "Renk Paleti & Tipografi",
-                            "Kartvizit & Antetli Kağıt",
-                            "Brand Book (Kullanım Kılavuzu)",
-                            "Sosyal Medya Kit"
-                        ]
-                    }
-                ]
-            },
-            customQuote: {
-                title: "Standartların Dışında?",
-                subtitle: "Hazır paketler sizi yansıtmıyorsa, hayalinizdeki projeyi anlatın. Size özel bir yol haritası çizelim.",
-                placeholder: "Projenizden, hedeflerinizden ve bütçe aralığınızdan kısaca bahsedin...",
-                cta: "Özel Teklif Al"
-            },
-            roi: {
-                title: "Yatırım Getirisi Simülatörü",
-                subtitle: "Dijital pazarlama harcama değil, yatırımdır. Potansiyelinizi hesaplayın."
-            }
-        },
         comparison: {
             title: "Neden ZMK?",
             standard: "Klasik Ajanslar",
@@ -623,13 +323,10 @@ export const content = {
         ctaFloat: "Ücretsiz Analiz Al",
         // END MAGNUM OPUS
         specialPackage: {
-            badge: "🔥 Sınırlı Kontenjan",
+            badge: "Aylık Paket",
             title: "Dijital Kalkındırma Paketi",
-            subtitle: "ZMK Spesiyel: Şehrin En Kapsamlı Dijital Büyüme Hareketi",
-            description: "Esnaf ve KOBİ'lerimiz için Kırıkkale'nin pazar dinamiklerine özel kurgulanmış, en uygun fiyatlı ve en yüksek getirili 360° dijital dönüşüm paketi. Kırıkkale pazarındaki yüksek fiyatlara inat, kaliteyi ulaşılabilir kılıyoruz.",
-            price: "35.000 – 45.000",
-            currency: "₺",
-            period: "/ay",
+            subtitle: "ZMK Spesiyel: web, reklam, sosyal medya ve çekim tek pakette",
+            description: "Kırıkkale'deki esnaf ve KOBİ'ler için web sitesi, harita kaydı, reklam, sosyal medya ve çekimi tek ekipte toplayan aylık paket. Fiyatını kapsamınıza göre yazılı teklifle veriyoruz.",
             features: [
                 "🚀 Dönüşüm Odaklı Web Sitesi (One-Page Hediye)",
                 "📍 Google Harita Kaydı & Aylık Optimizasyon",
@@ -675,7 +372,7 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
             hero: {
                 badge: "Kırıkkale Esnafına Özel",
                 title: "Müşterileriniz Sizi Arıyor, Ama Bulamıyor.",
-                subtitle: "Her gün 5000+ kişi Kırıkkale'de hizmet arıyor. Sizin işletmeniz haritada yoksa, müşteriyi rakibiniz kapıyor.",
+                subtitle: "Müşteri aradığı işletmeye önce Google'da ve haritada bakıyor. Sizinki orada yoksa rakibinizi buluyor.",
                 cta: "Hakimiyeti Ele Al"
             },
             problem: {
@@ -688,12 +385,10 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
                 ]
             },
             solution: {
-                badge: "Kırıkkale Esnaf Fırsatı",
+                badge: "Kırıkkale Esnaf Paketi",
                 title: "Bölgesel Hakimiyet Paketi",
-                price: "24.500₺",
-                originalPrice: "29.500₺",
-                period: "(Tek Seferlik)",
                 description: "Sadece bir web sitesi değil, eksiksiz bir dijital dükkan kurulumu.",
+                quote: "Tek seferlik iş. Fiyatını kapsamınıza göre yazılı teklifle veriyoruz.",
                 features: [
                     "🚀 ZMK Business Web Sitesi (Tek Sayfa)",
                     "📍 Google Harita (Business) Optimizasyonu",
@@ -702,14 +397,9 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
                     "🎫 QR Menü veya Dijital Kartvizit"
                 ]
             },
-            socialProof: {
-                title: "Kırıkkale'de Bizi Seçenler",
-                stat1: { value: "50+", label: "Mutlu İşletme" },
-                stat2: { value: "%300", label: "Görünürlük Artışı" }
-            },
-            urgency: {
-                text: "⚠️ Bu özel prodüksiyon paketi için ayda sadece 5 işletme kabul ediyoruz.",
-                subtext: "Şu an kalan kontenjan: 2"
+            works: {
+                title: "Yaptığımız İşler",
+                cta: "Tüm çalışmalar"
             },
             ctaFinal: {
                 title: "Sıradan Olmaktan Sıkılmadınız Mı?",
@@ -882,6 +572,7 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
             detailsPlaceholder: "Briefly describe your vision...",
             contactPlaceholder: "Your Phone Number",
             namePlaceholder: "Full Name",
+            error: "This didn't go through. Try again or message us on WhatsApp:",
             // Localized Options
             typeOptions: ["Web & Mobile App", "Brand Identity", "Social Media", "Full Scale Transformation"],
             budgetOptions: ["Startup (Entry)", "Business (Mid)", "Enterprise (High)", "Unlimited"]
@@ -895,15 +586,6 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
                 { q: "What about budget?", a: "We have solutions for every scale. From startup packages to massive corporate transformation projects, we have flexible and transparent pricing." }
             ]
         },
-        testimonials: {
-            title: "Success Stories.",
-            subtitle: "Our clients speak for us.",
-            items: [
-                { text: "Working with ZMK changed our company's digital destiny. Sales increased by 300% in the first quarter. Incredible vision for Kırıkkale.", author: "Ahmet Y.", position: "CEO, Yüksel Construction" },
-                { text: "They didn't just build a website, they built a living brand. We felt safe with their professionalism and 24/7 support.", author: "Selin K.", position: "Founder, Fashion Boutique" },
-                { text: "Our software infrastructure reached bank-grade security. The team's technical knowledge is at global standards.", author: "Mehmet T.", position: "CTO, TechStart" }
-            ]
-        },
         portfolio: {
             title: "Selected Works.",
             subtitle: "Words fade, works remain.",
@@ -913,243 +595,6 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
                 { title: "Sports Academy Management System", category: "Software & UX", image: "/images/portfolio/spor_akademi.png" },
                 { title: "IlanPort", category: "Web & Growth", image: "/images/portfolio/ilanport.png" }
             ]
-        },
-        pricing: {
-            title: "Investment Plans.",
-            subtitle: "Strategic investments that add value, not just costs.",
-            discountTag: "🎉 Establishment Special – 30% Off",
-            categories: [
-                { id: 'retainer', label: '360° Retainer' },
-                { id: 'webSoftware', label: 'Web & Software' },
-                { id: 'marketingAds', label: 'Ads & Marketing' },
-                { id: 'seoData', label: 'SEO & Data' },
-                { id: 'production', label: 'Production' },
-                { id: 'branding', label: 'Brand & Identity' }
-            ],
-            currency: "$",
-            cta: "Select Plan",
-            popularTag: "Most Popular",
-            items: {
-                retainer: [
-                    {
-                        title: "Startup Growth",
-                        price: "595",
-                        originalPrice: "850",
-                        period: "/mo",
-                        description: "Essential package to build digital presence and visibility in the local market.",
-                        techSpecs: "Social Media + Basic SEO",
-                        features: [
-                            "Social Media Mgmt (2 Platforms)",
-                            "3 Posts + 1 Reel Weekly",
-                            "Basic SEO Optimization",
-                            "Monthly Performance Report",
-                            "Email Support"
-                        ]
-                    },
-                    {
-                        title: "Scale Up",
-                        price: "1,050",
-                        originalPrice: "1,500",
-                        period: "/mo",
-                        isPopular: true,
-                        description: "Aggressive strategy for businesses targeting rapid growth and market share.",
-                        techSpecs: "Full S.Media + Ads + SEO",
-                        features: [
-                            "Social Media Mgmt (4 Platforms)",
-                            "5 Posts + 3 Reels Weekly",
-                            "Advanced SEO & Blog Content",
-                            "Google & Meta Ad Management",
-                            "Community Management",
-                            "Bi-weekly Strategy Meetings"
-                        ]
-                    },
-                    {
-                        title: "Market Domination",
-                        price: "2,100+",
-                        originalPrice: "3,000",
-                        period: "/mo",
-                        description: "Full-service digital department for those who want to lead the industry.",
-                        techSpecs: "24/7 Dedicated Team",
-                        features: [
-                            "All Digital Platforms",
-                            "Daily Content & Viral Production",
-                            "National SEO & PR Work",
-                            "Growth Hacking Strategies",
-                            "Crisis Mgmt & Reputation",
-                            "24/7 VIP Support Line"
-                        ]
-                    }
-                ],
-                webSoftware: [
-                    {
-                        title: "Corporate Website",
-                        price: "700",
-                        originalPrice: "1,000",
-                        period: "starting at",
-                        isPopular: true,
-                        description: "Your brand's digital showcase. Fast, secure, and mobile-first.",
-                        techSpecs: "Next.js / React / Vercel",
-                        features: [
-                            "Custom UX/UI Design",
-                            "CMS (Content Management)",
-                            "SEO Friendly Arch.",
-                            "Fast Loading (<1s)",
-                            "Multi-language Support"
-                        ]
-                    },
-                    {
-                        title: "E-Commerce Solutions",
-                        price: "1,750",
-                        originalPrice: "2,500",
-                        period: "starting at",
-                        description: "Sales-focused, high conversion online stores.",
-                        techSpecs: "Shopify / Custom Headless",
-                        features: [
-                            "Advanced Inventory & Order Mgmt",
-                            "Payment Gateway Integration",
-                            "Marketplace Integrations",
-                            "Campaign Modules",
-                            "User Dashboard"
-                        ]
-                    },
-                    {
-                        title: "Custom Software / App",
-                        price: "3,500+",
-                        originalPrice: "5,000",
-                        period: "starting at",
-                        description: "Web and mobile applications tailored to your business processes.",
-                        techSpecs: "React Native / Node.js / AWS",
-                        features: [
-                            "iOS & Android Apps",
-                            "SaaS Development",
-                            "CRM / ERP Integrations",
-                            "Microservices Architecture",
-                            "Cloud Infrastructure"
-                        ]
-                    }
-                ],
-                marketingAds: [
-                    {
-                        title: "Google Ads (SEM)",
-                        price: "350",
-                        originalPrice: "500",
-                        period: "/mo + Budget",
-                        description: "Be at the top of search results.",
-                        techSpecs: "Search + Display + Shopping",
-                        features: [
-                            "Keyword Analysis",
-                            "Competitor Analysis",
-                            "Conversion Setup",
-                            "Negative Keyword Optimization",
-                            "A/B Testing"
-                        ]
-                    },
-                    {
-                        title: "Social Media Ads",
-                        price: "350",
-                        originalPrice: "500",
-                        period: "/mo + Budget",
-                        description: "Reach your target audience with precision.",
-                        techSpecs: "Meta (Fb/Insta) + TikTok + LinkedIn",
-                        features: [
-                            "Audience Segmentation",
-                            "Retargeting Setup",
-                            "Creative Design Support",
-                            "Pixel & CAPI Setup",
-                            "ROAS Focused Management"
-                        ]
-                    }
-                ],
-                seoData: [
-                    {
-                        title: "Local SEO Package",
-                        price: "350",
-                        originalPrice: "500",
-                        period: "/mo",
-                        description: "Rank first in maps and local search results.",
-                        techSpecs: "GMB + Local Citations",
-                        features: [
-                            "Google My Business Optimization",
-                            "Local Backlink Work",
-                            "Review & Reputation Mgmt",
-                            "Weekly GMB Posts"
-                        ]
-                    },
-                    {
-                        title: "National / Global SEO",
-                        price: "840",
-                        originalPrice: "1,200",
-                        period: "/mo",
-                        description: "Large scale competition and organic traffic growth.",
-                        techSpecs: "Technical + Content + Off-page",
-                        features: [
-                            "Comprehensive Technical Audit",
-                            "Content Strategy & Blog",
-                            "Authoritative Backlink Building",
-                            "Competitor Gap Analysis",
-                            "Core Web Vitals Improvement"
-                        ]
-                    }
-                ],
-                production: [
-                    {
-                        title: "Commercial Film",
-                        price: "1,050",
-                        originalPrice: "1,500",
-                        period: "starting at",
-                        description: "Tell your brand story with cinematic language.",
-                        techSpecs: "4K Cinema Line + Drone",
-                        features: [
-                            "Script & Editing",
-                            "Professional Voiceover",
-                            "Drone Shots",
-                            "Color & Sound Mixing",
-                            "Social Media Teasers"
-                        ]
-                    },
-                    {
-                        title: "Product Photography",
-                        price: "525",
-                        originalPrice: "750",
-                        period: "starting at",
-                        description: "Professional shots for e-commerce and catalogs.",
-                        techSpecs: "Studio / Outdoor",
-                        features: [
-                            "Concept Development",
-                            "Decoupage & Retouch",
-                            "Model & Location Usage",
-                            "High Resolution Delivery"
-                        ]
-                    }
-                ],
-                branding: [
-                    {
-                        title: "Corporate Identity",
-                        price: "700",
-                        originalPrice: "1,000",
-                        period: "starting at",
-                        description: "Professionally design the face of your brand.",
-                        techSpecs: "Vector + Print Ready",
-                        features: [
-                            "Logo Design",
-                            "Color Palette & Typography",
-                            "Business Card & Letterhead",
-                            "Brand Book",
-                            "Social Media Kit"
-                        ]
-                    }
-                ]
-            },
-            customQuote: {
-                title: "Beyond Standards?",
-                subtitle: "If packages don't fit, describe your dream project. Let's draw a custom roadmap for you.",
-                placeholder: "Briefly describe your project, goals, and budget range...",
-                cta: "Get Custom Quote"
-            },
-            roi: {
-                title: "ROI Simulator",
-                subtitle: "Digital marketing is an investment, not an expense. Calculate your potential."
-            }
         },
         comparison: {
             title: "Why ZMK?",
@@ -1165,13 +610,10 @@ Web sitesinin kesintisiz veya hatasız çalışacağını garanti etmeyiz. Tekno
         ctaFloat: "Get Fast Quote",
         // END MAGNUM OPUS
         specialPackage: {
-            badge: "🔥 Limited Quota",
+            badge: "Monthly Package",
             title: "Digital Development Package",
-            subtitle: "ZMK Special: The City's Most Comprehensive Digital Growth Movement",
-            description: "A 360° digital transformation package tailored for local businesses, offering the most affordable price and the highest return. We make premium quality accessible against market high prices.",
-            price: "19,999",
-            currency: "₺",
-            period: "/mo",
+            subtitle: "ZMK Special: web, ads, social media and production in one package",
+            description: "A monthly package for businesses in Kırıkkale that puts the website, map listing, ads, social media and production with one team. We quote the price in writing, based on your scope.",
             features: [
                 "🚀 Conversion-Focused Website (One-Page Free)",
                 "📍 Google Maps Setup & Monthly Optimization",

@@ -6,6 +6,7 @@ import { ArrowRight } from '../components/ui';
 import { serverTimestamp } from 'firebase/firestore';
 import { recordLead } from '../lib/recordLead';
 import siteConfig from '../config/siteConfig';
+import { pageUrl } from '../lib/paths';
 import '../styles/home.css';
 import '../styles/page.css';
 import '../styles/pages/contact.css';
@@ -17,12 +18,13 @@ const SERVICES = [
   'Tümü (Büyüme)',
 ];
 
+/** Ranges the visitor picks from; deliberately not our price steps. */
 const BUDGETS = [
-  '8.000₺ - 15.000₺',
-  '15.000₺ - 30.000₺',
-  '30.000₺ - 60.000₺',
-  '60.000₺ - 120.000₺+',
-  'Sadece Proje (Tek Seferlik)',
+  '20.000 TL’ye kadar',
+  '20.000 – 40.000 TL',
+  '40.000 – 100.000 TL',
+  '100.000 TL üzeri',
+  'Henüz belirlemedim',
 ];
 
 const EMPTY_FORM = { name: '', phone: '', service: '', budget: '', message: '' };
@@ -81,7 +83,7 @@ const Contact = ({ t }) => {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: 'ZMK Agency İletişim',
-    url: `${siteConfig.url}/iletisim`,
+    url: pageUrl('/iletisim'),
     mainEntity: {
       '@type': 'Organization',
       '@id': `${siteConfig.url}/#organization`,

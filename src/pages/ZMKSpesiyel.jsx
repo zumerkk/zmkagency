@@ -8,7 +8,6 @@ import '../styles/ZMKSpesiyel.css';
 const ZMKSpesiyel = ({ t }) => {
     const sp = t.specialPackage;
     const [showWizard, setShowWizard] = React.useState(false);
-    const packagePrice = `${sp?.currency || '₺'}${sp?.price || '35.000 – 45.000'}${sp?.period || '/ay'}`;
 
     const services = [
         { icon: Globe, title: 'Dönüşüm Odaklı Web Sitesi', desc: 'One-Page formatında, hızlı yüklenen, SEO uyumlu ve mobil öncelikli profesyonel web sitesi.' },
@@ -37,16 +36,10 @@ const ZMKSpesiyel = ({ t }) => {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8 }}
                         >
-                            <span className="zsp-badge">{sp?.badge || '🔥 Sınırlı Kontenjan'}</span>
+                            <span className="zsp-badge">{sp?.badge || 'Aylık Paket'}</span>
                             <h1>{sp?.title || 'Dijital Kalkındırma Paketi'}</h1>
-                            <p className="zsp-subtitle">{sp?.subtitle || 'ZMK Spesiyel: Şehrin En Kapsamlı Dijital Büyüme Hareketi'}</p>
+                            <p className="zsp-subtitle">{sp?.subtitle || 'ZMK Spesiyel: web, reklam, sosyal medya ve çekim tek pakette'}</p>
                             <p className="zsp-desc">{sp?.description || 'Kırıkkale esnafına özel 360° dijital dönüşüm paketi.'}</p>
-
-                            <div className="zsp-price-hero">
-                                <span className="zsp-currency">{sp?.currency || '₺'}</span>
-                                <span className="zsp-price">{sp?.price || '35.000 – 45.000'}</span>
-                                <span className="zsp-period">{sp?.period || '/ay'}</span>
-                            </div>
 
                             <button className="zsp-cta-btn" onClick={() => setShowWizard(true)}>
                                 {sp?.cta || 'Hemen Başvur'} <ArrowRight size={20} />
@@ -101,10 +94,9 @@ const ZMKSpesiyel = ({ t }) => {
                         </motion.h2>
                         <div className="zsp-why-grid">
                             {[
-                                { num: packagePrice, label: 'Aylık, tüm dahil hizmet bedeli' },
-                                { num: '5+', label: 'Kapsamlı hizmet tek pakette' },
-                                { num: '%100', label: 'Kırıkkale pazarına özel strateji' },
-                                { num: '7/24', label: 'Destek ve performans takibi' }
+                                { num: '5 hizmet', label: 'Web, harita, reklam, sosyal medya ve çekim' },
+                                { num: 'Tek ekip', label: 'Her iş için ayrı firma aramazsınız' },
+                                { num: 'Aylık rapor', label: 'Yapılan işi ve sonucu her ay görürsünüz' }
                             ].map((stat, idx) => (
                                 <motion.div
                                     key={idx}
@@ -132,7 +124,7 @@ const ZMKSpesiyel = ({ t }) => {
                             viewport={{ once: true }}
                         >
                             <h2>Dijital Kalkınmanız İçin İlk Adımı Atın.</h2>
-                            <p>Sınırlı kontenjan — Kırıkkale'deki işletmenizi şimdi dönüştürün.</p>
+                            <p>Kırıkkale'deki işletmeniz için neyin gerektiğini birlikte belirleyelim. Tutarı yazılı teklifle verelim.</p>
                             <button className="zsp-cta-btn" onClick={() => setShowWizard(true)}>
                                 Hemen Başvur <ArrowRight size={20} />
                             </button>
@@ -145,7 +137,7 @@ const ZMKSpesiyel = ({ t }) => {
                 <WizardForm
                     t={t.wizard}
                     onClose={() => setShowWizard(false)}
-                    initialData={{ type: ['Dijital Kalkındırma'], budget: packagePrice, details: 'ZMK Spesiyel Paketi Başvurusu' }}
+                    initialData={{ type: ['Dijital Kalkındırma'], budget: 'Belirtilmedi', details: 'ZMK Spesiyel Paketi Başvurusu' }}
                     source="ZMK Spesiyel Page"
                 />
             )}

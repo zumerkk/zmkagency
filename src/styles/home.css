@@ -62,12 +62,12 @@
 
 .hero__title .r-line {
   display: block;
-  overflow: hidden;
+  clip-path: var(--line-mask);
 }
 
 .hero__title .r-line > span {
   display: block;
-  transform: translateY(102%);
+  transform: var(--line-hidden);
   transition: transform var(--dur-cinematic) var(--ease-out);
 }
 

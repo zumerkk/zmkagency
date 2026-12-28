@@ -13,7 +13,7 @@ ZMK Agency (ZMK Ajans) web sitesi: React 19, Vite, Firebase.
 
 - Bütün adresler `/` ile biter. Site içi bağlantılarda `components/ui` içindeki `Link` kullanılır; bunu kod denetimi de zorunlu tutar.
 - Yayınlanan adreslerin listesi `scripts/routes.mjs` dosyasındadır. Blog yazısı, hizmet ve Kırıkkale sayfaları veri dosyalarından kendiliğinden eklenir. `App.jsx` içine elle eklenen sayfa bu listeye de yazılır; yazılmazsa `npm test` hata verir.
-- Yayın sunucusunda (Render) yeniden yazma kuralı `/*` → `/*/index.html` (Rewrite) olacak şekilde hazırlanmıştır. Hedef `/index.html` ise sonunda `/` olmayan her adres ana sayfayı açar, uydurma adresler de 404 yerine var görünür.
+- Yayın sunucusunda (Render) `/*` için yeniden yazma kuralı olmamalı. Hedefi `/index.html` olan kural, sonunda `/` olmayan her adreste ana sayfayı açar. Hedefi `/*/index.html` olan kural gerçek sayfaları doğru açar ama olmayan adreste boş sayfa döndürür. İkisi de 28 Aralık 2026'da canlı sitede görüldü. Render'ın açıklamasına göre kural yoksa olmayan adreste `404.html` çıkar.
 
 ## İçerik
 
